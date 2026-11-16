@@ -12,6 +12,114 @@
   let autoOn = false;
   let skinIndex = 0;
 
+  /* ==================================================================
+   * ★ 第一百一十五轮（用户报的两个 bug）
+   *   ① 关掉 / 切屏再打开「角色」面板，列表回到开头，不是刚刚滑到的地方；
+   *   ② 选好皮肤，退出软件再打开又变回原皮。
+   *
+   * 根因：
+   *   ① buildCharList() / buildSkins() 每次都 innerHTML='' 重建列表，
+   *      面板 display:none 一收一放还会把 scrollTop 清 0，位置从来没存过；
+   *   ② switchSkin() 只改内存里的 skinIndex，启动时写死 loadModel(models[0])，
+   *      localStorage 里只有 'pet-character'，压根没存外观。
+   * 修法：列表位置按「搜索词」记忆，外观按「角色 id」记忆，全部落 localStorage，
+   *       这样连安卓被系统回收后重开页面也能对。
+   * ================================================================== */
+  const LIST_SCROLL_KEY = 'pet-list-scroll-v1';
+  const SKIN_STORE_KEY = 'pet-skins-v1';
+  /* 结构：{ 'char-list': { '搜索词': scrollTop, ... }, 'skin-list': { '': scrollTop } }
+     按搜索词分开记 —— 搜完再清空搜索也能回到原来滑到的地方，不会互相覆盖。 */
+  let listScrollMem = { 'char-list': {}, 'skin-list': {} };
+  try {
+    const rawScroll = JSON.parse(localStorage.getItem(LIST_SCROLL_KEY) || '{}') || {};
+    ['char-list', 'skin-list'].forEach((id) => {
+      const v = rawScroll[id];
+      if (v && typeof v === 'object' && !Array.isArray(v)) {
+        Object.keys(v).forEach((q) => {
+          const t = Number(v[q]);
+          if (isFinite(t) && t >= 0) listScrollMem[id][q] = Math.floor(t);
+        });
+      }
+    });
+  } catch (e) { /* 坏存档不影响启动 */ }
+
+  let listScrollTimer = null;
+  /** 记住某列表在某搜索词下的位置 */
+  function rememberListScroll(id, q, top) {
+    listScrollMem[id][String(q || '')] = Math.max(0, Math.floor(top || 0));
+    /* 节流落盘：scroll 一秒能来几十次，localStorage 是同步 IO，不能每次都写。
+       退出 / 切后台另有 flushListScroll() 立刻写，不会丢。 */
+    if (listScrollTimer) return;
+    listScrollTimer = setTimeout(() => { listScrollTimer = null; flushListScroll(); }, 220);
+  }
+  function flushListScroll() {
+    try { localStorage.setItem(LIST_SCROLL_KEY, JSON.stringify(listScrollMem)); }
+    catch (e) { /* 忽略 */ }
+  }
+  /** 面板还开着时，把两个列表的当前位置抓进内存 */
+  function captureListScroll() {
+    const p = $('skin-panel');
+    if (!p || p.classList.contains('hidden')) return;
+    const cl = $('char-list'), sl = $('skin-list');
+    if (cl) rememberListScroll('char-list', charListQuery(), cl.scrollTop);
+    if (sl) rememberListScroll('skin-list', '', sl.scrollTop);
+  }
+  /** 列表重建 / 面板重新显示后把位置放回去。
+      面板高度由 placePanel() 写，可能下一帧才定，所以同步 + rAF 各来一次。 */
+  function restoreListScroll(box, id, q) {
+    const key = String(q || '');
+    const m = listScrollMem[id];
+    if (!box || !m || !Object.prototype.hasOwnProperty.call(m, key)) return false;
+    const top = m[key];
+    const apply = () => {
+      /* 下一帧才执行时，用户可能已经自己滑走了（scroll 事件会更新记忆）—— 别把人拉回来 */
+      const now = listScrollMem[id];
+      if (!box.isConnected || (now && now[key] !== top)) return;
+      if (Math.abs(box.scrollTop - top) > 2) box.scrollTop = top;
+    };
+    apply();
+    if (window.requestAnimationFrame) requestAnimationFrame(apply);
+    return true;
+  }
+  function charListQuery() {
+    return (($('char-search') && $('char-search').value) || '').trim().toLowerCase();
+  }
+
+  /** 外观存档：{ 角色 id: 模型 id }，例如 {"Alice":"AliceSkin2","Dudu":"DuduSkin1"}。
+      用模型 id 而不是数字下标 —— 以后往中间插入新外观也不会错位；
+      原皮不占空间；坏值 / 找不到的 id 一律回原皮，绝不加载 models[undefined]。 */
+  function readSkinStore() {
+    try {
+      const o = JSON.parse(localStorage.getItem(SKIN_STORE_KEY) || '{}');
+      return (o && typeof o === 'object' && !Array.isArray(o)) ? o : {};
+    } catch (e) { return {}; }
+  }
+  function savedSkinFor(charId) {
+    const v = readSkinStore()[charId];
+    if (v === undefined || v === null) return 0;
+    const models = CONFIG.models || [];
+    if (typeof v === 'string' && v) {
+      const k = models.findIndex((m) => String(m.id) === v);
+      return k > 0 ? k : 0;
+    }
+    /* 兼容数字下标（手工写入 / 早期存档），越界一律回原皮 */
+    const n = Number(v);
+    return (Number.isInteger(n) && n > 0 && n < models.length) ? n : 0;
+  }
+  function clampSkin(i) {
+    const len = (CONFIG.models || []).length;
+    return (Number.isInteger(i) && i >= 0 && i < len) ? i : 0;
+  }
+  function saveSkinFor(charId, i) {
+    try {
+      const o = readSkinStore();
+      const m = (CONFIG.models || [])[i];
+      if (i > 0 && m && m.id) o[charId] = String(m.id);
+      else delete o[charId];
+      localStorage.setItem(SKIN_STORE_KEY, JSON.stringify(o));
+    } catch (e) { /* 忽略 */ }
+  }
+
   /** 简易防抖：连续调用只在最后一次 ms 毫秒后执行 */
   function debounce(fn, ms) {
     let t;
@@ -117,7 +225,12 @@
      多试几次（缓存好了）才有"好痛" —— 就是用户报的"不稳定"。
      这里把互动相关的**每一条**（含结尾语音、戳一下/饿了/生气/打招呼）都预热。
      ★ 切角色 / 换外观后必须重跑（每个角色的语音键不一样）。 */
-  function preloadInteractionVoices() {
+  function preloadInteractionVoices(suffix) {
+    /* ★ 第一百一十五轮：预热也要带当前外观的皮肤后缀。
+       以前换外观后仍预热原皮键，而互动播放取的是 Pet.modelDef.voiceSkin（皮肤键），
+       首次摸头 / 敲头会来不及下载。pickRandomAny 找不到皮肤键会自动回退原皮，安全。 */
+    const sfx = suffix === undefined
+      ? (((CONFIG.models || [])[skinIndex] || {}).voiceSkin || '') : (suffix || '');
     const A = CONFIG.actions || {};
     const preV = [
       A.bonk && A.bonk.voice, A.bonk && A.bonk.voiceEnd,
@@ -138,7 +251,7 @@
     const step = () => {
       if (tok !== preloadToken) return;          // 已经切到别的角色了
       const end = Math.min(i + 4, preV.length);
-      for (; i < end; i++) Voice.preload(preV[i]);
+      for (; i < end; i++) Voice.preload(preV[i], sfx);
       if (i < preV.length) setTimeout(step, 250);
     };
     step();
@@ -408,22 +521,30 @@
       frag.appendChild(el);
     });
     box.appendChild(frag);
-    /* ★ 第四十五轮：136 个角色里把"当前角色"滚进可视区 ——
-       否则用户打开面板根本不知道自己现在用的是谁（要一路翻到底）。
-       只在面板已经打开时滚，避免开机时就动列表。
-       ⚠️ 第五十九轮修 bug：原来用 `cur.scrollIntoView({block:'nearest'})`，
-       它会**把外层能滚的都滚一遍**。点「角色」时面板刚显示、还没被 placePanel 定位
-       （高度 auto、138 个角色全摊开），整页因此变得超高 → 浏览器为了露出当前角色
-       把 **body 滚到底（+84px，正好是 #stage::after 那个装饰圆溢出的高度）**，
-       #stage 被顶出屏幕上方 → 顶栏按钮全部消失、随后 placePanel 量到的 uiBand 变成负值，
-       面板被塞到屏幕外面（用户看到的就是"人物突然放大、按钮都不见了"）。
-       改成只滚 #char-list 自己，绝不碰祖先。 */
-    const cur = box.querySelector('.char-item.on');
-    if (cur && !$('skin-panel').classList.contains('hidden')) {
-      const cr = cur.getBoundingClientRect(), br = box.getBoundingClientRect();
-      if (cr.top < br.top || cr.bottom > br.bottom) {
-        box.scrollTop += Math.round((cr.top - br.top) - (br.height - cr.height) / 2);
+    /* ★ 第一百一十五轮：把用户上次滑到的位置放回去（同一个搜索词才算）。
+       面板 hidden 时（切界面语言 / 切角色会顺带重建）**不要写记忆**：
+       display:none 下浏览器把 scrollTop 报成 0，会把用户的位置冲掉。
+       ⚠️ 第四十五轮 / 第五十九轮的坑继续保留：只滚 #char-list 自己，
+       绝不用 scrollIntoView（会把 body 一起滚走，顶栏按钮全消失）。 */
+    const opened = !$('skin-panel').classList.contains('hidden');
+    const mem = listScrollMem['char-list'];
+    const has = Object.prototype.hasOwnProperty.call(mem, q);
+    if (has) {
+      restoreListScroll(box, 'char-list', q);
+    } else if (opened) {
+      /* 这个搜索词第一次出现：从头开始；整个列表第一次打开时把当前角色滚进可视区。
+         按搜索词分开记，所以清空搜索后会恢复原来那个位置，不会被这里冲掉。 */
+      box.scrollTop = 0;
+      if (!Object.keys(mem).length) {
+        const cur = box.querySelector('.char-item.on');
+        if (cur) {
+          const cr = cur.getBoundingClientRect(), br = box.getBoundingClientRect();
+          if (cr.top < br.top || cr.bottom > br.bottom) {
+            box.scrollTop += Math.round((cr.top - br.top) - (br.height - cr.height) / 2);
+          }
+        }
       }
+      rememberListScroll('char-list', q, box.scrollTop);
     }
   }
 
@@ -464,7 +585,9 @@
     Interact.abort();                 // ★ 先中断上个角色没做完的互动，否则 mode 会卡住
     Interact.clearSmashVoice();       // ★ 清掉敲头待播语音，免得跨角色叠音
     const c = CONFIG.applyCharacter(i);
-    skinIndex = 0;
+    /* ★ 第一百一十五轮：切到某角色时恢复它自己上次选的外观（按角色各记一套），
+       不再一律回原皮。clampSkin 会兜住"外观数量变了"的旧存档。 */
+    skinIndex = clampSkin(savedSkinFor(c.id));
     $('skin-panel').classList.add('hidden');
     $('loader').classList.remove('hide');
     $('loader-tip').textContent = I18N.t('loader.callChar', { name: I18N.charName(c.id, c.name) });
@@ -481,10 +604,10 @@
     voiceTabBuilt = false;
     animTabBuilt = false;
     try {
-      await Pet.loadModel(CONFIG.models[0]);
+      await Pet.loadModel(CONFIG.models[skinIndex]);
       buildAnimPanel();
       showBubble(I18N.t('bubble.turn'));
-      const r = Voice.play(CONFIG.greetVoice);
+      const r = Voice.play(CONFIG.greetVoice, (CONFIG.models[skinIndex] || {}).voiceSkin);
       if (r && r.text) setTimeout(() => showBubble(r.text), 900);
       try { localStorage.setItem('pet-character', c.id); } catch (e) { /* 忽略 */ }
     } catch (e) {
@@ -495,9 +618,10 @@
         refreshCharacterShell();
         Voice.useCharacter(CONFIG.id, CONFIG.voiceLang);
         PetState.useCharacter(CONFIG.id);
-        skinIndex = 0;
+        /* ★ 第一百一十五轮：回退角色也要回到它自己存的外观，别掉回原皮。 */
+        skinIndex = clampSkin(savedSkinFor(CONFIG.id));
         buildCharList(); buildSkins();
-        await Pet.loadModel(CONFIG.models[0]);
+        await Pet.loadModel(CONFIG.models[skinIndex]);
         buildAnimPanel();
         showBubble(I18N.t('bubble.charFailBack'));
       } catch (e2) {
@@ -527,6 +651,8 @@
       frag.appendChild(el);
     });
     box.appendChild(frag);
+    /* ★ 第一百一十五轮：外观列表切换时也会重建，滚动位置同样放回去。 */
+    restoreListScroll(box, 'skin-list', '');
   }
 
   /** 皮肤名按界面语言显示：官方有译文就用译文，没有就保持中文名 */
@@ -577,8 +703,13 @@
       if (!recovered && i !== 0) {
         try { await Pet.loadModel(CONFIG.models[0]); skinIndex = 0; buildSkins(); buildAnimPanel(); recovered = true; } catch (e3) { console.error(e3); }
       }
+      /* 两套兜底都加载不了：别把"坏外观"记进存档，否则下次开机还是坏的 */
+      if (!recovered) { skinIndex = 0; buildSkins(); }
       showBubble(I18N.t('loader.skinFail'));
     }
+    /* ★ 第一百一十五轮：成功 / 失败回退之后统一落盘**实际生效**的外观，
+       退出软件（甚至 WebView 被系统回收）再打开还是这一套。 */
+    saveSkinFor(CONFIG.id, skinIndex);
     $('loader').classList.add('hide');
   }
 
@@ -801,6 +932,9 @@
      现在任何时刻最多只有一个面板，点工具栏 / 底部按钮 / 角色空白处 / 按 Esc 全部收起。 */
   const PANEL_IDS = ['food-panel', 'action-panel', 'skin-panel'];
   function closeAllPanels(except) {
+    /* ★ 第一百一十五轮：被别的按钮 / 点外面 / Esc 收起时，先记下两个列表的位置。
+       （只开不关的那次 except='skin-panel' 不记；「角色」按钮自己在 handler 开头记。） */
+    if (except !== 'skin-panel') captureListScroll();
     PANEL_IDS.forEach((id) => {
       if (id === except) return;
       const el = $(id);
@@ -1028,6 +1162,9 @@
       const k = CONFIG.characters.findIndex((c) => c.id === saved);
       if (k > 0) CONFIG.applyCharacter(k);
     } catch (e) { /* 忽略 */ }
+    /* ★ 第一百一十五轮：外观也要跟角色一起恢复（原来只记角色，重启必回原皮）。
+       必须放在 applyCharacter(k) 之后 —— models 是那时才摊平到 CONFIG 的。 */
+    skinIndex = clampSkin(savedSkinFor(CONFIG.id));
 
     /* ★ 第八十三轮（启动提速）：语音数据（约 14MB 的两份 JSON）与模型文件
        **并行加载**——原来是串行 await Voice.load() → await Pet.loadModel()，
@@ -1036,7 +1173,8 @@
        仍在 await voiceReady 之后；模型加载只依赖上面的 applyCharacter。 */
     const voiceReady = Voice.load();
     let modelErr = null;
-    const modelReady = Pet.loadModel(CONFIG.models[0]).catch((e) => { modelErr = e; });
+    /* ★ 第一百一十五轮：加载上次选中的外观，不再写死 models[0] */
+    const modelReady = Pet.loadModel(CONFIG.models[skinIndex]).catch((e) => { modelErr = e; });
 
     await voiceReady;
     /* ★ 语音语言也记用户偏好：有上次选择且当前角色支持就优先用它。 */
@@ -1073,8 +1211,9 @@
 
     setTimeout(() => {
       $('loader').classList.add('hide');
-      /* ★ 第七十八轮：启动问候同样陪到语音播完（与互动台词口径一致） */
-      const r = Voice.play(CONFIG.greetVoice);
+      /* ★ 第七十八轮：启动问候同样陪到语音播完（与互动台词口径一致）
+         ★ 第一百一十五轮：恢复成皮肤时，问候也要带皮肤后缀（皮肤专属问候语） */
+      const r = Voice.play(CONFIG.greetVoice, (CONFIG.models[skinIndex] || {}).voiceSkin);
       sayUntilDone((r && r.text) || I18N.t('bubble.back'), r && r.key, r && r.lang);
     }, 350);
 
@@ -1239,6 +1378,8 @@
   /* ---------------------------------------------------------- UI 事件 */
   $('btn-skin').addEventListener('click', () => {
     const p = $('skin-panel');
+    /* ★ 第一百一十五轮：面板还开着就先把两个列表的位置记下来（收起 / 切屏都不丢） */
+    captureListScroll();
     /* ★ 第七十四轮：先判"是不是要打开" —— 打开就关掉别的面板；再点一次才是收起 */
     if (p.classList.contains('hidden')) closeAllPanels('skin-panel');
     p.classList.toggle('hidden');
@@ -1248,10 +1389,31 @@
       if (s) s.placeholder = I18N.t('skin.search', { n: CONFIG.characters.length });
       buildCharList();
       placePanel(p);
+      /* ★ 第一百一十五轮：display:none 之后浏览器会把两个列表的 scrollTop 清 0，
+         面板重新显示、placePanel 定好高度之后必须再放回一次。 */
+      restoreListScroll($('char-list'), 'char-list', charListQuery());
+      restoreListScroll($('skin-list'), 'skin-list', '');
     }
   });
   /* ★ 角色搜索：输入即时过滤（防抖 150ms，避免每次按键重建整个列表） */
   $('char-search').addEventListener('input', debounce(buildCharList, 150));
+
+  /* ★ 第一百一十五轮：用户手动滑到哪儿就记到哪儿。
+     面板隐藏时浏览器会把 scrollTop 清 0 并可能派发一次 scroll —— 必须忽略，
+     否则刚关掉面板就把记忆冲成 0，等于白存。 */
+  ['char-list', 'skin-list'].forEach((id) => {
+    const box = $(id);
+    if (!box) return;
+    box.addEventListener('scroll', () => {
+      if ($('skin-panel').classList.contains('hidden')) return;
+      rememberListScroll(id, id === 'char-list' ? charListQuery() : '', box.scrollTop);
+    }, { passive: true });
+  });
+  /* 切后台 / 退出软件：立刻落盘，不等 220ms 节流（安卓被系统回收时不给你等）。
+     main.js 原本就有一个 visibilitychange 用来停主循环，两个监听互不干扰。 */
+  const flushOnHide = () => { captureListScroll(); flushListScroll(); };
+  document.addEventListener('visibilitychange', () => { if (document.hidden) flushOnHide(); });
+  window.addEventListener('pagehide', flushOnHide);
   $('food-close').addEventListener('click', () => toggleFoodPanel(false));
   $('food-search').addEventListener('input', debounce(buildFoodPanel, 150));
   $('btn-actions').addEventListener('click', () => openPanel('anim'));

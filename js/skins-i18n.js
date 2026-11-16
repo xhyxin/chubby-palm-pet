@@ -1059,6 +1059,11 @@ window.SKINS_I18N = {
    "en": "Operator of the Open Skies",
    "ja": "蒼空のオペレーター",
    "ko": "창공의 오퍼레이터"
+  },
+  "Skin4": {
+   "en": "Midnight Sniper",
+   "ja": "ミッドナイトスナイパー",
+   "ko": "미드나이트 스나이퍼"
   }
  },
  "Posher": {

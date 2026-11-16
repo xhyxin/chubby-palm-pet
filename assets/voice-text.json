@@ -356,6 +356,7 @@
    "ko"
   ],
   "Polan": [
+   "ja",
    "ko"
   ],
   "Posher": [
@@ -8618,6 +8619,7 @@
    "Guin_Board": "新大陆！",
    "Guin_Board_Skin1": "接下来去哪玩呢？",
    "Guin_Board_Skin2": "啊，那里好像有新的温泉水流出！",
+   "Guin_Board_Skin3": "在哪儿呢？今天我要跑的路段是？",
    "Guin_Board_Skin4": "今天要不要就在这里休息？",
    "Guin_CallHero1": "呀。",
    "Guin_CallHero2": "原住民！",
@@ -8634,14 +8636,18 @@
    "Guin_Die1": "还没……插上旗呢……",
    "Guin_Die2": "先走吧，不用管我……",
    "Guin_DutchRubEnd1": "好痛！",
+   "Guin_DutchRubEnd1_Skin3": "啊呀！再这样我可不让你坐后座了哦？",
    "Guin_DutchRubEnd2": "对贵人就这样？",
    "Guin_DutchRubEnd2_Skin1": "便当我要自己吃？",
    "Guin_DutchRubEnd2_Skin2": "呜呜！头好热！",
+   "Guin_DutchRubEnd2_Skin3": "啊呀！再这样我可不让你坐后座了哦？",
    "Guin_DutchRubEnd2_Skin4": "在海边要小心的可不只有大海。",
+   "Guin_DutchRubEnd3_Skin3": "啊呀！再这样我可不让你坐后座了哦？",
    "Guin_Eat1": "哦！嗯、嗯、嗯……",
    "Guin_Equipment": "探险中会很有用。",
    "Guin_Equipment_Skin1": "嘿，下次拿这个去野餐吗？",
    "Guin_Equipment_Skin2": "进热水前，冰凉饮料必不可少。",
+   "Guin_Equipment_Skin3": "一听见引擎声，心就怦怦跳。",
    "Guin_Equipment_Skin4": "冒险的准备这样就完成了！",
    "Guin_Gacha1": "格温",
    "Guin_Gacha2": "制作艾利亚斯地图——现在开始！",
@@ -8652,18 +8658,22 @@
    "Guin_Growth1": "优秀的探险家绝不停下成长！",
    "Guin_Growth1_Skin1": "有了闲暇，心情也变好了。",
    "Guin_Growth1_Skin2": "正是适合出发探险的状态。",
+   "Guin_Growth1_Skin3": "就像变成了自由的风一样！",
    "Guin_Growth1_Skin4": "大海正在呼唤我去冒险。",
    "Guin_Growth2": "去更遥远的地区看看吧？",
    "Guin_Growth2_Skin1": "偶尔出来郊游也不错吧？",
    "Guin_Growth2_Skin2": "感觉皮肤变得更光滑了。",
+   "Guin_Growth2_Skin3": "要不要顺着本能飙一趟？",
    "Guin_Growth2_Skin4": "要不要去探索海洋彼端的世界？",
    "Guin_HeroSkill": "探险时所有技能都能闪耀光芒。",
    "Guin_HeroSkill_Skin1": "探险队出游也能大显身手。",
    "Guin_HeroSkill_Skin2": "应该能找到漂亮的露天温泉。",
+   "Guin_HeroSkill_Skin3": "再把速度提一点吧？",
    "Guin_HeroSkill_Skin4": "无论什么考验，我都有信心克服！",
    "Guin_HeroUpgrade": "今天的成长会成为明天的发现！",
    "Guin_HeroUpgrade_Skin1": "开心的日子，就尽情享受吧。",
    "Guin_HeroUpgrade_Skin2": "泡得很舒服~感觉身体暖和了。",
+   "Guin_HeroUpgrade_Skin3": "这一趟骑得真痛快！",
    "Guin_HeroUpgrade_Skin4": "越过那道高浪，奔向新的冒险！",
    "Guin_Hit1": "啊！",
    "Guin_Hit2": "呜哇！",
@@ -8681,6 +8691,7 @@
    "Guin_LevelUp": "感觉脚步更轻盈了。",
    "Guin_LevelUp_Skin1": "视野感觉更开阔了。",
    "Guin_LevelUp_Skin2": "哈~感觉身体都融化了~",
+   "Guin_LevelUp_Skin3": "我的速度，你跟得上吗？",
    "Guin_LevelUp_Skin4": "汹涌的海浪可拦不住我！",
    "Guin_Line1": "直到整个艾利亚斯都插满我的旗帜。",
    "Guin_Line2": "原住民，我和黛莉娅就拜托你了。",
@@ -8736,25 +8747,31 @@
    "Guin_Touch1_1": "是想要交朋友吗？",
    "Guin_Touch1_1_Skin1": "这是今天的问候吗？真难懂。",
    "Guin_Touch1_1_Skin2": "唔~慢慢拉！",
+   "Guin_Touch1_1_Skin3": "脸肿起来就戴不上头盔了呀。",
    "Guin_Touch1_1_Skin4": "就算这样，也阻止不了我要去大海。",
    "Guin_Touch1_2": "作为探险家，这点忍得住！",
    "Guin_Touch1_2_Skin1": "出来玩才忍耐的。",
    "Guin_Touch1_2_Skin2": "脸都紧绷起来了。",
+   "Guin_Touch1_2_Skin3": "说是开玩笑，也太捉弄人了吧。",
    "Guin_Touch1_2_Skin4": "脸颊火辣辣的！得赶快下海才行！",
    "Guin_Touch1_Skin1": "啊！今天也太调皮了吧！",
    "Guin_Touch1_Skin2": "感觉比平时更柔软。",
+   "Guin_Touch1_Skin3": "呜哇！呜哇！脸颊好酸……",
    "Guin_Touch1_Skin4": "呜啊！脸颊被拉长了！",
    "Guin_Touch2": "探险者也需要休息。",
    "Guin_Touch2_1": "今天要在梦里探险吗……",
    "Guin_Touch2_1_Skin1": "花瓣轻轻摇，心也荡漾~",
    "Guin_Touch2_1_Skin2": "嗯~感觉非常安心。",
+   "Guin_Touch2_1_Skin3": "感觉疲劳全都被甩掉了！",
    "Guin_Touch2_1_Skin4": "我心里的喜悦正像海浪一样翻涌。",
    "Guin_Touch2_2": "好久没感到被保护的感觉了。",
    "Guin_Touch2_2_Skin1": "是在夸我准备得好吧？",
    "Guin_Touch2_2_Skin2": "嘿嘿~再来一点。",
+   "Guin_Touch2_2_Skin3": "是帮我整理头发吗？谢谢啦。",
    "Guin_Touch2_2_Skin4": "得到教主的鼓励，感觉更有力气了！",
    "Guin_Touch2_Skin1": "嗯，这样会想打瞌睡。",
    "Guin_Touch2_Skin2": "温暖的感觉也不错。",
+   "Guin_Touch2_Skin3": "这种感觉，倒也不坏呢？",
    "Guin_Touch2_Skin4": "嗯，是在出海前祝我好运吗？",
    "Guin_Trickcal1": "Trickcal Revive。",
    "Guin_Trickcal2": "Trickcal。",
@@ -16129,6 +16146,9 @@
    "Polan_Affinity5": "我的胜利就是埃尔皮恩的胜利！绝不失败！",
    "Polan_Affinity6": "把棒棒糖里夹胡萝卜条！真是魔女的恶作剧！",
    "Polan_Affinity7": "女王陛下太完美了。如果有遗憾，就像无刺的玫瑰吧？",
+   "Polan_AffinityExpansion1": "教主大人，起床时间到了。请起身，起床！",
+   "Polan_AffinityExpansion2": "教主大人，愿您今日也精神饱满地醒来，度过美好的一天。",
+   "Polan_AffinityExpansion3": "立正！现在开始晨间点名。点名之后是晨跑！完毕！",
    "Polan_Anger1": "谢谢您。",
    "Polan_Anger2": "啧！",
    "Polan_Anger3": "什么啊？",
@@ -16155,6 +16175,7 @@
    "Polan_Board_Skin1": "外出地点是那边吗？",
    "Polan_Board_Skin2": "不重！我跑起来！",
    "Polan_Board_Skin3": "降落时请在座位上坐好。",
+   "Polan_Board_Skin4": "请指定我的任务地点。",
    "Polan_CallHero1": "女王大人！",
    "Polan_CallHero2": "祭司长。",
    "Polan_CallHero3": "呀！",
@@ -16174,11 +16195,13 @@
    "Polan_DutchRubEnd2_Skin1": "难得外出…！太过分了！",
    "Polan_DutchRubEnd2_Skin2": "我是冠军！",
    "Polan_DutchRubEnd2_Skin3": "您想被紧急弹射出去吗？",
+   "Polan_DutchRubEnd2_Skin4": "今天的目标，说不定要换个人了呢。",
    "Polan_Eat1": "嗯？",
    "Polan_Equipment": "这次补给品质量不错。",
    "Polan_Equipment_Skin1": "礼物感谢接受。以后一定回报…",
    "Polan_Equipment_Skin2": "是为我准备的吗？谢谢！",
    "Polan_Equipment_Skin3": "我会成为配得上这身衣服的模范！",
+   "Polan_Equipment_Skin4": "这次任务，能完成得更漂亮。",
    "Polan_Gacha1": "破朗。",
    "Polan_Gacha2": "想要胜利，就必须赌上一切。",
    "Polan_Gacha3": "只要是为了守护妖精王国，无论什么我都愿意。",
@@ -16189,18 +16212,22 @@
    "Polan_Growth1_Skin1": "今天的约会……不，外出……还请多关照。",
    "Polan_Growth1_Skin2": "为了胜利而成长。",
    "Polan_Growth1_Skin3": "我保证为您带来万无一失的旅程。",
+   "Polan_Growth1_Skin4": "目标，交给我就好。",
    "Polan_Growth2": "虽然已经没有更高的职位可升，但持续成长总是好事。",
    "Polan_Growth2_Skin1": "今天由我辅佐您。尽管交给我吧。",
    "Polan_Growth2_Skin2": "长枪感觉更轻了。",
    "Polan_Growth2_Skin3": "我会以最优质的服务招待您。",
+   "Polan_Growth2_Skin4": "我会以专业水准完成任务。",
    "Polan_HeroSkill": "可以试试新的战术。",
    "Polan_HeroSkill_Skin1": "休息也能学到东西！",
    "Polan_HeroSkill_Skin2": "技巧更加娴熟了。",
    "Polan_HeroSkill_Skin3": "指令变得更准确了。",
+   "Polan_HeroSkill_Skin4": "我的字典里，没有『失败』和『不可能』。",
    "Polan_HeroUpgrade": "这力量…为了守护埃尔皮恩！",
    "Polan_HeroUpgrade_Skin1": "今天把这力量用在您身上。",
    "Polan_HeroUpgrade_Skin2": "我会成为更强的骑士。",
    "Polan_HeroUpgrade_Skin3": "是晋升啊。感谢您！",
+   "Polan_HeroUpgrade_Skin4": "用更高的命中率，压制目标。",
    "Polan_Hit1": "嗯！",
    "Polan_Hit2": "呃！",
    "Polan_Hit3": "呃！",
@@ -16218,6 +16245,7 @@
    "Polan_LevelUp_Skin1": "这样就能更好地守护您了。",
    "Polan_LevelUp_Skin2": "下一场比赛一定会获胜。",
    "Polan_LevelUp_Skin3": "请放心交给我！",
+   "Polan_LevelUp_Skin4": "交给我，准没错。",
    "Polan_Line1": "只要是为了埃尔芬女王陛下和埃尔皮恩，我什么都做得到。",
    "Polan_Line2": "妖精王国警卫队，今日也一切正常。",
    "Polan_Line3": "您是来拜见女王陛下的吗？什么？找我？",
@@ -16254,6 +16282,7 @@
    "Polan_Shout3": "哈啊！",
    "Polan_Shout4": "哈！",
    "Polan_Shout5": "为了埃尔皮恩！",
+   "Polan_SolveHomework": "已按惯例处理完毕，教主大人。",
    "Polan_Sorrow1": "哼！",
    "Polan_Sorrow2": "呀……",
    "Polan_Sorrow3": "不行……",
@@ -16274,25 +16303,31 @@
    "Polan_Touch1_1_Skin1": "外出中只是松懈了而已。下次不会被抓到。",
    "Polan_Touch1_1_Skin2": "为了胜利，这点屈辱算什么！",
    "Polan_Touch1_1_Skin3": "禁止对乘务员恶作剧！",
+   "Polan_Touch1_1_Skin4": "我才不会喊疼。",
    "Polan_Touch1_2": "值班时不会打瞌睡，所以不必特意拉我。",
    "Polan_Touch1_2_Skin1": "费劲打扮会毁掉的。",
    "Polan_Touch1_2_Skin2": "是要让我放松吗？",
    "Polan_Touch1_2_Skin3": "这可真让人困扰…",
+   "Polan_Touch1_2_Skin4": "这点程度，还动摇不了我！",
    "Polan_Touch1_Skin1": "是要提醒我不要放松吗？",
    "Polan_Touch1_Skin2": "教主无所畏惧。",
    "Polan_Touch1_Skin3": "啊啊，无线电！",
+   "Polan_Touch1_Skin4": "喂、这样……我还怎么保持冷静啊……",
    "Polan_Touch2": "什，什么事？",
    "Polan_Touch2_1": "这种抚慰方式……有点不习惯呢。",
    "Polan_Touch2_1_Skin1": "没想到您的手这么温暖。",
    "Polan_Touch2_1_Skin2": "训练完肯定出了一身汗…",
    "Polan_Touch2_1_Skin3": "感谢您的信任。",
+   "Polan_Touch2_1_Skin4": "心里那点犹豫，好像散开了。",
    "Polan_Touch2_2": "嗯…按您的意愿就好。",
    "Polan_Touch2_2_Skin1": "可能是因为外出…心里感到温暖。",
    "Polan_Touch2_2_Skin2": "比胜利更甜美的触感。",
    "Polan_Touch2_2_Skin3": "感觉像被云朵拥抱着。",
+   "Polan_Touch2_2_Skin4": "这就是所谓的信任吗？",
    "Polan_Touch2_Skin1": "是要帮我拂去头上的花瓣吗？",
    "Polan_Touch2_Skin2": "哈…可以更专注比赛。",
    "Polan_Touch2_Skin3": "心情平静下来了。",
+   "Polan_Touch2_Skin4": "今天的任务，看来能顺利收工。",
    "Polan_Trickcal1": "Trickcal Revive。",
    "Polan_Trickcal2": "Trickcal。",
    "Polan_Ultimate1": "瞄准完毕！开火！",
@@ -17945,6 +17980,7 @@
    "Rollett_Birthday": "生日快乐，教主。不知道你有没有注意到我的礼物。",
    "Rollett_Board": "寻找有趣的表演我很熟练。",
    "Rollett_Board_Skin1": "好！找个度假地吧！",
+   "Rollett_Board_Skin2": "偶尔也得去现场跑跑业务才行呢～",
    "Rollett_Board_Skin3": "来找个好瞄准的位置吧？",
    "Rollett_CallHero1": "妖精女王。",
    "Rollett_CallHero2": "芙莉克。",
@@ -17961,12 +17997,16 @@
    "Rollett_Die1": "这种变数？！真令人惊讶…！",
    "Rollett_Die2": "这，好像没有预想中有趣。",
    "Rollett_DutchRubEnd1": "呃！",
+   "Rollett_DutchRubEnd1_Skin2": "呜啊……虽说本来就是边挨敲边学的……",
    "Rollett_DutchRubEnd2": "该制定邪恶计划了吗…？",
    "Rollett_DutchRubEnd2_Skin1": "这样我的完美假期计划就乱了~",
+   "Rollett_DutchRubEnd2_Skin2": "呜啊……虽说本来就是边挨敲边学的……",
    "Rollett_DutchRubEnd2_Skin3": "近身战可不是我的专长！",
+   "Rollett_DutchRubEnd3_Skin2": "呜啊……虽说本来就是边挨敲边学的……",
    "Rollett_Eat1": "呜呜呜……",
    "Rollett_Equipment": "嗯……我可是很挑剔的，不过这装备相当不错。",
    "Rollett_Equipment_Skin1": "这个~假期正需要的东西！",
+   "Rollett_Equipment_Skin2": "好，这下业务效率要往上涨了。",
    "Rollett_Equipment_Skin3": "这样就能更确实地瞄准敌人了吧？",
    "Rollett_Gacha1": "罗莱特。",
    "Rollett_Gacha2": "我想，我多少能帮上一点忙。",
@@ -17976,15 +18016,19 @@
    "Rollett_Growth": "贵安？我叫罗莱特。",
    "Rollett_Growth1": "哦豁，灵感来了。",
    "Rollett_Growth1_Skin1": "嗯，感觉更加蓬松轻快了。",
+   "Rollett_Growth1_Skin2": "来，今天也松松软软地开工吧～",
    "Rollett_Growth1_Skin3": "想让我配合什么？尽管说吧，主人。",
    "Rollett_Growth2": "想要先一步察觉，就得走在前面。",
    "Rollett_Growth2_Skin1": "就算在休息，也不能错过成长。",
+   "Rollett_Growth2_Skin2": "工作嘛，本来就是边做边学的呀。",
    "Rollett_Growth2_Skin3": "送你一发“汪汪”的射击。",
    "Rollett_HeroSkill": "魔术师的手技是必不可少的。",
    "Rollett_HeroSkill_Skin1": "即使在度假，魔术也要继续！",
+   "Rollett_HeroSkill_Skin2": "再快一点，再完美一点！",
    "Rollett_HeroSkill_Skin3": "在我扣下扳机的瞬间，魔术就会上演。",
    "Rollett_HeroUpgrade": "能更有指挥家的感觉了吧？",
    "Rollett_HeroUpgrade_Skin1": "越来越接近完美的计划了！",
+   "Rollett_HeroUpgrade_Skin2": "哎呀呀？我又升职啦？",
    "Rollett_HeroUpgrade_Skin3": "怎么样？这样是不是挺值得信赖的女仆？",
    "Rollett_Hit1": "呜！",
    "Rollett_Hit2": "呜！",
@@ -18001,6 +18045,7 @@
    "Rollett_Joy5": "嗯、嗯、嗯……",
    "Rollett_LevelUp": "经验是好的灵感来源。",
    "Rollett_LevelUp_Skin1": "为了更棒的假期！",
+   "Rollett_LevelUp_Skin2": "不觉得我的业务能力提升了一点吗？",
    "Rollett_LevelUp_Skin3": "老练地把握时机，才能成为一名出色的女仆。",
    "Rollett_Line1": "我不过是一名观众。",
    "Rollett_Line2": "像精心设计的多米诺骨牌一样排列起来吧。",
@@ -18064,20 +18109,26 @@
    "Rollett_Touch1": "没想到你会这么直接拉…！",
    "Rollett_Touch1_1": "这也算恶趣味吗？",
    "Rollett_Touch1_1_Skin1": "哈~这样被拉着扯着，假期都别想悠闲过了…？",
+   "Rollett_Touch1_1_Skin2": "这个，可要记进绩效考核哦？",
    "Rollett_Touch1_1_Skin3": "所以我才喜欢和人保持距离。",
    "Rollett_Touch1_2": "这都是计划的一部分。",
    "Rollett_Touch1_2_Skin1": "喂，我现在在度假~",
+   "Rollett_Touch1_2_Skin2": "对组长这样真的好吗？",
    "Rollett_Touch1_2_Skin3": "哈啊，真是个不肯放弃的主人。",
    "Rollett_Touch1_Skin1": "居然在这里突然拉我的脸颊？",
+   "Rollett_Touch1_Skin2": "这该不会是职场霸凌吧？",
    "Rollett_Touch1_Skin3": "就算是女仆，这种玩笑也很困扰。",
    "Rollett_Touch2": "嗯…出乎意料的好意啊，教主。",
    "Rollett_Touch2_1": "嗯哼！不是说讨厌，只是稍微忍耐着尴尬。",
    "Rollett_Touch2_1_Skin1": "对，这就是疗愈~",
+   "Rollett_Touch2_1_Skin2": "像甜甜的咖啡一样，心情真好呢。",
    "Rollett_Touch2_1_Skin3": "说实话，比我预想的还要开心。",
    "Rollett_Touch2_2": "晚霞下的慵懒与柔和…感受到了。呼~",
    "Rollett_Touch2_2_Skin1": "今天感觉自己不是观众，而是主角。",
+   "Rollett_Touch2_2_Skin2": "夸人这种事，不该是我来做的吗……",
    "Rollett_Touch2_2_Skin3": "呼，这种心情下恐怕没法执行任务了。",
    "Rollett_Touch2_Skin1": "好，感觉慵懒~",
+   "Rollett_Touch2_Skin2": "有那么值得夸吗，我今天做得这么完美？",
    "Rollett_Touch2_Skin3": "呵，是恰到好处的夸奖呢，主人。",
    "Rollett_Trickcal1": "Trickcal Revive。",
    "Rollett_Trickcal2": "Trickcal。",
@@ -25127,9 +25178,11 @@
    "Polan_DutchRubEnd1_Skin1": "难得外出…！太过分了！",
    "Polan_DutchRubEnd1_Skin2": "我是冠军！",
    "Polan_DutchRubEnd1_Skin3": "您想被紧急弹射出去吗？",
+   "Polan_DutchRubEnd1_Skin4": "今天的目标，说不定要换个人了呢。",
    "Polan_DutchRubEnd3_Skin1": "难得外出…！太过分了！",
    "Polan_DutchRubEnd3_Skin2": "我是冠军！",
    "Polan_DutchRubEnd3_Skin3": "您想被紧急弹射出去吗？",
+   "Polan_DutchRubEnd3_Skin4": "今天的目标，说不定要换个人了呢。",
    "Posher_Affinity7_2": "爱情妙药样品…要喝一次吗？服用后出现头晕、呕吐、智力减退症状及其他二十七种幻觉症状，本公司概不负责。",
    "Posher_Die": "最后的组合是…黄瓜和花生…",
    "Posher_DutchRubEnd1_Skin1": "啊！我正在休息，干嘛这样？！",
@@ -111765,7 +111818,8 @@
    "textJa": "音楽があるならどこへでも",
    "textKo": "",
    "langs": [
-    "ja"
+    "ja",
+    "ko"
    ],
    "group": "养成",
    "skin": "_Skin3",
@@ -112082,7 +112136,8 @@
    "textJa": "こんなこと何度もされるなら、次のパレードには呼びませんよ!",
    "textKo": "",
    "langs": [
-    "ja"
+    "ja",
+    "ko"
    ],
    "group": "互动",
    "skin": "_Skin3",
@@ -112159,7 +112214,8 @@
    "textJa": "こんなこと何度もされるなら、次のパレードには呼びませんよ!",
    "textKo": "",
    "langs": [
-    "ja"
+    "ja",
+    "ko"
    ],
    "group": "互动",
    "skin": "_Skin3",
@@ -112220,7 +112276,8 @@
    "textJa": "こんなこと何度もされるなら、次のパレードには呼びませんよ!",
    "textKo": "",
    "langs": [
-    "ja"
+    "ja",
+    "ko"
    ],
    "group": "互动",
    "skin": "_Skin3",
@@ -112313,7 +112370,8 @@
    "textJa": "装備の提供、感謝するのであります!",
    "textKo": "",
    "langs": [
-    "ja"
+    "ja",
+    "ko"
    ],
    "group": "养成",
    "skin": "_Skin3",
@@ -112486,7 +112544,8 @@
    "textJa": "私がこの町の音楽班隊長であります!",
    "textKo": "",
    "langs": [
-    "ja"
+    "ja",
+    "ko"
    ],
    "group": "养成",
    "skin": "_Skin3",
@@ -112563,7 +112622,8 @@
    "textJa": "私の演奏少し上達したと思う",
    "textKo": "",
    "langs": [
-    "ja"
+    "ja",
+    "ko"
    ],
    "group": "养成",
    "skin": "_Skin3",
@@ -112640,7 +112700,8 @@
    "textJa": "ソロでも大丈夫だと思いませんか?",
    "textKo": "",
    "langs": [
-    "ja"
+    "ja",
+    "ko"
    ],
    "group": "战斗",
    "skin": "_Skin3",
@@ -112717,7 +112778,8 @@
    "textJa": "誰も私の行進を止めることはできないのでありま…",
    "textKo": "",
    "langs": [
-    "ja"
+    "ja",
+    "ko"
    ],
    "group": "养成",
    "skin": "_Skin3",
@@ -113017,7 +113079,8 @@
    "textJa": "一曲演奏しましょうか!",
    "textKo": "",
    "langs": [
-    "ja"
+    "ja",
+    "ko"
    ],
    "group": "养成",
    "skin": "_Skin3",
@@ -114087,7 +114150,8 @@
    "textJa": "もっと練習してきます",
    "textKo": "",
    "langs": [
-    "ja"
+    "ja",
+    "ko"
    ],
    "group": "互动",
    "skin": "_Skin3",
@@ -114164,7 +114228,8 @@
    "textJa": "過酷な仕打ちには音楽で抵抗するのであります!",
    "textKo": "",
    "langs": [
-    "ja"
+    "ja",
+    "ko"
    ],
    "group": "互动",
    "skin": "_Skin3",
@@ -114225,7 +114290,8 @@
    "textJa": "え?私の演奏が気に入らないのでありますか?",
    "textKo": "",
    "langs": [
-    "ja"
+    "ja",
+    "ko"
    ],
    "group": "互动",
    "skin": "_Skin3",
@@ -114318,7 +114384,8 @@
    "textJa": "今後ともさらに努力していく所存であります",
    "textKo": "",
    "langs": [
-    "ja"
+    "ja",
+    "ko"
    ],
    "group": "互动",
    "skin": "_Skin3",
@@ -114395,7 +114462,8 @@
    "textJa": "この演奏をあなたに捧げます",
    "textKo": "",
    "langs": [
-    "ja"
+    "ja",
+    "ko"
    ],
    "group": "互动",
    "skin": "_Skin3",
@@ -114456,7 +114524,8 @@
    "textJa": "へへ、演奏が良かったから褒めてくださるのですか?",
    "textKo": "",
    "langs": [
-    "ja"
+    "ja",
+    "ko"
    ],
    "group": "互动",
    "skin": "_Skin3",
@@ -181521,6 +181590,21 @@
    "alias": ""
   },
   {
+   "key": "Guin_Board_Skin3",
+   "char": "Guin",
+   "name": "涂色板（雪原骑士）",
+   "text": "在哪儿呢？今天我要跑的路段是？",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "养成",
+   "skin": "_Skin3",
+   "skinName": "雪原骑士",
+   "alias": ""
+  },
+  {
    "key": "Guin_Board_Skin4",
    "char": "Guin",
    "name": "涂色板（奔赴大海的冒险）",
@@ -181824,6 +181908,21 @@
    "alias": "Guin_DutchRubEnd2_Skin2"
   },
   {
+   "key": "Guin_DutchRubEnd1_Skin3",
+   "char": "Guin",
+   "name": "爆栗1（雪原骑士）",
+   "text": "啊呀！再这样我可不让你坐后座了哦？",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "互动",
+   "skin": "_Skin3",
+   "skinName": "雪原骑士",
+   "alias": ""
+  },
+  {
    "key": "Guin_DutchRubEnd1_Skin4",
    "char": "Guin",
    "name": "爆栗1（奔赴大海的冒险）",
@@ -181887,6 +181986,21 @@
    "alias": ""
   },
   {
+   "key": "Guin_DutchRubEnd2_Skin3",
+   "char": "Guin",
+   "name": "爆栗（雪原骑士）",
+   "text": "啊呀！再这样我可不让你坐后座了哦？",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "互动",
+   "skin": "_Skin3",
+   "skinName": "雪原骑士",
+   "alias": "Guin_DutchRubEnd1_Skin3"
+  },
+  {
    "key": "Guin_DutchRubEnd2_Skin4",
    "char": "Guin",
    "name": "爆栗（奔赴大海的冒险）",
@@ -181932,6 +182046,21 @@
    "skin": "_Skin2",
    "skinName": "雪国露天温泉",
    "alias": "Guin_DutchRubEnd2_Skin2"
+  },
+  {
+   "key": "Guin_DutchRubEnd3_Skin3",
+   "char": "Guin",
+   "name": "爆栗3（雪原骑士）",
+   "text": "啊呀！再这样我可不让你坐后座了哦？",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "互动",
+   "skin": "_Skin3",
+   "skinName": "雪原骑士",
+   "alias": "Guin_DutchRubEnd1_Skin3"
   },
   {
    "key": "Guin_DutchRubEnd3_Skin4",
@@ -182010,6 +182139,21 @@
    "group": "养成",
    "skin": "_Skin2",
    "skinName": "雪国露天温泉",
+   "alias": ""
+  },
+  {
+   "key": "Guin_Equipment_Skin3",
+   "char": "Guin",
+   "name": "装备（雪原骑士）",
+   "text": "一听见引擎声，心就怦怦跳。",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "养成",
+   "skin": "_Skin3",
+   "skinName": "雪原骑士",
    "alias": ""
   },
   {
@@ -182172,6 +182316,21 @@
    "alias": ""
   },
   {
+   "key": "Guin_Growth1_Skin3",
+   "char": "Guin",
+   "name": "成长（雪原骑士）",
+   "text": "就像变成了自由的风一样！",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "养成",
+   "skin": "_Skin3",
+   "skinName": "雪原骑士",
+   "alias": ""
+  },
+  {
    "key": "Guin_Growth1_Skin4",
    "char": "Guin",
    "name": "成长（奔赴大海的冒险）",
@@ -182232,6 +182391,21 @@
    "group": "养成",
    "skin": "_Skin2",
    "skinName": "雪国露天温泉",
+   "alias": ""
+  },
+  {
+   "key": "Guin_Growth2_Skin3",
+   "char": "Guin",
+   "name": "成长2（雪原骑士）",
+   "text": "要不要顺着本能飙一趟？",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "养成",
+   "skin": "_Skin3",
+   "skinName": "雪原骑士",
    "alias": ""
   },
   {
@@ -182298,6 +182472,21 @@
    "alias": ""
   },
   {
+   "key": "Guin_HeroSkill_Skin3",
+   "char": "Guin",
+   "name": "高年级技能（雪原骑士）",
+   "text": "再把速度提一点吧？",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "战斗",
+   "skin": "_Skin3",
+   "skinName": "雪原骑士",
+   "alias": ""
+  },
+  {
    "key": "Guin_HeroSkill_Skin4",
    "char": "Guin",
    "name": "高年级技能（奔赴大海的冒险）",
@@ -182358,6 +182547,21 @@
    "group": "养成",
    "skin": "_Skin2",
    "skinName": "雪国露天温泉",
+   "alias": ""
+  },
+  {
+   "key": "Guin_HeroUpgrade_Skin3",
+   "char": "Guin",
+   "name": "升星（雪原骑士）",
+   "text": "这一趟骑得真痛快！",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "养成",
+   "skin": "_Skin3",
+   "skinName": "雪原骑士",
    "alias": ""
   },
   {
@@ -182629,6 +182833,21 @@
    "group": "养成",
    "skin": "_Skin2",
    "skinName": "雪国露天温泉",
+   "alias": ""
+  },
+  {
+   "key": "Guin_LevelUp_Skin3",
+   "char": "Guin",
+   "name": "升级（雪原骑士）",
+   "text": "我的速度，你跟得上吗？",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "养成",
+   "skin": "_Skin3",
+   "skinName": "雪原骑士",
    "alias": ""
   },
   {
@@ -183497,6 +183716,21 @@
    "alias": ""
   },
   {
+   "key": "Guin_Touch1_1_Skin3",
+   "char": "Guin",
+   "name": "薅脸2（雪原骑士）",
+   "text": "脸肿起来就戴不上头盔了呀。",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "互动",
+   "skin": "_Skin3",
+   "skinName": "雪原骑士",
+   "alias": ""
+  },
+  {
    "key": "Guin_Touch1_1_Skin4",
    "char": "Guin",
    "name": "薅脸2（奔赴大海的冒险）",
@@ -183560,6 +183794,21 @@
    "alias": ""
   },
   {
+   "key": "Guin_Touch1_2_Skin3",
+   "char": "Guin",
+   "name": "薅脸3（雪原骑士）",
+   "text": "说是开玩笑，也太捉弄人了吧。",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "互动",
+   "skin": "_Skin3",
+   "skinName": "雪原骑士",
+   "alias": ""
+  },
+  {
    "key": "Guin_Touch1_2_Skin4",
    "char": "Guin",
    "name": "薅脸3（奔赴大海的冒险）",
@@ -183604,6 +183853,21 @@
    "group": "互动",
    "skin": "_Skin2",
    "skinName": "雪国露天温泉",
+   "alias": ""
+  },
+  {
+   "key": "Guin_Touch1_Skin3",
+   "char": "Guin",
+   "name": "薅脸1（雪原骑士）",
+   "text": "呜哇！呜哇！脸颊好酸……",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "互动",
+   "skin": "_Skin3",
+   "skinName": "雪原骑士",
    "alias": ""
   },
   {
@@ -183686,6 +183950,21 @@
    "alias": ""
   },
   {
+   "key": "Guin_Touch2_1_Skin3",
+   "char": "Guin",
+   "name": "抚摸2（雪原骑士）",
+   "text": "感觉疲劳全都被甩掉了！",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "互动",
+   "skin": "_Skin3",
+   "skinName": "雪原骑士",
+   "alias": ""
+  },
+  {
    "key": "Guin_Touch2_1_Skin4",
    "char": "Guin",
    "name": "抚摸2（奔赴大海的冒险）",
@@ -183749,6 +184028,21 @@
    "alias": ""
   },
   {
+   "key": "Guin_Touch2_2_Skin3",
+   "char": "Guin",
+   "name": "抚摸3（雪原骑士）",
+   "text": "是帮我整理头发吗？谢谢啦。",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "互动",
+   "skin": "_Skin3",
+   "skinName": "雪原骑士",
+   "alias": ""
+  },
+  {
    "key": "Guin_Touch2_2_Skin4",
    "char": "Guin",
    "name": "抚摸3（奔赴大海的冒险）",
@@ -183793,6 +184087,21 @@
    "group": "互动",
    "skin": "_Skin2",
    "skinName": "雪国露天温泉",
+   "alias": ""
+  },
+  {
+   "key": "Guin_Touch2_Skin3",
+   "char": "Guin",
+   "name": "抚摸（雪原骑士）",
+   "text": "这种感觉，倒也不坏呢？",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "互动",
+   "skin": "_Skin3",
+   "skinName": "雪原骑士",
    "alias": ""
   },
   {
@@ -204818,7 +205127,8 @@
    "textJa": "少しくらいのんびり生きるのも 悪くないかもしれません",
    "textKo": "",
    "langs": [
-    "ja"
+    "ja",
+    "ko"
    ],
    "group": "养成",
    "skin": "_Skin2",
@@ -305640,6 +305950,7 @@
    "textJa": "女王陛下万歳！",
    "textKo": "여왕 전하 만세!",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "互动",
@@ -305655,6 +305966,7 @@
    "textJa": "エルフィンランドは私が守る！",
    "textKo": "에르피엔을 지킨다!",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "互动",
@@ -305670,6 +305982,7 @@
    "textJa": "近衛隊長のポランであります！",
    "textKo": "경비대장 폴랑입니다!",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "互动",
@@ -305685,6 +305998,7 @@
    "textJa": "なぜ近衛隊長をしているのか、ですか？ 女王陛下のお側にいられるからです！",
    "textKo": "왜 경비대장을 하냐고요? 여왕 전하를 볼 수 있기 때문입니다!",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "互动",
@@ -305700,6 +306014,7 @@
    "textJa": "エルフィンランドが帝国になっていたら……皆が幸せだっただろうに……。",
    "textKo": "에르피엔이 황제국이 되었다면… 모두가 행복했을 텐데….",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "互动",
@@ -305715,6 +306030,7 @@
    "textJa": "教主様、いつも女王様を気にかけてくださり感謝いたします。",
    "textKo": "교주님, 항상 여왕님을 챙겨주셔서 감사합니다.",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "互动",
@@ -305730,6 +306046,7 @@
    "textJa": "私の勝利がエルフィンランドの勝利そのものだ！ 敗北はない！",
    "textKo": "나의 승리가 곧 에르피엔의 승리! 패배는 없다!",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "互动",
@@ -305745,6 +306062,7 @@
    "textJa": "ポップキャンディの間にニンジンフライを紛れ込ませるとは！ これは魔女たちの仕業だ！",
    "textKo": "막대 사탕 사이에 당근 튀김을 섞어놓다니! 마녀들의 짓이야!",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "互动",
@@ -305760,6 +306078,7 @@
    "textJa": "女王様は完璧なお方です。惜しい点があるとすれば、棘のない薔薇のようだとでも言いましょうか？",
    "textKo": "여왕님은 너무 완벽하셔. 아쉬운 게 있다면 가시가 없는 장미 같달까?",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "互动",
@@ -305783,6 +306102,51 @@
    "alias": "Polan_Affinity7"
   },
   {
+   "key": "Polan_AffinityExpansion1",
+   "char": "Polan",
+   "name": "好感度扩展1",
+   "text": "教主大人，起床时间到了。请起身，起床！",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ja"
+   ],
+   "group": "互动",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Polan_AffinityExpansion2",
+   "char": "Polan",
+   "name": "好感度扩展2",
+   "text": "教主大人，愿您今日也精神饱满地醒来，度过美好的一天。",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ja"
+   ],
+   "group": "互动",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Polan_AffinityExpansion3",
+   "char": "Polan",
+   "name": "好感度扩展3",
+   "text": "立正！现在开始晨间点名。点名之后是晨跑！完毕！",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ja"
+   ],
+   "group": "互动",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
    "key": "Polan_Anger1",
    "char": "Polan",
    "name": "生气1",
@@ -305790,6 +306154,7 @@
    "textJa": "ありがとうございます",
    "textKo": "감사합니다.",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "情绪",
@@ -305805,6 +306170,7 @@
    "textJa": "ちっ",
    "textKo": "치!",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "情绪",
@@ -305820,6 +306186,7 @@
    "textJa": "何よ？",
    "textKo": "뭐야?",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "情绪",
@@ -305835,6 +306202,7 @@
    "textJa": "うふふ",
    "textKo": "후후.",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "情绪",
@@ -305850,6 +306218,7 @@
    "textJa": "ひひひ。",
    "textKo": "히히히",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "情绪",
@@ -305865,6 +306234,7 @@
    "textJa": "この服、似合ってる？似合ってるよね？すごく恥ずかしい…",
    "textKo": "이 옷 내게 잘 어울릴까? 잘 어울리겠지? 부끄러운데…",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "剧情",
@@ -305910,6 +306280,7 @@
    "textJa": "好き、嫌い、好き、嫌い、好き…",
    "textKo": "좋아한다, 안 한다, 좋아한다, 안 한다, 좋아한다…",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "剧情",
@@ -305955,6 +306326,7 @@
    "textJa": "くらえ！",
    "textKo": "받아라!",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "战斗",
@@ -306030,6 +306402,7 @@
    "textJa": "ふっ！",
    "textKo": "힛…",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "战斗",
@@ -306165,6 +306538,7 @@
    "textJa": "お誕生日おめでとうございます、教主様。これからも女王陛下とエルフィエンをしっかりお支えください。",
    "textKo": "생신 축하드립니다, 교주님. 앞으로도 여왕님과 에르피엔을 잘 뒷받침해 주십시오.",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "剧情",
@@ -306180,6 +306554,7 @@
    "textJa": "こちらへ行けばよろしいのでしょうか？",
    "textKo": "이쪽으로 가면 되겠습니까?",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "养成",
@@ -306195,6 +306570,7 @@
    "textJa": "お出かけ先はあちらですか？",
    "textKo": "나들이 장소는 저쪽인가요?",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "养成",
@@ -306210,6 +306586,7 @@
    "textJa": "重くない！私が走る！",
    "textKo": "무겁지 않습니다! 달리겠습니다!",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "养成",
@@ -306225,11 +306602,28 @@
    "textJa": "着陸時は席にお座りください。",
    "textKo": "착륙 시엔 자리에 앉아주십시오.",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "养成",
    "skin": "_Skin3",
    "skinName": "苍空的操作员",
+   "alias": ""
+  },
+  {
+   "key": "Polan_Board_Skin4",
+   "char": "Polan",
+   "name": "涂色板（午夜狙击手）",
+   "text": "请指定我的任务地点。",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ja",
+    "ko"
+   ],
+   "group": "养成",
+   "skin": "_Skin4",
+   "skinName": "午夜狙击手",
    "alias": ""
   },
   {
@@ -306240,6 +306634,7 @@
    "textJa": "女王様?",
    "textKo": "여왕님!",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "剧情",
@@ -306255,6 +306650,7 @@
    "textJa": "司祭長。",
    "textKo": "사제장.",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "剧情",
@@ -306270,6 +306666,7 @@
    "textJa": "あなた",
    "textKo": "NO!",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "剧情",
@@ -306285,6 +306682,7 @@
    "textJa": "教主様。",
    "textKo": "교주님.",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "剧情",
@@ -306300,6 +306698,7 @@
    "textJa": "教主様？",
    "textKo": "교주님?",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "剧情",
@@ -306315,6 +306714,7 @@
    "textJa": "教主様。",
    "textKo": "교주님.",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "剧情",
@@ -306330,6 +306730,7 @@
    "textJa": "教主様！",
    "textKo": "교주님!",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "剧情",
@@ -306345,6 +306746,7 @@
    "textJa": "教主様。",
    "textKo": "교주님.",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "剧情",
@@ -306360,6 +306762,7 @@
    "textJa": "私の力が必要でしたら！",
    "textKo": "제 힘이 필요하시다면!",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "养成",
@@ -306375,6 +306778,7 @@
    "textJa": "戦術的に良い選択ですね。",
    "textKo": "전술적으로 좋은 선택이군요.",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "养成",
@@ -306390,6 +306794,7 @@
    "textJa": "私の近衛隊が……敗北するとは！",
    "textKo": "내 경비대가… 패배하다니!",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "战斗",
@@ -306405,6 +306810,7 @@
    "textJa": "指揮は完璧だったはずなのに……",
    "textKo": "지휘는 분명 완벽했을 텐데….",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "战斗",
@@ -306435,6 +306841,7 @@
    "textJa": "このまま引き下がるわけには……。",
    "textKo": "이대로 물러날 수는….",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "战斗",
@@ -306450,6 +306857,7 @@
    "textJa": "女王様を……守らなければ……。",
    "textKo": "여왕님을… 지켜야 하는데….",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "战斗",
@@ -306465,6 +306873,7 @@
    "textJa": "あっ……",
    "textKo": "아...빠...",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "互动",
@@ -306518,6 +306927,22 @@
    "alias": "Polan_DutchRubEnd2_Skin3"
   },
   {
+   "key": "Polan_DutchRubEnd1_Skin4",
+   "char": "Polan",
+   "name": "爆栗1（午夜狙击手）",
+   "text": "今天的目标，说不定要换个人了呢。",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ja",
+    "ko"
+   ],
+   "group": "互动",
+   "skin": "_Skin4",
+   "skinName": "午夜狙击手",
+   "alias": "Polan_DutchRubEnd2_Skin4"
+  },
+  {
    "key": "Polan_DutchRubEnd2",
    "char": "Polan",
    "name": "爆栗",
@@ -306525,6 +306950,7 @@
    "textJa": "不意打ちとは、なんて卑劣な！",
    "textKo": "이런 식으로 기습하다니, 치사하십니다!",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "互动",
@@ -306540,6 +306966,7 @@
    "textJa": "せっかくのお出かけなのに…！ひどすぎる！",
    "textKo": "모처럼 나들이인데…! 너무 하십니다!",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "互动",
@@ -306555,6 +306982,7 @@
    "textJa": "私がチャンピオンだ！",
    "textKo": "저 우승자란 말입니다!",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "互动",
@@ -306570,11 +306998,28 @@
    "textJa": "緊急射出されたいのですか？",
    "textKo": "긴급 사출 당하고 싶으신 겁니까?",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "互动",
    "skin": "_Skin3",
    "skinName": "苍空的操作员",
+   "alias": ""
+  },
+  {
+   "key": "Polan_DutchRubEnd2_Skin4",
+   "char": "Polan",
+   "name": "爆栗（午夜狙击手）",
+   "text": "今天的目标，说不定要换个人了呢。",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ja",
+    "ko"
+   ],
+   "group": "互动",
+   "skin": "_Skin4",
+   "skinName": "午夜狙击手",
    "alias": ""
   },
   {
@@ -306623,6 +307068,22 @@
    "alias": "Polan_DutchRubEnd2_Skin3"
   },
   {
+   "key": "Polan_DutchRubEnd3_Skin4",
+   "char": "Polan",
+   "name": "爆栗3（午夜狙击手）",
+   "text": "今天的目标，说不定要换个人了呢。",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ja",
+    "ko"
+   ],
+   "group": "互动",
+   "skin": "_Skin4",
+   "skinName": "午夜狙击手",
+   "alias": "Polan_DutchRubEnd2_Skin4"
+  },
+  {
    "key": "Polan_Eat1",
    "char": "Polan",
    "name": "进食1",
@@ -306630,6 +307091,7 @@
    "textJa": "ん？",
    "textKo": "어?",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "互动",
@@ -306645,6 +307107,7 @@
    "textJa": "今回の補給品は質が良いですね。",
    "textKo": "이번 보급품은 품질이 좋군요.",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "养成",
@@ -306660,6 +307123,7 @@
    "textJa": "贈り物ありがたく頂戴します。後日必ずお返しを…",
    "textKo": "선물 감사히 받겠습니다. 나중에 꼭 보답을…",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "养成",
@@ -306675,6 +307139,7 @@
    "textJa": "私のために用意してくれたのか？ありがとう！",
    "textKo": "저를 위해 마련해 주신 겁니까? 감사합니다!",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "养成",
@@ -306690,11 +307155,28 @@
    "textJa": "この服の模範になってみせます！",
    "textKo": "이 옷에 모범이 되겠습니다!",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "养成",
    "skin": "_Skin3",
    "skinName": "苍空的操作员",
+   "alias": ""
+  },
+  {
+   "key": "Polan_Equipment_Skin4",
+   "char": "Polan",
+   "name": "装备（午夜狙击手）",
+   "text": "这次任务，能完成得更漂亮。",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ja",
+    "ko"
+   ],
+   "group": "养成",
+   "skin": "_Skin4",
+   "skinName": "午夜狙击手",
    "alias": ""
   },
   {
@@ -306705,6 +307187,7 @@
    "textJa": "ポラン。",
    "textKo": "폴랑.",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "养成",
@@ -306720,6 +307203,7 @@
    "textJa": "勝利を望むなら、全てを懸けなければなりません。",
    "textKo": "승리를 원한다면 모든 것을 걸어야 합니다.",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "养成",
@@ -306735,6 +307219,7 @@
    "textJa": "妖精王国を守るためなら、何であろうと。",
    "textKo": "요정 왕국의 수호를 위해서라면 그 무엇이라도.",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "养成",
@@ -306750,6 +307235,7 @@
    "textJa": "私の名は",
    "textKo": "제 이름은…",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "养成",
@@ -306765,6 +307251,7 @@
    "textJa": "はじめまして",
    "textKo": "반갑습니다.",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "剧情",
@@ -306780,6 +307267,7 @@
    "textJa": "妖精王国警備隊長、ポラン。",
    "textKo": "요정 왕국 경비대장 폴랑.",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "养成",
@@ -306795,6 +307283,7 @@
    "textJa": "女王様に相応しい力を得るまで……！",
    "textKo": "여왕님께 걸맞는 힘을 가질 때까지…!",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "养成",
@@ -306810,6 +307299,7 @@
    "textJa": "今日のデート……いや、お出かけ……よろしくお願いします。",
    "textKo": "오늘 데이트... 아니, 나들이... 잘 부탁드립니다.",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "养成",
@@ -306825,6 +307315,7 @@
    "textJa": "勝利のために成長します。",
    "textKo": "승리를 위해 성장합니다.",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "养成",
@@ -306840,11 +307331,28 @@
    "textJa": "抜かりのない旅をお約束いたします。",
    "textKo": "빈틈없는 여행을 약속드리죠.",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "养成",
    "skin": "_Skin3",
    "skinName": "苍空的操作员",
+   "alias": ""
+  },
+  {
+   "key": "Polan_Growth1_Skin4",
+   "char": "Polan",
+   "name": "成长（午夜狙击手）",
+   "text": "目标，交给我就好。",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ja",
+    "ko"
+   ],
+   "group": "养成",
+   "skin": "_Skin4",
+   "skinName": "午夜狙击手",
    "alias": ""
   },
   {
@@ -306855,6 +307363,7 @@
    "textJa": "これ以上昇進する席はありませんが、成長は続けるに越したことはありません。",
    "textKo": "더 진급할 자리는 없지만 성장은 꾸준한 게 좋지요.",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "养成",
@@ -306870,6 +307379,7 @@
    "textJa": "本日は私が補佐いたします。どうぞお任せください。",
    "textKo": "금일은 제가 보좌해드리겠습니다. 맡겨만 주시죠.",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "养成",
@@ -306885,6 +307395,7 @@
    "textJa": "槍がさらに軽く感じられます。",
    "textKo": "창이 더 가볍게 느껴지는군요.",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "养成",
@@ -306900,11 +307411,28 @@
    "textJa": "最高のサービスでおもてなしいたします。",
    "textKo": "최고의 서비스로 모시겠습니다.",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "养成",
    "skin": "_Skin3",
    "skinName": "苍空的操作员",
+   "alias": ""
+  },
+  {
+   "key": "Polan_Growth2_Skin4",
+   "char": "Polan",
+   "name": "成长2（午夜狙击手）",
+   "text": "我会以专业水准完成任务。",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ja",
+    "ko"
+   ],
+   "group": "养成",
+   "skin": "_Skin4",
+   "skinName": "午夜狙击手",
    "alias": ""
   },
   {
@@ -306915,6 +307443,7 @@
    "textJa": "新しい戦術を試せそうです。",
    "textKo": "새로운 전술을 시험해볼 수 있겠습니다.",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "战斗",
@@ -306930,6 +307459,7 @@
    "textJa": "休息も学びになる！",
    "textKo": "쉬면서도 배울 것들이 있는 법이죠!",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "战斗",
@@ -306945,6 +307475,7 @@
    "textJa": "技術がさらに磨かれた。",
    "textKo": "테크닉이 한층 더 노련해졌군요.",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "战斗",
@@ -306960,11 +307491,28 @@
    "textJa": "オーダーがより正確になりました。",
    "textKo": "오더가 더 정확해졌습니다.",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "战斗",
    "skin": "_Skin3",
    "skinName": "苍空的操作员",
+   "alias": ""
+  },
+  {
+   "key": "Polan_HeroSkill_Skin4",
+   "char": "Polan",
+   "name": "高年级技能（午夜狙击手）",
+   "text": "我的字典里，没有『失败』和『不可能』。",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ja",
+    "ko"
+   ],
+   "group": "战斗",
+   "skin": "_Skin4",
+   "skinName": "午夜狙击手",
    "alias": ""
   },
   {
@@ -306975,6 +307523,7 @@
    "textJa": "この力は……エルフィンランドを守るために！",
    "textKo": "이 힘은… 에르피엔의 수호를 위해!",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "养成",
@@ -306990,6 +307539,7 @@
    "textJa": "今日はこの力をあなたに使います。",
    "textKo": "오늘만큼은 이 힘을 당신을 위해 쓰도록 하죠.",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "养成",
@@ -307005,6 +307555,7 @@
    "textJa": "私はもっと強い騎士になる。",
    "textKo": "저는 더 강한 기사가 될 겁니다.",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "养成",
@@ -307020,11 +307571,28 @@
    "textJa": "昇進ですね。ありがとうございます！",
    "textKo": "승진이군요. 감사합니다!",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "养成",
    "skin": "_Skin3",
    "skinName": "苍空的操作员",
+   "alias": ""
+  },
+  {
+   "key": "Polan_HeroUpgrade_Skin4",
+   "char": "Polan",
+   "name": "升星（午夜狙击手）",
+   "text": "用更高的命中率，压制目标。",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ja",
+    "ko"
+   ],
+   "group": "养成",
+   "skin": "_Skin4",
+   "skinName": "午夜狙击手",
    "alias": ""
   },
   {
@@ -307035,6 +307603,7 @@
    "textJa": "んっ",
    "textKo": "읏!",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "战斗",
@@ -307050,6 +307619,7 @@
    "textJa": "うっ",
    "textKo": "윽!",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "战斗",
@@ -307065,6 +307635,7 @@
    "textJa": "ぐっ！",
    "textKo": "끅!",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "战斗",
@@ -307080,6 +307651,7 @@
    "textJa": "うわっ！",
    "textKo": "으아!",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "战斗",
@@ -307095,6 +307667,7 @@
    "textJa": "ダメ！",
    "textKo": "안 돼!",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "战斗",
@@ -307110,6 +307683,7 @@
    "textJa": "ん?",
    "textKo": "음?",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "情绪",
@@ -307125,6 +307699,7 @@
    "textJa": "ん？",
    "textKo": "응?",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "情绪",
@@ -307140,6 +307715,7 @@
    "textJa": "ん?",
    "textKo": "음?",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "情绪",
@@ -307155,6 +307731,7 @@
    "textJa": "うふふ",
    "textKo": "후후.",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "情绪",
@@ -307170,6 +307747,7 @@
    "textJa": "えへへっ！",
    "textKo": "에헤헤!",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "情绪",
@@ -307185,6 +307763,7 @@
    "textJa": "いいわ。",
    "textKo": "좋군.",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "情绪",
@@ -307200,6 +307779,7 @@
    "textJa": "いいですね。",
    "textKo": "좋습니다.",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "情绪",
@@ -307215,6 +307795,7 @@
    "textJa": "あはははっ！",
    "textKo": "하하하!",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "情绪",
@@ -307230,6 +307811,7 @@
    "textJa": "日々の鍛錬は、戦いの基本！",
    "textKo": "꾸준한 단련은 곧 싸움의 기본!",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "养成",
@@ -307245,6 +307827,7 @@
    "textJa": "これでより良くお守りできます。",
    "textKo": "이것으로 더 잘 지켜드릴 수 있게 되었군요.",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "养成",
@@ -307260,6 +307843,7 @@
    "textJa": "次の試合は必ず勝つ。",
    "textKo": "다음 시합에서도 꼭 이기겠습니다.",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "养成",
@@ -307275,11 +307859,28 @@
    "textJa": "安心してお任せください！",
    "textKo": "믿고 맡겨주십시오!",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "养成",
    "skin": "_Skin3",
    "skinName": "苍空的操作员",
+   "alias": ""
+  },
+  {
+   "key": "Polan_LevelUp_Skin4",
+   "char": "Polan",
+   "name": "升级（午夜狙击手）",
+   "text": "交给我，准没错。",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ja",
+    "ko"
+   ],
+   "group": "养成",
+   "skin": "_Skin4",
+   "skinName": "午夜狙击手",
    "alias": ""
   },
   {
@@ -307290,6 +307891,7 @@
    "textJa": "エルフィン女王陛下とエルフィエンのためなら、何でもできます。",
    "textKo": "에르핀 여왕님과 에르피엔을 위해서라면 무엇이든 할 수 있습니다.",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "剧情",
@@ -307305,6 +307907,7 @@
    "textJa": "妖精王国警備隊、本日も異常なし。",
    "textKo": "요정 왕국 경비대, 오늘도 이상 무.",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "剧情",
@@ -307320,6 +307923,7 @@
    "textJa": "女王陛下にお会いに来たのですか？え？私ですか？",
    "textKo": "여왕님을 뵈러 오셨습니까? 네? 저 말입니까?",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "剧情",
@@ -307335,6 +307939,7 @@
    "textJa": "女王陛下はどちらに？",
    "textKo": "여왕님은 어디 계시지?",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "剧情",
@@ -307350,6 +307955,7 @@
    "textJa": "違う。",
    "textKo": "아니",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "情绪",
@@ -307365,6 +307971,7 @@
    "textJa": "間違っている。",
    "textKo": "틀렸다.",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "情绪",
@@ -307380,6 +307987,7 @@
    "textJa": "そうではありません。",
    "textKo": "아닙니다.",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "情绪",
@@ -307395,6 +308003,7 @@
    "textJa": "いいよ！",
    "textKo": "좋아!",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "情绪",
@@ -307410,6 +308019,7 @@
    "textJa": "そう!",
    "textKo": "그래!",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "情绪",
@@ -307425,6 +308035,7 @@
    "textJa": "そうだろ",
    "textKo": "그렇지?",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "情绪",
@@ -307440,6 +308051,7 @@
    "textJa": "ありがとうございます",
    "textKo": "감사합니다.",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "情绪",
@@ -307455,6 +308067,7 @@
    "textJa": "できた！",
    "textKo": "됐어!",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "情绪",
@@ -307470,6 +308083,7 @@
    "textJa": "発射！",
    "textKo": "발사!",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "战斗",
@@ -307515,6 +308129,7 @@
    "textJa": "ん？",
    "textKo": "어?",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "战斗",
@@ -307545,6 +308160,7 @@
    "textJa": "女王陛下のために！",
    "textKo": "여왕님을 위해!",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "战斗",
@@ -307590,6 +308206,7 @@
    "textJa": "ふん！",
    "textKo": "흥!",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "战斗",
@@ -307695,6 +308312,7 @@
    "textJa": "妖精王国に敬礼！",
    "textKo": "요정 왕국에 경례!",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "战斗",
@@ -307755,6 +308373,7 @@
    "textJa": "ふん！",
    "textKo": "흥!",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "战斗",
@@ -307770,6 +308389,7 @@
    "textJa": "ひっ！",
    "textKo": "힛!",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "战斗",
@@ -307785,6 +308405,7 @@
    "textJa": "はあっ！",
    "textKo": "하앗!",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "战斗",
@@ -307800,6 +308421,7 @@
    "textJa": "はあっ！",
    "textKo": "핫!",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "战斗",
@@ -307815,9 +308437,25 @@
    "textJa": "エルフィエンのために！",
    "textKo": "에르피엔을 위하여!",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "战斗",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Polan_SolveHomework",
+   "char": "Polan",
+   "name": "做作业",
+   "text": "已按惯例处理完毕，教主大人。",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ja"
+   ],
+   "group": "其他",
    "skin": "",
    "skinName": "",
    "alias": ""
@@ -307830,6 +308468,7 @@
    "textJa": "ふん！",
    "textKo": "흥!",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "情绪",
@@ -307845,6 +308484,7 @@
    "textJa": "あっ……",
    "textKo": "이런...",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "情绪",
@@ -307860,6 +308500,7 @@
    "textJa": "ダメよ……",
    "textKo": "안 돼…",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "情绪",
@@ -307875,6 +308516,7 @@
    "textJa": "ふっふっふっふっ",
    "textKo": "으흐흫",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "情绪",
@@ -307890,6 +308532,7 @@
    "textJa": "ひひひ。",
    "textKo": "히히히",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "情绪",
@@ -307905,6 +308548,7 @@
    "textJa": "すまない。",
    "textKo": "미안하군.",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "剧情",
@@ -307920,6 +308564,7 @@
    "textJa": "申し訳ありません。",
    "textKo": "죄송합니다.",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "剧情",
@@ -307935,6 +308580,7 @@
    "textJa": "エルフィンランド近衛隊長のポラン、出陣！",
    "textKo": "에르피엔 경비대장 폴랑, 출전!",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "养成",
@@ -307950,6 +308596,7 @@
    "textJa": "全員、指示に従って陣形を整えろ！",
    "textKo": "모두 지시에 맞춰 진형을 갖춰라!",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "养成",
@@ -307965,6 +308612,7 @@
    "textJa": "出陣の時間です。",
    "textKo": "출정의 시간입니다.",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "养成",
@@ -307980,6 +308628,7 @@
    "textJa": "うぅ……うぅ……",
    "textKo": "으... 으...",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "情绪",
@@ -307995,6 +308644,7 @@
    "textJa": "うわっ！",
    "textKo": "으앗",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "情绪",
@@ -308010,6 +308660,7 @@
    "textJa": "",
    "textKo": "교주님 경비대장 폴랑입니다. 업무보고 차원에서 연락드린 것은 아니고 교주님께 감사의 인사를 드리고자 연락드렸습니다. 매번 사제장과 함께 왕국과 교단의 대외적인 업무 및 외교 활동에 힘써 주셔서 감사합니다. 교주님의 은총에 왕국과 교단이 나날이 번창하고 있습니다. 경비대장으로서 요정 왕국의 위상이 높아지는 것을 보는 것 만큼 뿌듯한 일은 없을 겁니다. 이제 교주님께서 없던 때는 떠올릴 수도 없게 되었습니다. 교주님, 교주님께서 평소에 바쁘신 것은 알지만 시간을 내주실 수는 있으신지요? 공적인 이유로 시간을 내어달라는 것은 아닙니다. 개인적으로 교주님과 함께 시간을 보내고 싶은 기분이어서요. 요즘에는 휴가를 내도 딱히 할 일이 없어서 교주님께서 어울려주신다면 좋을 것 같습니다. 긴 이야기 들어주셔서 감사합니다 교주님",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "剧情",
@@ -308025,6 +308676,7 @@
    "textJa": "くすぐったい！やめろ！",
    "textKo": "간지럽다! 그만해라!",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "互动",
@@ -308040,6 +308692,7 @@
    "textJa": "もう",
    "textKo": "으휴...",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "互动",
@@ -308055,6 +308708,7 @@
    "textJa": "うっ、近衛隊長の権威を守らせてください！",
    "textKo": "으윽, 경비대장의 권위를 지켜주십시오!",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "互动",
@@ -308070,6 +308724,7 @@
    "textJa": "できれば、部下のいないところで…",
    "textKo": "가능하면 부하들이 없는 곳에서 부탁드립니다….",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "互动",
@@ -308085,6 +308740,7 @@
    "textJa": "お出かけ中はただ油断していただけだ。次は捕まらない。",
    "textKo": "나들이 중이라 바, 방심했을 뿐입니다. 다음에는 안 당할 겁니다.",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "互动",
@@ -308100,6 +308756,7 @@
    "textJa": "勝利のためなら、この程度の屈辱など何でもない！",
    "textKo": "승리를 위해서라면 이 정도 굴욕쯤은!",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "互动",
@@ -308115,11 +308772,28 @@
    "textJa": "乗務員へのいたずらは禁止です！",
    "textKo": "승무원에게 장난은 금지입니다!",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "互动",
    "skin": "_Skin3",
    "skinName": "苍空的操作员",
+   "alias": ""
+  },
+  {
+   "key": "Polan_Touch1_1_Skin4",
+   "char": "Polan",
+   "name": "薅脸2（午夜狙击手）",
+   "text": "我才不会喊疼。",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ja",
+    "ko"
+   ],
+   "group": "互动",
+   "skin": "_Skin4",
+   "skinName": "午夜狙击手",
    "alias": ""
   },
   {
@@ -308130,6 +308804,7 @@
    "textJa": "勤務中に居眠りはしないから、わざわざ引っ張らなくていい。",
    "textKo": "근무 중엔 졸지 않으니 굳이 안 당겨주셔도 됩니다.",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "互动",
@@ -308145,6 +308820,7 @@
    "textJa": "せっかくの装いが台無しになる。",
    "textKo": "애써 꾸몄는데 망가지겠어요.",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "互动",
@@ -308160,6 +308836,7 @@
    "textJa": "リラックスさせようとしてくれているのか？",
    "textKo": "긴장 풀어주시려는 겁니까?",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "互动",
@@ -308175,11 +308852,28 @@
    "textJa": "困りましたね…",
    "textKo": "곤란하군요….",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "互动",
    "skin": "_Skin3",
    "skinName": "苍空的操作员",
+   "alias": ""
+  },
+  {
+   "key": "Polan_Touch1_2_Skin4",
+   "char": "Polan",
+   "name": "薅脸3（午夜狙击手）",
+   "text": "这点程度，还动摇不了我！",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ja",
+    "ko"
+   ],
+   "group": "互动",
+   "skin": "_Skin4",
+   "skinName": "午夜狙击手",
    "alias": ""
   },
   {
@@ -308190,6 +308884,7 @@
    "textJa": "気を緩めるなと注意しているのですか？",
    "textKo": "긴장의 끈을 놓지 말라는 것인가요?",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "互动",
@@ -308205,6 +308900,7 @@
    "textJa": "教主は何も怖がらない。",
    "textKo": "교주님은 두려움이 없으시군요.",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "互动",
@@ -308220,11 +308916,28 @@
    "textJa": "ああっ、無線機が！",
    "textKo": "아앗, 무전기가!",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "互动",
    "skin": "_Skin3",
    "skinName": "苍空的操作员",
+   "alias": ""
+  },
+  {
+   "key": "Polan_Touch1_Skin4",
+   "char": "Polan",
+   "name": "薅脸1（午夜狙击手）",
+   "text": "喂、这样……我还怎么保持冷静啊……",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ja",
+    "ko"
+   ],
+   "group": "互动",
+   "skin": "_Skin4",
+   "skinName": "午夜狙击手",
    "alias": ""
   },
   {
@@ -308235,6 +308948,7 @@
    "textJa": "ど、どうしましたか？",
    "textKo": "무, 무슨 일이십니까?",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "互动",
@@ -308250,6 +308964,7 @@
    "textJa": "このような労い方は……少し慣れませんね。",
    "textKo": "이런 식의 치하는… 좀 낯설군요.",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "互动",
@@ -308265,6 +308980,7 @@
    "textJa": "まさかあなたの手がこんなに温かいとは。",
    "textKo": "몰랐는데 손이 따뜻하시군요.",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "互动",
@@ -308280,6 +308996,7 @@
    "textJa": "訓練の後は汗だくに決まってる…",
    "textKo": "수련하고 와서 땀이 났을 텐데…",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "互动",
@@ -308295,11 +309012,28 @@
    "textJa": "信頼してくださりありがとうございます。",
    "textKo": "신뢰해 주셔서 감사합니다.",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "互动",
    "skin": "_Skin3",
    "skinName": "苍空的操作员",
+   "alias": ""
+  },
+  {
+   "key": "Polan_Touch2_1_Skin4",
+   "char": "Polan",
+   "name": "抚摸2（午夜狙击手）",
+   "text": "心里那点犹豫，好像散开了。",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ja",
+    "ko"
+   ],
+   "group": "互动",
+   "skin": "_Skin4",
+   "skinName": "午夜狙击手",
    "alias": ""
   },
   {
@@ -308310,6 +309044,7 @@
    "textJa": "まあ……お望みの分だけなさってください。",
    "textKo": "뭐… 원하시는 만큼만 하십시오.",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "互动",
@@ -308325,6 +309060,7 @@
    "textJa": "お出かけのせいかもしれない…心が温かくなっている。",
    "textKo": "나들이라 그런가… 마음이 따뜻해지는군요.",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "互动",
@@ -308340,6 +309076,7 @@
    "textJa": "勝利よりも甘い感触。",
    "textKo": "승리보다 더 달콤한 손길입니다.",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "互动",
@@ -308355,11 +309092,28 @@
    "textJa": "雲に抱かれている気分です。",
    "textKo": "구름에 안긴 기분입니다.",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "互动",
    "skin": "_Skin3",
    "skinName": "苍空的操作员",
+   "alias": ""
+  },
+  {
+   "key": "Polan_Touch2_2_Skin4",
+   "char": "Polan",
+   "name": "抚摸3（午夜狙击手）",
+   "text": "这就是所谓的信任吗？",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ja",
+    "ko"
+   ],
+   "group": "互动",
+   "skin": "_Skin4",
+   "skinName": "午夜狙击手",
    "alias": ""
   },
   {
@@ -308370,6 +309124,7 @@
    "textJa": "頭の花びらを払ってくれているのですか？",
    "textKo": "머리에 꽃잎이라도 떨어져서 털어주시는 건가요?",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "互动",
@@ -308385,6 +309140,7 @@
    "textJa": "はあ…試合にもっと集中できる。",
    "textKo": "하아… 더 집중해서 시합할 수 있겠습니다.",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "互动",
@@ -308400,11 +309156,28 @@
    "textJa": "心が落ち着きますね。",
    "textKo": "마음이 차분해지는군요.",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "互动",
    "skin": "_Skin3",
    "skinName": "苍空的操作员",
+   "alias": ""
+  },
+  {
+   "key": "Polan_Touch2_Skin4",
+   "char": "Polan",
+   "name": "抚摸（午夜狙击手）",
+   "text": "今天的任务，看来能顺利收工。",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ja",
+    "ko"
+   ],
+   "group": "互动",
+   "skin": "_Skin4",
+   "skinName": "午夜狙击手",
    "alias": ""
   },
   {
@@ -308415,6 +309188,7 @@
    "textJa": "トリッカル・もちもちほっペ大作戦。",
    "textKo": "트릭컬 리바이브.",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "养成",
@@ -308430,6 +309204,7 @@
    "textJa": "トリッカル。",
    "textKo": "트릭컬.",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "养成",
@@ -308445,6 +309220,7 @@
    "textJa": "照準完了！撃て！",
    "textKo": "조준 완료! 발포!",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "战斗",
@@ -308475,6 +309251,7 @@
    "textJa": "せやああっ！",
    "textKo": "저어어엇!",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "战斗",
@@ -308520,6 +309297,7 @@
    "textJa": "ロイヤルストレート！",
    "textKo": "로열 스트레이트!",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "战斗",
@@ -308565,6 +309343,7 @@
    "textJa": "エルフィンランドに栄光あれ！",
    "textKo": "에르피엔에 영광 있으라!",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "战斗",
@@ -308580,6 +309359,7 @@
    "textJa": "この勝利を女王様に捧げよう！",
    "textKo": "이 승리를 여왕님께 바치리!",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "战斗",
@@ -308595,6 +309375,7 @@
    "textJa": "そう",
    "textKo": "그래?",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "情绪",
@@ -308610,6 +309391,7 @@
    "textJa": "その通りだ",
    "textKo": "맞다.",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "情绪",
@@ -308625,6 +309407,7 @@
    "textJa": "その通りです",
    "textKo": "그렇습니다.",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "情绪",
@@ -335456,6 +336239,22 @@
    "alias": ""
   },
   {
+   "key": "Rollett_Board_Skin2",
+   "char": "Rollett",
+   "name": "涂色板（蓬蓬的组长）",
+   "text": "偶尔也得去现场跑跑业务才行呢～",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ja",
+    "ko"
+   ],
+   "group": "养成",
+   "skin": "_Skin2",
+   "skinName": "蓬蓬的组长",
+   "alias": ""
+  },
+  {
    "key": "Rollett_Board_Skin3",
    "char": "Rollett",
    "name": "涂色板（远程服务）",
@@ -335742,6 +336541,22 @@
    "alias": "Rollett_DutchRubEnd2_Skin1"
   },
   {
+   "key": "Rollett_DutchRubEnd1_Skin2",
+   "char": "Rollett",
+   "name": "爆栗1（蓬蓬的组长）",
+   "text": "呜啊……虽说本来就是边挨敲边学的……",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ja",
+    "ko"
+   ],
+   "group": "互动",
+   "skin": "_Skin2",
+   "skinName": "蓬蓬的组长",
+   "alias": ""
+  },
+  {
    "key": "Rollett_DutchRubEnd1_Skin3",
    "char": "Rollett",
    "name": "爆栗1（远程服务）",
@@ -335788,6 +336603,22 @@
    "alias": ""
   },
   {
+   "key": "Rollett_DutchRubEnd2_Skin2",
+   "char": "Rollett",
+   "name": "爆栗（蓬蓬的组长）",
+   "text": "呜啊……虽说本来就是边挨敲边学的……",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ja",
+    "ko"
+   ],
+   "group": "互动",
+   "skin": "_Skin2",
+   "skinName": "蓬蓬的组长",
+   "alias": "Rollett_DutchRubEnd1_Skin2"
+  },
+  {
    "key": "Rollett_DutchRubEnd2_Skin3",
    "char": "Rollett",
    "name": "爆栗（远程服务）",
@@ -335816,6 +336647,22 @@
    "skin": "_Skin1",
    "skinName": "欢乐假期",
    "alias": "Rollett_DutchRubEnd2_Skin1"
+  },
+  {
+   "key": "Rollett_DutchRubEnd3_Skin2",
+   "char": "Rollett",
+   "name": "爆栗3（蓬蓬的组长）",
+   "text": "呜啊……虽说本来就是边挨敲边学的……",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ja",
+    "ko"
+   ],
+   "group": "互动",
+   "skin": "_Skin2",
+   "skinName": "蓬蓬的组长",
+   "alias": "Rollett_DutchRubEnd1_Skin2"
   },
   {
    "key": "Rollett_DutchRubEnd3_Skin3",
@@ -335877,6 +336724,22 @@
    "group": "养成",
    "skin": "_Skin1",
    "skinName": "欢乐假期",
+   "alias": ""
+  },
+  {
+   "key": "Rollett_Equipment_Skin2",
+   "char": "Rollett",
+   "name": "装备（蓬蓬的组长）",
+   "text": "好，这下业务效率要往上涨了。",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ja",
+    "ko"
+   ],
+   "group": "养成",
+   "skin": "_Skin2",
+   "skinName": "蓬蓬的组长",
    "alias": ""
   },
   {
@@ -336022,6 +336885,22 @@
    "alias": ""
   },
   {
+   "key": "Rollett_Growth1_Skin2",
+   "char": "Rollett",
+   "name": "成长（蓬蓬的组长）",
+   "text": "来，今天也松松软软地开工吧～",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ja",
+    "ko"
+   ],
+   "group": "养成",
+   "skin": "_Skin2",
+   "skinName": "蓬蓬的组长",
+   "alias": ""
+  },
+  {
    "key": "Rollett_Growth1_Skin3",
    "char": "Rollett",
    "name": "成长（远程服务）",
@@ -336065,6 +336944,22 @@
    "group": "养成",
    "skin": "_Skin1",
    "skinName": "欢乐假期",
+   "alias": ""
+  },
+  {
+   "key": "Rollett_Growth2_Skin2",
+   "char": "Rollett",
+   "name": "成长2（蓬蓬的组长）",
+   "text": "工作嘛，本来就是边做边学的呀。",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ja",
+    "ko"
+   ],
+   "group": "养成",
+   "skin": "_Skin2",
+   "skinName": "蓬蓬的组长",
    "alias": ""
   },
   {
@@ -336114,6 +337009,22 @@
    "alias": ""
   },
   {
+   "key": "Rollett_HeroSkill_Skin2",
+   "char": "Rollett",
+   "name": "高年级技能（蓬蓬的组长）",
+   "text": "再快一点，再完美一点！",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ja",
+    "ko"
+   ],
+   "group": "战斗",
+   "skin": "_Skin2",
+   "skinName": "蓬蓬的组长",
+   "alias": ""
+  },
+  {
    "key": "Rollett_HeroSkill_Skin3",
    "char": "Rollett",
    "name": "高年级技能（远程服务）",
@@ -336157,6 +337068,22 @@
    "group": "养成",
    "skin": "_Skin1",
    "skinName": "欢乐假期",
+   "alias": ""
+  },
+  {
+   "key": "Rollett_HeroUpgrade_Skin2",
+   "char": "Rollett",
+   "name": "升星（蓬蓬的组长）",
+   "text": "哎呀呀？我又升职啦？",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ja",
+    "ko"
+   ],
+   "group": "养成",
+   "skin": "_Skin2",
+   "skinName": "蓬蓬的组长",
    "alias": ""
   },
   {
@@ -336411,6 +337338,22 @@
    "group": "养成",
    "skin": "_Skin1",
    "skinName": "欢乐假期",
+   "alias": ""
+  },
+  {
+   "key": "Rollett_LevelUp_Skin2",
+   "char": "Rollett",
+   "name": "升级（蓬蓬的组长）",
+   "text": "不觉得我的业务能力提升了一点吗？",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ja",
+    "ko"
+   ],
+   "group": "养成",
+   "skin": "_Skin2",
+   "skinName": "蓬蓬的组长",
    "alias": ""
   },
   {
@@ -337397,6 +338340,22 @@
    "alias": ""
   },
   {
+   "key": "Rollett_Touch1_1_Skin2",
+   "char": "Rollett",
+   "name": "薅脸2（蓬蓬的组长）",
+   "text": "这个，可要记进绩效考核哦？",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ja",
+    "ko"
+   ],
+   "group": "互动",
+   "skin": "_Skin2",
+   "skinName": "蓬蓬的组长",
+   "alias": ""
+  },
+  {
    "key": "Rollett_Touch1_1_Skin3",
    "char": "Rollett",
    "name": "薅脸2（远程服务）",
@@ -337443,6 +338402,22 @@
    "alias": ""
   },
   {
+   "key": "Rollett_Touch1_2_Skin2",
+   "char": "Rollett",
+   "name": "薅脸3（蓬蓬的组长）",
+   "text": "对组长这样真的好吗？",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ja",
+    "ko"
+   ],
+   "group": "互动",
+   "skin": "_Skin2",
+   "skinName": "蓬蓬的组长",
+   "alias": ""
+  },
+  {
    "key": "Rollett_Touch1_2_Skin3",
    "char": "Rollett",
    "name": "薅脸3（远程服务）",
@@ -337470,6 +338445,22 @@
    "group": "互动",
    "skin": "_Skin1",
    "skinName": "欢乐假期",
+   "alias": ""
+  },
+  {
+   "key": "Rollett_Touch1_Skin2",
+   "char": "Rollett",
+   "name": "薅脸1（蓬蓬的组长）",
+   "text": "这该不会是职场霸凌吧？",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ja",
+    "ko"
+   ],
+   "group": "互动",
+   "skin": "_Skin2",
+   "skinName": "蓬蓬的组长",
    "alias": ""
   },
   {
@@ -337535,6 +338526,22 @@
    "alias": ""
   },
   {
+   "key": "Rollett_Touch2_1_Skin2",
+   "char": "Rollett",
+   "name": "抚摸2（蓬蓬的组长）",
+   "text": "像甜甜的咖啡一样，心情真好呢。",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ja",
+    "ko"
+   ],
+   "group": "互动",
+   "skin": "_Skin2",
+   "skinName": "蓬蓬的组长",
+   "alias": ""
+  },
+  {
    "key": "Rollett_Touch2_1_Skin3",
    "char": "Rollett",
    "name": "抚摸2（远程服务）",
@@ -337581,6 +338588,22 @@
    "alias": ""
   },
   {
+   "key": "Rollett_Touch2_2_Skin2",
+   "char": "Rollett",
+   "name": "抚摸3（蓬蓬的组长）",
+   "text": "夸人这种事，不该是我来做的吗……",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ja",
+    "ko"
+   ],
+   "group": "互动",
+   "skin": "_Skin2",
+   "skinName": "蓬蓬的组长",
+   "alias": ""
+  },
+  {
    "key": "Rollett_Touch2_2_Skin3",
    "char": "Rollett",
    "name": "抚摸3（远程服务）",
@@ -337608,6 +338631,22 @@
    "group": "互动",
    "skin": "_Skin1",
    "skinName": "欢乐假期",
+   "alias": ""
+  },
+  {
+   "key": "Rollett_Touch2_Skin2",
+   "char": "Rollett",
+   "name": "抚摸（蓬蓬的组长）",
+   "text": "有那么值得夸吗，我今天做得这么完美？",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ja",
+    "ko"
+   ],
+   "group": "互动",
+   "skin": "_Skin2",
+   "skinName": "蓬蓬的组长",
    "alias": ""
   },
   {
@@ -421920,6 +422959,7 @@
    "textJa": "もっと優雅に進んでまいりますわ。",
    "textKo": "보다 우아하게 나아갈 것이와요.",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "养成",
@@ -422270,6 +423310,7 @@
    "textJa": "わたくしがもっと闇に染まるところを見たいのですか？！",
    "textKo": "소녀가 더 흑화하는 걸 보고 싶은 거사와요?!",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "互动",
@@ -422365,6 +423406,7 @@
    "textJa": "わたくしがもっと闇に染まるところを見たいのですか？！",
    "textKo": "소녀가 더 흑화하는 걸 보고 싶은 거사와요?!",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "互动",
@@ -422444,6 +423486,7 @@
    "textJa": "わたくしがもっと闇に染まるところを見たいのですか？！",
    "textKo": "소녀가 더 흑화하는 걸 보고 싶은 거사와요?!",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "互动",
@@ -422739,6 +423782,7 @@
    "textJa": "高貴な羽ばたきをお見せしましょう。",
    "textKo": "고상한 날갯짓을 보여드리죠.",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "养成",
@@ -422930,6 +423974,7 @@
    "textJa": "みなを、わたくしの足元に跪かせて差し上げますわ。",
    "textKo": "모두 제 발 아래 무릎 꿇게 해 드리겠사와요.",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "养成",
@@ -423025,6 +424070,7 @@
    "textJa": "濃い闇の力を感じますわ。よろしいですわ。",
    "textKo": "짙은 어둠의 힘이 느껴지는군요. 좋사와요.",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "养成",
@@ -423120,6 +424166,7 @@
    "textJa": "完璧のためなら、わたくしは手段を選びませんわ。",
    "textKo": "완벽을 위해서라면, 수단과 방법을 가리지 않을 거사와요.",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "战斗",
@@ -423215,6 +424262,7 @@
    "textJa": "世界中を黒い羽で染めて差し上げますわ。",
    "textKo": "온 세상을 검은 깃털로 물들이겠사와요.",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "养成",
@@ -423518,6 +424566,7 @@
    "textJa": "何ものも、わたくしの行く手を阻めませんわ。",
    "textKo": "그 무엇도 소녀의 앞을 가로막을 수 없사와요.",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "养成",
@@ -424594,6 +425643,7 @@
    "textJa": "どうやら、わたくしがそれほど怖くないようですわね？",
    "textKo": "소녀가 그리 무섭지 않나보죠?",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "互动",
@@ -424689,6 +425739,7 @@
    "textJa": "笑止ですわ。わたくしは、この程度では揺らぎませんの。",
    "textKo": "가소롭군요. 소녀는 고작 이런 것에 흔들리지 않사와요.",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "互动",
@@ -424783,6 +425834,7 @@
    "textJa": "次は警告だけでは済みませんわよ。",
    "textKo": "다음번엔 경고로 끝나지 않을 것이와요.",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "互动",
@@ -424894,6 +425946,7 @@
    "textJa": "その手が闇に染まっても、わたくしは知りませんわよ。",
    "textKo": "손이 어둠에 물들어도 소녀는 모르는 거사와요.",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "互动",
@@ -424989,6 +426042,7 @@
    "textJa": "こんなわたくしでも……よろしいのですか？",
    "textKo": "이런 저라도… 괜찮은 거사와요?",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "互动",
@@ -425083,6 +426137,7 @@
    "textJa": "わたくしの心を変えようとなさるの？",
    "textKo": "소녀의 마음을 돌리려는 것이와요?",
    "langs": [
+    "ja",
     "ko"
    ],
    "group": "互动",

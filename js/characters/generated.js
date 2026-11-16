@@ -38736,7 +38736,7 @@ const CHAR_GENERATED = [
    "id": "Polan",
    "name": "破朗",
    "en": "Polan",
-   "desc": "妖精 · 4 套外观",
+   "desc": "妖精 · 5 套外观",
    "tag": "🧚",
    "art": {
     "avatar": "assets/art/Polan/phone-avatar.png",
@@ -38775,6 +38775,13 @@ const CHAR_GENERATED = [
      "name": "苍空的操作员",
      "desc": "成为负责面包舟安全的空乘破朗。为了守护所…（62 动作）",
      "voiceSkin": "_Skin3"
+    },
+    {
+     "id": "PolanSkin4",
+     "dir": "assets/spine/PolanSkin4",
+     "name": "午夜狙击手",
+     "desc": "第 4 套外观（63 动作）",
+     "voiceSkin": "_Skin4"
     }
    ],
    "bones": {
@@ -39022,6 +39029,7 @@ const CHAR_GENERATED = [
    "voiceDurations": {},
    "voiceLang": "ko",
    "voiceLangs": [
+    "ja",
     "ko"
    ],
    "pokeVoice": [
@@ -39133,7 +39141,8 @@ const CHAR_GENERATED = [
       "Speak_2",
       "Speak_3",
       "Succession_1",
-      "Succession_2"
+      "Succession_2",
+      "Track"
      ]
     }
    ],
