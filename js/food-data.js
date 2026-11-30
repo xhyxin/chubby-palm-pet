@@ -2,8 +2,8 @@
    foods（91 种食物+图）沿用原图鉴工具；prefs（喜好）以 01_参考文档\角色喜好一览.txt 为准（第三十五轮重写） */
 const FOOD_DATA = {
  "_说明": "由 03_工具\\生成喜好数据_按一览.py 从 01_参考文档\\角色喜好一览.txt（用户手写权威表）生成，不要手改。prefs 里没列出的食物 = 一般般(plain)。",
- "version": "2.9",
- "updatedAt": "2026-11-16",
+ "version": "3.0",
+ "updatedAt": "2026-11-30",
  "prefIcon": {
   "love": "assets/food/pref/love.png",
   "like": "assets/food/pref/like.png",
@@ -2123,6 +2123,34 @@ const FOOD_DATA = {
     "F9"
    ]
   },
+  "Iris": {
+   "love": [
+    "F38",
+    "F68"
+   ],
+   "like": [
+    "F1",
+    "F14",
+    "F31",
+    "F32",
+    "F33",
+    "F34",
+    "F35",
+    "F36",
+    "F37",
+    "F50",
+    "F80",
+    "F90"
+   ],
+   "hate": [
+    "F12",
+    "F40",
+    "F41",
+    "F5",
+    "F69",
+    "F76"
+   ]
+  },
   "Jade": {
    "love": [
     "F65"
@@ -3274,33 +3302,6 @@ const FOOD_DATA = {
     "F51",
     "F68",
     "F77"
-   ]
-  },
-  "Renewa": {
-   "love": [
-    "F49",
-    "F79"
-   ],
-   "like": [
-    "F10",
-    "F12",
-    "F31",
-    "F32",
-    "F33",
-    "F34",
-    "F35",
-    "F36",
-    "F37",
-    "F41",
-    "F69",
-    "F90"
-   ],
-   "hate": [
-    "F11",
-    "F39",
-    "F4",
-    "F61",
-    "F73"
    ]
   },
   "RenewaAwaken": {

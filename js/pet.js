@@ -14,6 +14,7 @@ const Pet = (() => {
   let skeleton, state, stateData, skeletonData;
   let ready = false;
   let modelDef = null;
+  let partsState = null;   /* ★ 第一百一十八轮：当前模型的配件开关状态（模型无 parts 时为 null） */
 
   let animMap = {};
   let boneMap = {};
@@ -380,7 +381,19 @@ const Pet = (() => {
       if (skeletonData.findSkin(s)) { skeleton.setSkinByName(s); skinOk = true; break; }
     }
     if (!skinOk) skeleton.setSkinByName(skeletonData.skins[0].name);
-    skeleton.setSlotsToSetupPose();
+    /* ★ 第一百一十八轮：部位配件（水晶之花 RenewaAwakenSkin3 专属，其他模型没有 parts 字段）。
+       骨架里的配件挂在**独立皮肤槽**（default 素体之外的 N_Pattern 槽），
+       spine 的 getAttachment 对当前皮肤缺的附件会回退 default 皮肤 —— 所以
+       只 setSkin('Normal'/'default') 时模型能渲染，但**配件全都不在**。
+       组合皮肤 = default（素体）+ 勾选的配件槽，替换掉 candidates 循环选的那个皮肤。
+       状态存 localStorage（pet-parts-v1，按模型 id 各存一套），默认**全穿**（游戏内默认形态）。 */
+    partsState = null;
+    if (def.parts && def.parts.length) {
+      partsState = loadPartsState(def);
+      applyParts(def, partsState);
+    } else {
+      skeleton.setSlotsToSetupPose();
+    }
 
     stateData = new spine.AnimationStateData(skeletonData);
     stateData.defaultMix = 0.18;
@@ -890,6 +903,69 @@ const Pet = (() => {
     return { ...DBG, centers, ov };
   }
 
+  /* ★ 第一百一十八轮：部位配件（Spine 皮肤槽组合）。
+     · 状态：localStorage['pet-parts-v1'] = { 模型id: { 配件id: bool } }，
+       读不到就用默认态「全穿」（与游戏内默认形态一致）。
+     · 组合：new spine.Skin('pet-parts')，先 addSkin(default 素体)，再 addSkin 勾选的配件槽
+       —— 附件键互不重叠（素体 S3_*、配件 00_/10_/20_/30_/40_/50_/60_ 前缀），
+       addSkin 顺序不影响结果。
+     · 换部件不需要重载模型：setSkin + setSlotsToSetupPose 即时生效；互动的
+       setSlotsToSetupPose/resetOverrides 都走 skeleton.skin（= 组合皮肤），不会把配件冲掉。 */
+  function loadPartsState(def) {
+    let store = {};
+    try { store = JSON.parse(localStorage.getItem('pet-parts-v1') || '{}') || {}; } catch (e) { store = {}; }
+    const saved = store[def.id] || null;
+    const st = {};
+    def.parts.forEach((pt) => { st[pt.id] = saved ? !!saved[pt.id] : true; });
+    return st;
+  }
+
+  function savePartsState(def, st) {
+    let store = {};
+    try { store = JSON.parse(localStorage.getItem('pet-parts-v1') || '{}') || {}; } catch (e) { store = {}; }
+    store[def.id] = st;
+    try { localStorage.setItem('pet-parts-v1', JSON.stringify(store)); } catch (e) { /* 存不进去就算了 */ }
+  }
+
+  function applyParts(def, st) {
+    if (!skeleton || !skeletonData) return;
+    const base = skeletonData.findSkin('default') || skeletonData.skins[0];
+    const combined = new spine.Skin('pet-parts');
+    if (base) combined.addSkin(base);
+    def.parts.forEach((pt) => {
+      if (!st[pt.id]) return;
+      const s = skeletonData.findSkin(pt.id);
+      if (s) combined.addSkin(s);
+    });
+    skeleton.setSkin(combined);
+    skeleton.setSlotsToSetupPose();
+  }
+
+  /** 前端开关调这里：切一个部件并持久化。返回当前状态（只读副本）。 */
+  function setPart(partId, on) {
+    const def = modelDef;
+    if (!def || !def.parts || !partsState) return null;
+    if (partId in partsState) {
+      partsState[partId] = !!on;
+      savePartsState(def, partsState);
+      applyParts(def, partsState);
+    }
+    return getPartsState();
+  }
+
+  function setAllParts(on) {
+    const def = modelDef;
+    if (!def || !def.parts || !partsState) return null;
+    def.parts.forEach((pt) => { partsState[pt.id] = !!on; });
+    savePartsState(def, partsState);
+    applyParts(def, partsState);
+    return getPartsState();
+  }
+
+  function getPartsState() {
+    return partsState ? { ...partsState } : null;
+  }
+
   /** 结构自检（只给调试/验证工具用）：皮肤选择、缺件槽位、离群网格。
       用来在不看图的情况下判断"模型是不是崩了"。 */
   function debugSkeleton() {
@@ -1190,6 +1266,8 @@ const Pet = (() => {
     worldToScreen, screenToWorld, zones, hitTest, zoneScreen, topScreenY, zoneRadii, insideBounds, hitBody,
     get setupWorld() { return setupWorld; },
     debugSkeleton, pinchAvailable, ballPullGeom, pinchOutwardScreen,
+    setPart, setAllParts, getPartsState,   /* ★ 第一百一十八轮：部位配件切换 */
+    get modelParts() { return modelDef && modelDef.parts ? modelDef.parts : null; },
     get ready() { return ready; },
     get bounds() { return bounds; },
     get animations() { return Object.keys(animMap); },

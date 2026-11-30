@@ -208,6 +208,9 @@
   "Inkle": [
    "ko"
   ],
+  "Iris": [
+   "ko"
+  ],
   "Jade": [
    "ja",
    "ko"
@@ -364,10 +367,6 @@
    "ko"
   ],
   "Ran": [
-   "ko"
-  ],
-  "Renewa": [
-   "ja",
    "ko"
   ],
   "RenewaAwaken": [
@@ -9767,6 +9766,135 @@
    "Inkle_Yes1": "呀。",
    "Inkle_Yes2": "不错。",
    "Inkle_Yes3": "呀。",
+   "Iris_Affinity1_1": "我叫伊丽丝。愿魔法的神秘，与您同在……",
+   "Iris_Affinity1_2": "会用魔法的埃尔弗鲁，您还是第一次见吧？",
+   "Iris_Affinity1_3": "今后还请多多关照，教主。",
+   "Iris_Affinity2": "我对人类一直很有兴趣，今后还请您多给我讲讲您的故事。",
+   "Iris_Affinity3": "若有需要之处，请尽管吩咐。我的魔法，会与教主同在。",
+   "Iris_Affinity4": "我身上穿的，是埃尔弗鲁的传统服饰。您觉得如何？",
+   "Iris_Affinity5": "请小心对待我的耳朵。这里的感官，有一点点敏锐……",
+   "Iris_Affinity6": "我知道几部不错的奇幻电影，您若有兴趣，下次一起办个观影会如何？",
+   "Iris_Affinity7": "一直承蒙您的照顾，感谢不尽。我的世界，正因教主而变得宽阔。",
+   "Iris_Anger1": "嗯哼……",
+   "Iris_Anger2": "诶嘿嘿嘿嘿……",
+   "Iris_Anger3": "库呵呵呵呵呵……",
+   "Iris_Anger4": "嘻嘻嘻……",
+   "Iris_Anger5": "请住手吧！",
+   "Iris_AsideGet": "埃尔弗鲁之意志，由我来发扬光大。",
+   "Iris_AsideUpgrade": "总有一天，要让所有人都感受到埃尔弗鲁的帅气！",
+   "Iris_BasicAttack1": "砰咔！",
+   "Iris_BasicAttack2": "哈！",
+   "Iris_Birthday": "感谢您降临这个世界——呼艾皮·布斯·杜维！",
+   "Iris_Board": "我能感觉到，那边有一股强大的漫画之流。",
+   "Iris_Board_Skin1": "唔哼……顶着这副样子到处走，还挺难为情的……",
+   "Iris_CallHero1": "同袍！",
+   "Iris_CallHero2": "阁下！",
+   "Iris_CallHero3": "普鲁尔！",
+   "Iris_CallPlayer1": "教主！",
+   "Iris_CallPlayer2": "教主？",
+   "Iris_CallPlayer3": "教主！",
+   "Iris_CallPlayer4": "教主！",
+   "Iris_CallPlayer5": "教主！",
+   "Iris_DeckSetting1": "就是这里吗？——我的漫画能够尽情驰骋之处。",
+   "Iris_DeckSetting2": "愿我的魔法，成为您的力量。",
+   "Iris_Defeat1": "未能达到期望，实在抱歉……I'm sorry",
+   "Iris_Defeat2": "看来需要更强的咒文呢。",
+   "Iris_Die1": "呵呵呵……看来得检查一下魔法阵了。",
+   "Iris_Die2": "还……远远不够啊，我的魔法……",
+   "Iris_DutchRubEnd1": "啊哎！",
+   "Iris_DutchRubEnd2": "防御魔法展开——达·马格亚！",
+   "Iris_DutchRubEnd2_Skin1": "呜呜……没戴假发，感觉更疼了……",
+   "Iris_Eat1": "啊！",
+   "Iris_Equipment": "真是能装下强大漫画的出色装备呢！",
+   "Iris_Equipment_Skin1": "以前总是穿自己做的衣服，现在感觉挺新鲜的。",
+   "Iris_Gacha1": "伊丽丝",
+   "Iris_Gacha2": "愿魔法的神秘降临于汝——拉艾海亚·艾尔维安！",
+   "Iris_Gacha3": "请侧耳倾听自然之声。",
+   "Iris_Gacha4": "我的名字是——",
+   "Iris_Greeting": "你好，海西亚。",
+   "Iris_Growth": "我的名字是伊丽丝。请多关照。",
+   "Iris_Growth1": "嘿嘿，感觉漫画之力充盈起来了。",
+   "Iris_Growth1_Skin1": "换装的流程，也渐渐习惯了。",
+   "Iris_Growth2": "充分成长的尽头，是否就与完美难以区分了呢？",
+   "Iris_Growth2_Skin1": "就算样子变了，我也永远都是埃尔弗鲁哦。",
+   "Iris_HeroSkill": "感觉我的咒文完成度，又更上一层了。",
+   "Iris_HeroSkill_Skin1": "喊招式名的时候，感觉更自然了。",
+   "Iris_HeroUpgrade": "为了亲眼看尽漫画之流的尽头。",
+   "Iris_HeroUpgrade_Skin1": "这副真面目，我也能变得帅气起来吗？",
+   "Iris_Hit1": "唔！",
+   "Iris_Hit2": "唔哼！",
+   "Iris_Hit3": "呜哇！",
+   "Iris_Hit4": "呜呜呜呜呜！",
+   "Iris_Hit5": "天哪！",
+   "Iris_Hmm1": "嗯————……",
+   "Iris_Hmm2": "嗯嗯？",
+   "Iris_Hmm3": "嗯————嗯……",
+   "Iris_Joy1": "诶嘿嘿～",
+   "Iris_Joy2": "嘿嘿嘿",
+   "Iris_Joy3": "感谢不尽。",
+   "Iris_Joy4": "原来如此。",
+   "Iris_Joy5": "甚好。",
+   "Iris_LevelUp": "雷贝尔·奥普！向着魔法的顶点！",
+   "Iris_LevelUp_Skin1": "感觉奇幻之力都满溢出来了！",
+   "Iris_Line1": "把魔法的神秘献给汝——拉艾海亚·艾尔维安！",
+   "Iris_Line2": "与自然融为一体，这就是我们埃尔弗鲁的本分。",
+   "Iris_Line3": "感觉到一股非同寻常的漫画之流呢。",
+   "Iris_Lobby": "和平之中，也蕴着平静的漫画之流呢。",
+   "Iris_No1": "并非如此。",
+   "Iris_No2": "不、并非如此。",
+   "Iris_No3": "并不是那样的。",
+   "Iris_Pleasure1": "诶嘿嘿～",
+   "Iris_Pleasure2": "诶嘿嘿嘿～",
+   "Iris_Pleasure3": "嘿嘿嘿",
+   "Iris_Pleasure4": "咔咔咔咔咔……",
+   "Iris_Pleasure5": "艾克塞尔汉·派～！",
+   "Iris_PowerAttack1": "魔法之力！",
+   "Iris_PowerAttack2": "哈！",
+   "Iris_SPSkill1": "诚然如是！",
+   "Iris_SPSkill2": "嗯——————……",
+   "Iris_SPSkill3": "布翁盖·布翁砰！",
+   "Iris_Shout1": "咳！",
+   "Iris_Shout2": "哈！",
+   "Iris_Shout3": "哈——啊！",
+   "Iris_Shout4": "诶诶诶诶——……",
+   "Iris_Shout5": "塔丘亚拉！",
+   "Iris_Sorrow1": "啊……",
+   "Iris_Sorrow2": "怎么会……",
+   "Iris_Sorrow3": "为什么……",
+   "Iris_Sorrow4": "哈哈……",
+   "Iris_Sorrow5": "啊哈哈哈哈哈哈……",
+   "Iris_Sorry1": "非常抱歉。",
+   "Iris_Sorry2": "I'm so sorry……",
+   "Iris_Spawn1": "让他们尝尝，埃尔弗鲁的力量！",
+   "Iris_Spawn2": "就让我的魔法，来帮助各位吧。",
+   "Iris_Stage": "我也一同前往。Let's go！",
+   "Iris_Surprise1": "诶嘿嘿！",
+   "Iris_Surprise2": "呜哇啊！",
+   "Iris_TelephoneCall": "教主，安伊恩·海尔西亚。您的埃尔弗鲁，伊丽丝在此。近日可安好？我和往常一样，过着在自然之中研究魔法的日常。此次借魔境与您联络，是有一事相告……我平日里悄悄对教主的一举一动进行观察、分析与解读，最终开发出了只属于教主一人的魔法。请不必担心，这是去除了所有可能危害教主之要素的版本。若您能抽空前来一看，我将不胜感激。对于始终被轻视的我的魔法热情，教主却一如既往温和以待——对此我由衷感激。那么，下次再会。See you all again.",
+   "Iris_TickleDuring1": "咔咔咔咔咔……",
+   "Iris_TickleStart1": "咔咔咔咔……",
+   "Iris_Touch1": "这……突然这是做什么……真是令人慌乱……",
+   "Iris_Touch1_1": "唔诶！啊、好痛！那样的行为，还请自重！",
+   "Iris_Touch1_1_Skin1": "嘻嘻！都说了老是这样拉会很痛的啦————……",
+   "Iris_Touch1_2": "我的脸颊……就那么让您喜欢吗？",
+   "Iris_Touch1_2_Skin1": "脸颊变红的话，化妆会很麻烦的啦。",
+   "Iris_Touch1_Skin1": "哎呀，别拉嘛。",
+   "Iris_Touch2": "您的手，像树荫一样令人安心。",
+   "Iris_Touch2_1": "若有能把这一瞬间永远封存的魔法，该有多好。",
+   "Iris_Touch2_1_Skin1": "一直感谢您，教主！有您在我就充满力量！",
+   "Iris_Touch2_2": "啊……真舒服啊……好柔软……",
+   "Iris_Touch2_2_Skin1": "这份温柔，才称得上真正的魔法吧？",
+   "Iris_Touch2_Skin1": "哈哈，教主的手好柔软。",
+   "Iris_Trickcal1": "Trickcal Revive！",
+   "Iris_Trickcal2": "Trickcal！",
+   "Iris_Ultimate1": "愿真正的魔法，降临于汝。",
+   "Iris_Ultimate2": "太初之森！",
+   "Iris_Ultimate3": "扎鲁安纳拉，纳木纳木！",
+   "Iris_Victory1": "这是我们埃尔弗鲁的胜利！拉艾海亚·艾尔维安！",
+   "Iris_Victory2": "一同紧握的胜利，再没有比这更珍贵的了！",
+   "Iris_Yes1": "是？",
+   "Iris_Yes2": "甚好。",
+   "Iris_Yes3": "正是如此。",
    "Jade_Affinity1_1": "我个子虽小，但还没小到能被你轻视。",
    "Jade_Affinity1_2": "完美~说的不就是我吗…？",
    "Jade_Affinity1_3": "想变聪明？别教别人。知识只属于你，才会变聪明。",
@@ -16744,16 +16872,6 @@
    "Ran_Yes1": "是吗？",
    "Ran_Yes2": "没错。",
    "Ran_Yes3": "很好。",
-   "Renewa_DutchRubEnd1": "好痛！",
-   "Renewa_DutchRubEnd2": "教主大人！我是莉纽阿呀！",
-   "Renewa_TickleDuring1": "呵呵呵呵呵呵",
-   "Renewa_TickleStart1": "诶嘿嘿嘿嘿……",
-   "Renewa_Touch1": "这种程度我还忍得住",
-   "Renewa_Touch1_1": "这样的未来，在哪个次元都没预见呢……",
-   "Renewa_Touch1_2": "时间会让一切都习惯起来的",
-   "Renewa_Touch2": "这真是莫大的安慰",
-   "Renewa_Touch2_1": "很多时候，我也想依靠一下别人。",
-   "Renewa_Touch2_2": "最近托教主的福，过得挺安心呢。",
    "RenewaAwaken_Affinity1_1": "绝不会让这个时空消逝。",
    "RenewaAwaken_Affinity1_2": "教主，请多关照。",
    "RenewaAwaken_Affinity1_3": "从剧场出来真好。",
@@ -16780,6 +16898,7 @@
    "RenewaAwaken_Board": "到处漂泊很习惯了。",
    "RenewaAwaken_Board_Skin1": "继续前进吧。",
    "RenewaAwaken_Board_Skin2": "一起前行吧。",
+   "RenewaAwaken_Board_Skin3": "时间还很多，我们从容前行吧。",
    "RenewaAwaken_CallHero1": "那、那个……",
    "RenewaAwaken_CallHero2": "那……那个……",
    "RenewaAwaken_CallHero3": "诶？",
@@ -16798,10 +16917,12 @@
    "RenewaAwaken_DutchRubEnd2": "教主？我是莉纽阿！",
    "RenewaAwaken_DutchRubEnd2_Skin1": "这、这不可饶恕！",
    "RenewaAwaken_DutchRubEnd2_Skin2": "没预料到…好疼！",
+   "RenewaAwaken_DutchRubEnd2_Skin3": "哎呀，想亲身体会一下永恒的重量吗？",
    "RenewaAwaken_Eat1": "嗯、嗯、嗯……",
    "RenewaAwaken_Equipment": "精密程度不输未来装备？",
    "RenewaAwaken_Equipment_Skin1": "感觉更强了",
    "RenewaAwaken_Equipment_Skin2": "是为我准备的吗？",
+   "RenewaAwaken_Equipment_Skin3": "度过永恒岁月，这样的衣服还是第一次见。",
    "RenewaAwaken_Gacha1": "莉纽阿。",
    "RenewaAwaken_Gacha2": "为了迎接明天，愿意与我一同踏上旅程吗？",
    "RenewaAwaken_Gacha3": "为了让所有时间的纹理延续下去。",
@@ -16811,15 +16932,19 @@
    "RenewaAwaken_Growth1": "现在我能帮上更多忙了。",
    "RenewaAwaken_Growth1_Skin1": "我会守护你的。",
    "RenewaAwaken_Growth1_Skin2": "感觉清爽起来了。",
+   "RenewaAwaken_Growth1_Skin3": "变得更强的我，会守护你的。",
    "RenewaAwaken_Growth2": "必须为可能发生的危险做好准备。",
    "RenewaAwaken_Growth2_Skin1": "变得更加神圣。",
    "RenewaAwaken_Growth2_Skin2": "谢谢您。",
+   "RenewaAwaken_Growth2_Skin3": "我的身体里，萌生了变化。",
    "RenewaAwaken_HeroSkill": "多亏了，你让我优化了战斗流程。",
    "RenewaAwaken_HeroSkill_Skin1": "信念让我的力量更强。",
    "RenewaAwaken_HeroSkill_Skin2": "今天似乎变得特别。",
+   "RenewaAwaken_HeroSkill_Skin3": "能共度欢乐时光，我很幸福。",
    "RenewaAwaken_HeroUpgrade": "跨维度成长…应该这么说吗？",
    "RenewaAwaken_HeroUpgrade_Skin1": "这是超越吗？",
    "RenewaAwaken_HeroUpgrade_Skin2": "我要成为不同的自己。",
+   "RenewaAwaken_HeroUpgrade_Skin3": "今后也要永远在一起哦，我们。",
    "RenewaAwaken_Hit1": "呜！",
    "RenewaAwaken_Hit2": "呜！",
    "RenewaAwaken_Hit3": "呜嘿嘿……",
@@ -16836,6 +16961,7 @@
    "RenewaAwaken_LevelUp": "经历过的所有时间都有意义。",
    "RenewaAwaken_LevelUp_Skin1": "我要飞起来了。",
    "RenewaAwaken_LevelUp_Skin2": "原来可以这么强。",
+   "RenewaAwaken_LevelUp_Skin3": "在永恒之中，我又成长了一分。",
    "RenewaAwaken_Line1": "我逆着汹涌的时间来到这里。",
    "RenewaAwaken_Line2": "到处都有时空的裂口……是我看错了。",
    "RenewaAwaken_Line3": "只要能守护这个奇点，我什么都愿意做。",
@@ -16890,20 +17016,26 @@
    "RenewaAwaken_Touch1_1": "这样的未来在任何维度都没见过…",
    "RenewaAwaken_Touch1_1_Skin1": "这是考验吗？",
    "RenewaAwaken_Touch1_1_Skin2": "突然这是怎么回事？",
+   "RenewaAwaken_Touch1_1_Skin3": "呜啊……这、这是刹那之痛……",
    "RenewaAwaken_Touch1_2": "时间会让一切习惯。",
    "RenewaAwaken_Touch1_2_Skin1": "我猜不出你为什么这么做。",
    "RenewaAwaken_Touch1_2_Skin2": "有什么特别含义吗？",
+   "RenewaAwaken_Touch1_2_Skin3": "您再这样下去，我可要躲进灵魂深处了哦。",
    "RenewaAwaken_Touch1_Skin1": "如果拉动让你开心的话…",
    "RenewaAwaken_Touch1_Skin2": "有点疼呢！",
+   "RenewaAwaken_Touch1_Skin3": "好痛，请不要连蛇都一起拽！",
    "RenewaAwaken_Touch2": "很受安慰呢。",
    "RenewaAwaken_Touch2_1": "以前常想依靠别人…",
    "RenewaAwaken_Touch2_1_Skin1": "我会心怀感激接受。",
    "RenewaAwaken_Touch2_1_Skin2": "可能有点大胆吧？",
+   "RenewaAwaken_Touch2_1_Skin3": "这样的时光若能永远持续，该有多好。",
    "RenewaAwaken_Touch2_2": "呵呵，最近因为教主，心里很轻松。",
    "RenewaAwaken_Touch2_2_Skin1": "感觉被救赎了。",
    "RenewaAwaken_Touch2_2_Skin2": "谢、谢谢？",
+   "RenewaAwaken_Touch2_2_Skin3": "这刹那的时光，对我是永恒的幸福。",
    "RenewaAwaken_Touch2_Skin1": "这是您的恩赐。",
    "RenewaAwaken_Touch2_Skin2": "好、好害羞…！",
+   "RenewaAwaken_Touch2_Skin3": "对这份温柔负责的觉悟，您是有的吧？",
    "RenewaAwaken_Trickcal1": "Trickcal Revive。",
    "RenewaAwaken_Trickcal2": "Trickcal。",
    "RenewaAwaken_Ultimate1": "时间的流逝是主观的。",
@@ -24853,6 +24985,8 @@
    "Inkle_DutchRubEnd1_Skin2": "这也太不公平了吧！",
    "Inkle_DutchRubEnd3_Skin1": "也请尊重一下我的喜好啊！",
    "Inkle_DutchRubEnd3_Skin2": "这也太不公平了吧！",
+   "Iris_DutchRubEnd1_Skin1": "呜呜……没戴假发，感觉更疼了……",
+   "Iris_DutchRubEnd3_Skin1": "呜呜……没戴假发，感觉更疼了……",
    "Jade_Affinity7_2": "在金色太阳下，在古铜色闪亮的山脊上，被视线吸引，我的心也会被夺走吗，真怕。",
    "Jade_AsideGet1": "这…这是…完美？！终于得到了！",
    "Jade_AsideGet2": "这…这是…完美？！终于得到了！",
@@ -25213,8 +25347,10 @@
    "RenewaAwaken_Die": "太出乎意料了…！",
    "RenewaAwaken_DutchRubEnd1_Skin1": "这、这不可饶恕！",
    "RenewaAwaken_DutchRubEnd1_Skin2": "没预料到…好疼！",
+   "RenewaAwaken_DutchRubEnd1_Skin3": "哎呀，想亲身体会一下永恒的重量吗？",
    "RenewaAwaken_DutchRubEnd3_Skin1": "这、这不可饶恕！",
    "RenewaAwaken_DutchRubEnd3_Skin2": "没预料到…好疼！",
+   "RenewaAwaken_DutchRubEnd3_Skin3": "哎呀，想亲身体会一下永恒的重量吗？",
    "Ricota_Affinity7_2": "本来是秘密，但我会特别破例只告诉教主您一人。",
    "Ricota_AsideGet1": "直到菠萝披萨消失的那天！我会努力！",
    "Ricota_AsideGet2": "直到菠萝披萨消失的那天！我会努力！",
@@ -200251,6 +200387,1971 @@
    "alias": ""
   },
   {
+   "key": "Iris_Affinity1_1",
+   "char": "Iris",
+   "name": "好感度1_1",
+   "text": "我叫伊丽丝。愿魔法的神秘，与您同在……",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "互动",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Iris_Affinity1_2",
+   "char": "Iris",
+   "name": "好感度1_2",
+   "text": "会用魔法的埃尔弗鲁，您还是第一次见吧？",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "互动",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Iris_Affinity1_3",
+   "char": "Iris",
+   "name": "好感度1_3",
+   "text": "今后还请多多关照，教主。",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "互动",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Iris_Affinity2",
+   "char": "Iris",
+   "name": "好感度2",
+   "text": "我对人类一直很有兴趣，今后还请您多给我讲讲您的故事。",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "互动",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Iris_Affinity3",
+   "char": "Iris",
+   "name": "好感度3",
+   "text": "若有需要之处，请尽管吩咐。我的魔法，会与教主同在。",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "互动",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Iris_Affinity4",
+   "char": "Iris",
+   "name": "好感度4",
+   "text": "我身上穿的，是埃尔弗鲁的传统服饰。您觉得如何？",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "互动",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Iris_Affinity5",
+   "char": "Iris",
+   "name": "好感度5",
+   "text": "请小心对待我的耳朵。这里的感官，有一点点敏锐……",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "互动",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Iris_Affinity6",
+   "char": "Iris",
+   "name": "好感度6",
+   "text": "我知道几部不错的奇幻电影，您若有兴趣，下次一起办个观影会如何？",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "互动",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Iris_Affinity7",
+   "char": "Iris",
+   "name": "好感度7",
+   "text": "一直承蒙您的照顾，感谢不尽。我的世界，正因教主而变得宽阔。",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "互动",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Iris_Anger1",
+   "char": "Iris",
+   "name": "生气1",
+   "text": "嗯哼……",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "情绪",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Iris_Anger2",
+   "char": "Iris",
+   "name": "生气2",
+   "text": "诶嘿嘿嘿嘿……",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "情绪",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Iris_Anger3",
+   "char": "Iris",
+   "name": "生气3",
+   "text": "库呵呵呵呵呵……",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "情绪",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Iris_Anger4",
+   "char": "Iris",
+   "name": "生气4",
+   "text": "嘻嘻嘻……",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "情绪",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Iris_Anger5",
+   "char": "Iris",
+   "name": "生气5",
+   "text": "请住手吧！",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "情绪",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Iris_AsideGet",
+   "char": "Iris",
+   "name": "解锁坨格",
+   "text": "埃尔弗鲁之意志，由我来发扬光大。",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "剧情",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Iris_AsideUpgrade",
+   "char": "Iris",
+   "name": "坨格升级",
+   "text": "总有一天，要让所有人都感受到埃尔弗鲁的帅气！",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "剧情",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Iris_BasicAttack1",
+   "char": "Iris",
+   "name": "普通攻击1",
+   "text": "砰咔！",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "战斗",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Iris_BasicAttack2",
+   "char": "Iris",
+   "name": "普通攻击2",
+   "text": "哈！",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "战斗",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Iris_Birthday",
+   "char": "Iris",
+   "name": "生日",
+   "text": "感谢您降临这个世界——呼艾皮·布斯·杜维！",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "剧情",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Iris_Board",
+   "char": "Iris",
+   "name": "涂色板",
+   "text": "我能感觉到，那边有一股强大的漫画之流。",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "养成",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Iris_Board_Skin1",
+   "char": "Iris",
+   "name": "涂色板（日常显露的魔法）",
+   "text": "唔哼……顶着这副样子到处走，还挺难为情的……",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "养成",
+   "skin": "_Skin1",
+   "skinName": "日常显露的魔法",
+   "alias": ""
+  },
+  {
+   "key": "Iris_CallHero1",
+   "char": "Iris",
+   "name": "呼唤使徒1",
+   "text": "同袍！",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "剧情",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Iris_CallHero2",
+   "char": "Iris",
+   "name": "呼唤使徒2",
+   "text": "阁下！",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "剧情",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Iris_CallHero3",
+   "char": "Iris",
+   "name": "呼唤使徒3",
+   "text": "普鲁尔！",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "剧情",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Iris_CallPlayer1",
+   "char": "Iris",
+   "name": "呼唤教主1",
+   "text": "教主！",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "剧情",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Iris_CallPlayer2",
+   "char": "Iris",
+   "name": "呼唤教主2",
+   "text": "教主？",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "剧情",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Iris_CallPlayer3",
+   "char": "Iris",
+   "name": "呼唤教主3",
+   "text": "教主！",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "剧情",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Iris_CallPlayer4",
+   "char": "Iris",
+   "name": "呼唤教主4",
+   "text": "教主！",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "剧情",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Iris_CallPlayer5",
+   "char": "Iris",
+   "name": "呼唤教主5",
+   "text": "教主！",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "剧情",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Iris_DeckSetting1",
+   "char": "Iris",
+   "name": "入队1",
+   "text": "就是这里吗？——我的漫画能够尽情驰骋之处。",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "养成",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Iris_DeckSetting2",
+   "char": "Iris",
+   "name": "入队2",
+   "text": "愿我的魔法，成为您的力量。",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "养成",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Iris_Defeat1",
+   "char": "Iris",
+   "name": "战败1",
+   "text": "未能达到期望，实在抱歉……I'm sorry",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "战斗",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Iris_Defeat2",
+   "char": "Iris",
+   "name": "战败2",
+   "text": "看来需要更强的咒文呢。",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "战斗",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Iris_Die1",
+   "char": "Iris",
+   "name": "被击倒1",
+   "text": "呵呵呵……看来得检查一下魔法阵了。",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "战斗",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Iris_Die2",
+   "char": "Iris",
+   "name": "被击倒2",
+   "text": "还……远远不够啊，我的魔法……",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "战斗",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Iris_DutchRubEnd1",
+   "char": "Iris",
+   "name": "爆栗1",
+   "text": "啊哎！",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "互动",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Iris_DutchRubEnd1_Skin1",
+   "char": "Iris",
+   "name": "爆栗1（日常显露的魔法）",
+   "text": "呜呜……没戴假发，感觉更疼了……",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "互动",
+   "skin": "_Skin1",
+   "skinName": "日常显露的魔法",
+   "alias": "Iris_DutchRubEnd2_Skin1"
+  },
+  {
+   "key": "Iris_DutchRubEnd2",
+   "char": "Iris",
+   "name": "爆栗",
+   "text": "防御魔法展开——达·马格亚！",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "互动",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Iris_DutchRubEnd2_Skin1",
+   "char": "Iris",
+   "name": "爆栗（日常显露的魔法）",
+   "text": "呜呜……没戴假发，感觉更疼了……",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "互动",
+   "skin": "_Skin1",
+   "skinName": "日常显露的魔法",
+   "alias": ""
+  },
+  {
+   "key": "Iris_DutchRubEnd3_Skin1",
+   "char": "Iris",
+   "name": "爆栗3（日常显露的魔法）",
+   "text": "呜呜……没戴假发，感觉更疼了……",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "互动",
+   "skin": "_Skin1",
+   "skinName": "日常显露的魔法",
+   "alias": "Iris_DutchRubEnd2_Skin1"
+  },
+  {
+   "key": "Iris_Eat1",
+   "char": "Iris",
+   "name": "进食1",
+   "text": "啊！",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "互动",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Iris_Equipment",
+   "char": "Iris",
+   "name": "装备",
+   "text": "真是能装下强大漫画的出色装备呢！",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "养成",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Iris_Equipment_Skin1",
+   "char": "Iris",
+   "name": "装备（日常显露的魔法）",
+   "text": "以前总是穿自己做的衣服，现在感觉挺新鲜的。",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "养成",
+   "skin": "_Skin1",
+   "skinName": "日常显露的魔法",
+   "alias": ""
+  },
+  {
+   "key": "Iris_Gacha1",
+   "char": "Iris",
+   "name": "抽卡1",
+   "text": "伊丽丝",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "养成",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Iris_Gacha2",
+   "char": "Iris",
+   "name": "抽卡2",
+   "text": "愿魔法的神秘降临于汝——拉艾海亚·艾尔维安！",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "养成",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Iris_Gacha3",
+   "char": "Iris",
+   "name": "抽卡3",
+   "text": "请侧耳倾听自然之声。",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "养成",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Iris_Gacha4",
+   "char": "Iris",
+   "name": "抽卡4",
+   "text": "我的名字是——",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "养成",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Iris_Greeting",
+   "char": "Iris",
+   "name": "问候",
+   "text": "你好，海西亚。",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "剧情",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Iris_Growth",
+   "char": "Iris",
+   "name": "成长",
+   "text": "我的名字是伊丽丝。请多关照。",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "养成",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Iris_Growth1",
+   "char": "Iris",
+   "name": "成长",
+   "text": "嘿嘿，感觉漫画之力充盈起来了。",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "养成",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Iris_Growth1_Skin1",
+   "char": "Iris",
+   "name": "成长（日常显露的魔法）",
+   "text": "换装的流程，也渐渐习惯了。",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "养成",
+   "skin": "_Skin1",
+   "skinName": "日常显露的魔法",
+   "alias": ""
+  },
+  {
+   "key": "Iris_Growth2",
+   "char": "Iris",
+   "name": "成长2",
+   "text": "充分成长的尽头，是否就与完美难以区分了呢？",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "养成",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Iris_Growth2_Skin1",
+   "char": "Iris",
+   "name": "成长2（日常显露的魔法）",
+   "text": "就算样子变了，我也永远都是埃尔弗鲁哦。",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "养成",
+   "skin": "_Skin1",
+   "skinName": "日常显露的魔法",
+   "alias": ""
+  },
+  {
+   "key": "Iris_HeroSkill",
+   "char": "Iris",
+   "name": "高年级技能",
+   "text": "感觉我的咒文完成度，又更上一层了。",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "战斗",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Iris_HeroSkill_Skin1",
+   "char": "Iris",
+   "name": "高年级技能（日常显露的魔法）",
+   "text": "喊招式名的时候，感觉更自然了。",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "战斗",
+   "skin": "_Skin1",
+   "skinName": "日常显露的魔法",
+   "alias": ""
+  },
+  {
+   "key": "Iris_HeroUpgrade",
+   "char": "Iris",
+   "name": "升星",
+   "text": "为了亲眼看尽漫画之流的尽头。",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "养成",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Iris_HeroUpgrade_Skin1",
+   "char": "Iris",
+   "name": "升星（日常显露的魔法）",
+   "text": "这副真面目，我也能变得帅气起来吗？",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "养成",
+   "skin": "_Skin1",
+   "skinName": "日常显露的魔法",
+   "alias": ""
+  },
+  {
+   "key": "Iris_Hit1",
+   "char": "Iris",
+   "name": "受击1",
+   "text": "唔！",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "战斗",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Iris_Hit2",
+   "char": "Iris",
+   "name": "受击2",
+   "text": "唔哼！",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "战斗",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Iris_Hit3",
+   "char": "Iris",
+   "name": "受击3",
+   "text": "呜哇！",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "战斗",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Iris_Hit4",
+   "char": "Iris",
+   "name": "受击4",
+   "text": "呜呜呜呜呜！",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "战斗",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Iris_Hit5",
+   "char": "Iris",
+   "name": "受击5",
+   "text": "天哪！",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "战斗",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Iris_Hmm1",
+   "char": "Iris",
+   "name": "思考1",
+   "text": "嗯————……",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "情绪",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Iris_Hmm2",
+   "char": "Iris",
+   "name": "思考2",
+   "text": "嗯嗯？",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "情绪",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Iris_Hmm3",
+   "char": "Iris",
+   "name": "思考3",
+   "text": "嗯————嗯……",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "情绪",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Iris_Joy1",
+   "char": "Iris",
+   "name": "高兴1",
+   "text": "诶嘿嘿～",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "情绪",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Iris_Joy2",
+   "char": "Iris",
+   "name": "高兴2",
+   "text": "嘿嘿嘿",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "情绪",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Iris_Joy3",
+   "char": "Iris",
+   "name": "高兴3",
+   "text": "感谢不尽。",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "情绪",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Iris_Joy4",
+   "char": "Iris",
+   "name": "高兴4",
+   "text": "原来如此。",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "情绪",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Iris_Joy5",
+   "char": "Iris",
+   "name": "高兴5",
+   "text": "甚好。",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "情绪",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Iris_LevelUp",
+   "char": "Iris",
+   "name": "升级",
+   "text": "雷贝尔·奥普！向着魔法的顶点！",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "养成",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Iris_LevelUp_Skin1",
+   "char": "Iris",
+   "name": "升级（日常显露的魔法）",
+   "text": "感觉奇幻之力都满溢出来了！",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "养成",
+   "skin": "_Skin1",
+   "skinName": "日常显露的魔法",
+   "alias": ""
+  },
+  {
+   "key": "Iris_Line1",
+   "char": "Iris",
+   "name": "台词1",
+   "text": "把魔法的神秘献给汝——拉艾海亚·艾尔维安！",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "剧情",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Iris_Line2",
+   "char": "Iris",
+   "name": "台词2",
+   "text": "与自然融为一体，这就是我们埃尔弗鲁的本分。",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "剧情",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Iris_Line3",
+   "char": "Iris",
+   "name": "台词3",
+   "text": "感觉到一股非同寻常的漫画之流呢。",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "剧情",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Iris_Lobby",
+   "char": "Iris",
+   "name": "大厅",
+   "text": "和平之中，也蕴着平静的漫画之流呢。",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "剧情",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Iris_No1",
+   "char": "Iris",
+   "name": "否定1",
+   "text": "并非如此。",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "情绪",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Iris_No2",
+   "char": "Iris",
+   "name": "否定2",
+   "text": "不、并非如此。",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "情绪",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Iris_No3",
+   "char": "Iris",
+   "name": "否定3",
+   "text": "并不是那样的。",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "情绪",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Iris_Pleasure1",
+   "char": "Iris",
+   "name": "愉悦1",
+   "text": "诶嘿嘿～",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "情绪",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Iris_Pleasure2",
+   "char": "Iris",
+   "name": "愉悦2",
+   "text": "诶嘿嘿嘿～",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "情绪",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Iris_Pleasure3",
+   "char": "Iris",
+   "name": "愉悦3",
+   "text": "嘿嘿嘿",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "情绪",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Iris_Pleasure4",
+   "char": "Iris",
+   "name": "愉悦4",
+   "text": "咔咔咔咔咔……",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "情绪",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Iris_Pleasure5",
+   "char": "Iris",
+   "name": "愉悦5",
+   "text": "艾克塞尔汉·派～！",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "情绪",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Iris_PowerAttack1",
+   "char": "Iris",
+   "name": "强力攻击1",
+   "text": "魔法之力！",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "战斗",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Iris_PowerAttack2",
+   "char": "Iris",
+   "name": "强力攻击2",
+   "text": "哈！",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "战斗",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Iris_SPSkill1",
+   "char": "Iris",
+   "name": "低年级技能1",
+   "text": "诚然如是！",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "战斗",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Iris_SPSkill2",
+   "char": "Iris",
+   "name": "低年级技能2",
+   "text": "嗯——————……",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "战斗",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Iris_SPSkill3",
+   "char": "Iris",
+   "name": "低年级技能3",
+   "text": "布翁盖·布翁砰！",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "战斗",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Iris_Shout1",
+   "char": "Iris",
+   "name": "喊叫1",
+   "text": "咳！",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "战斗",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Iris_Shout2",
+   "char": "Iris",
+   "name": "喊叫2",
+   "text": "哈！",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "战斗",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Iris_Shout3",
+   "char": "Iris",
+   "name": "喊叫3",
+   "text": "哈——啊！",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "战斗",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Iris_Shout4",
+   "char": "Iris",
+   "name": "喊叫4",
+   "text": "诶诶诶诶——……",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "战斗",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Iris_Shout5",
+   "char": "Iris",
+   "name": "喊叫5",
+   "text": "塔丘亚拉！",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "战斗",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Iris_Sorrow1",
+   "char": "Iris",
+   "name": "伤心1",
+   "text": "啊……",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "情绪",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Iris_Sorrow2",
+   "char": "Iris",
+   "name": "伤心2",
+   "text": "怎么会……",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "情绪",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Iris_Sorrow3",
+   "char": "Iris",
+   "name": "伤心3",
+   "text": "为什么……",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "情绪",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Iris_Sorrow4",
+   "char": "Iris",
+   "name": "伤心4",
+   "text": "哈哈……",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "情绪",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Iris_Sorrow5",
+   "char": "Iris",
+   "name": "伤心5",
+   "text": "啊哈哈哈哈哈哈……",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "情绪",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Iris_Sorry1",
+   "char": "Iris",
+   "name": "道歉1",
+   "text": "非常抱歉。",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "剧情",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Iris_Sorry2",
+   "char": "Iris",
+   "name": "道歉2",
+   "text": "I'm so sorry……",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "剧情",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Iris_Spawn1",
+   "char": "Iris",
+   "name": "登场1",
+   "text": "让他们尝尝，埃尔弗鲁的力量！",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "养成",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Iris_Spawn2",
+   "char": "Iris",
+   "name": "登场2",
+   "text": "就让我的魔法，来帮助各位吧。",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "养成",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Iris_Stage",
+   "char": "Iris",
+   "name": "入场",
+   "text": "我也一同前往。Let's go！",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "养成",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Iris_Surprise1",
+   "char": "Iris",
+   "name": "惊讶1",
+   "text": "诶嘿嘿！",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "情绪",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Iris_Surprise2",
+   "char": "Iris",
+   "name": "惊讶2",
+   "text": "呜哇啊！",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "情绪",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Iris_TelephoneCall",
+   "char": "Iris",
+   "name": "打电话",
+   "text": "教主，安伊恩·海尔西亚。您的埃尔弗鲁，伊丽丝在此。近日可安好？我和往常一样，过着在自然之中研究魔法的日常。此次借魔境与您联络，是有一事相告……我平日里悄悄对教主的一举一动进行观察、分析与解读，最终开发出了只属于教主一人的魔法。请不必担心，这是去除了所有可能危害教主之要素的版本。若您能抽空前来一看，我将不胜感激。对于始终被轻视的我的魔法热情，教主却一如既往温和以待——对此我由衷感激。那么，下次再会。See you all again.",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "剧情",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Iris_TickleDuring1",
+   "char": "Iris",
+   "name": "挠痒中1",
+   "text": "咔咔咔咔咔……",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "互动",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Iris_TickleStart1",
+   "char": "Iris",
+   "name": "挠痒开始1",
+   "text": "咔咔咔咔……",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "互动",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Iris_Touch1",
+   "char": "Iris",
+   "name": "薅脸1",
+   "text": "这……突然这是做什么……真是令人慌乱……",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "互动",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Iris_Touch1_1",
+   "char": "Iris",
+   "name": "薅脸2",
+   "text": "唔诶！啊、好痛！那样的行为，还请自重！",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "互动",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Iris_Touch1_1_Skin1",
+   "char": "Iris",
+   "name": "薅脸2（日常显露的魔法）",
+   "text": "嘻嘻！都说了老是这样拉会很痛的啦————……",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "互动",
+   "skin": "_Skin1",
+   "skinName": "日常显露的魔法",
+   "alias": ""
+  },
+  {
+   "key": "Iris_Touch1_2",
+   "char": "Iris",
+   "name": "薅脸3",
+   "text": "我的脸颊……就那么让您喜欢吗？",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "互动",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Iris_Touch1_2_Skin1",
+   "char": "Iris",
+   "name": "薅脸3（日常显露的魔法）",
+   "text": "脸颊变红的话，化妆会很麻烦的啦。",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "互动",
+   "skin": "_Skin1",
+   "skinName": "日常显露的魔法",
+   "alias": ""
+  },
+  {
+   "key": "Iris_Touch1_Skin1",
+   "char": "Iris",
+   "name": "薅脸1（日常显露的魔法）",
+   "text": "哎呀，别拉嘛。",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "互动",
+   "skin": "_Skin1",
+   "skinName": "日常显露的魔法",
+   "alias": ""
+  },
+  {
+   "key": "Iris_Touch2",
+   "char": "Iris",
+   "name": "抚摸",
+   "text": "您的手，像树荫一样令人安心。",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "互动",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Iris_Touch2_1",
+   "char": "Iris",
+   "name": "抚摸2",
+   "text": "若有能把这一瞬间永远封存的魔法，该有多好。",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "互动",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Iris_Touch2_1_Skin1",
+   "char": "Iris",
+   "name": "抚摸2（日常显露的魔法）",
+   "text": "一直感谢您，教主！有您在我就充满力量！",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "互动",
+   "skin": "_Skin1",
+   "skinName": "日常显露的魔法",
+   "alias": ""
+  },
+  {
+   "key": "Iris_Touch2_2",
+   "char": "Iris",
+   "name": "抚摸3",
+   "text": "啊……真舒服啊……好柔软……",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "互动",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Iris_Touch2_2_Skin1",
+   "char": "Iris",
+   "name": "抚摸3（日常显露的魔法）",
+   "text": "这份温柔，才称得上真正的魔法吧？",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "互动",
+   "skin": "_Skin1",
+   "skinName": "日常显露的魔法",
+   "alias": ""
+  },
+  {
+   "key": "Iris_Touch2_Skin1",
+   "char": "Iris",
+   "name": "抚摸（日常显露的魔法）",
+   "text": "哈哈，教主的手好柔软。",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "互动",
+   "skin": "_Skin1",
+   "skinName": "日常显露的魔法",
+   "alias": ""
+  },
+  {
+   "key": "Iris_Trickcal1",
+   "char": "Iris",
+   "name": "游戏名1",
+   "text": "Trickcal Revive！",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "养成",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Iris_Trickcal2",
+   "char": "Iris",
+   "name": "游戏名2",
+   "text": "Trickcal！",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "养成",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Iris_Ultimate1",
+   "char": "Iris",
+   "name": "高年级技能1",
+   "text": "愿真正的魔法，降临于汝。",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "战斗",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Iris_Ultimate2",
+   "char": "Iris",
+   "name": "高年级技能2",
+   "text": "太初之森！",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "战斗",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Iris_Ultimate3",
+   "char": "Iris",
+   "name": "高年级技能3",
+   "text": "扎鲁安纳拉，纳木纳木！",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "战斗",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Iris_Victory1",
+   "char": "Iris",
+   "name": "胜利1",
+   "text": "这是我们埃尔弗鲁的胜利！拉艾海亚·艾尔维安！",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "战斗",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Iris_Victory2",
+   "char": "Iris",
+   "name": "胜利2",
+   "text": "一同紧握的胜利，再没有比这更珍贵的了！",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "战斗",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Iris_Yes1",
+   "char": "Iris",
+   "name": "肯定1",
+   "text": "是？",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "情绪",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Iris_Yes2",
+   "char": "Iris",
+   "name": "肯定2",
+   "text": "甚好。",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "情绪",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Iris_Yes3",
+   "char": "Iris",
+   "name": "肯定3",
+   "text": "正是如此。",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "情绪",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
    "key": "Jade_Affinity1_1",
    "char": "Jade",
    "name": "好感度1_1",
@@ -315907,166 +318008,6 @@
    "alias": ""
   },
   {
-   "key": "Renewa_DutchRubEnd1",
-   "char": "Renewa",
-   "name": "爆栗1",
-   "text": "好痛！",
-   "textJa": "",
-   "textKo": "아야!",
-   "langs": [
-    "ja",
-    "ko"
-   ],
-   "group": "互动",
-   "skin": "",
-   "skinName": "",
-   "alias": ""
-  },
-  {
-   "key": "Renewa_DutchRubEnd2",
-   "char": "Renewa",
-   "name": "爆栗",
-   "text": "教主大人！我是莉纽阿呀！",
-   "textJa": "",
-   "textKo": "교주님! 저 리뉴어입니다!",
-   "langs": [
-    "ja",
-    "ko"
-   ],
-   "group": "互动",
-   "skin": "",
-   "skinName": "",
-   "alias": ""
-  },
-  {
-   "key": "Renewa_TickleDuring1",
-   "char": "Renewa",
-   "name": "挠痒中1",
-   "text": "呵呵呵呵呵呵",
-   "textJa": "",
-   "textKo": "ㅎㅎㅎㅎㅎㅎㅎㅎ",
-   "langs": [
-    "ja",
-    "ko"
-   ],
-   "group": "互动",
-   "skin": "",
-   "skinName": "",
-   "alias": ""
-  },
-  {
-   "key": "Renewa_TickleStart1",
-   "char": "Renewa",
-   "name": "挠痒开始1",
-   "text": "诶嘿嘿嘿嘿……",
-   "textJa": "",
-   "textKo": "에헤헤헤헤헤헤헤헤",
-   "langs": [
-    "ja",
-    "ko"
-   ],
-   "group": "互动",
-   "skin": "",
-   "skinName": "",
-   "alias": ""
-  },
-  {
-   "key": "Renewa_Touch1",
-   "char": "Renewa",
-   "name": "薅脸1",
-   "text": "这种程度我还忍得住",
-   "textJa": "",
-   "textKo": "이 정도는 참겠어요",
-   "langs": [
-    "ja",
-    "ko"
-   ],
-   "group": "互动",
-   "skin": "",
-   "skinName": "",
-   "alias": ""
-  },
-  {
-   "key": "Renewa_Touch1_1",
-   "char": "Renewa",
-   "name": "薅脸2",
-   "text": "这样的未来，在哪个次元都没预见呢……",
-   "textJa": "",
-   "textKo": "이런 미래는 어느 차원에서도 못 봤는데...",
-   "langs": [
-    "ja",
-    "ko"
-   ],
-   "group": "互动",
-   "skin": "",
-   "skinName": "",
-   "alias": ""
-  },
-  {
-   "key": "Renewa_Touch1_2",
-   "char": "Renewa",
-   "name": "薅脸3",
-   "text": "时间会让一切都习惯起来的",
-   "textJa": "",
-   "textKo": "시간은 무엇이든 익숙해지게 만들죠",
-   "langs": [
-    "ja",
-    "ko"
-   ],
-   "group": "互动",
-   "skin": "",
-   "skinName": "",
-   "alias": ""
-  },
-  {
-   "key": "Renewa_Touch2",
-   "char": "Renewa",
-   "name": "抚摸",
-   "text": "这真是莫大的安慰",
-   "textJa": "",
-   "textKo": "많은 위로가 되는군요",
-   "langs": [
-    "ja",
-    "ko"
-   ],
-   "group": "互动",
-   "skin": "",
-   "skinName": "",
-   "alias": ""
-  },
-  {
-   "key": "Renewa_Touch2_1",
-   "char": "Renewa",
-   "name": "抚摸2",
-   "text": "很多时候，我也想依靠一下别人。",
-   "textJa": "",
-   "textKo": "누군가에게 기대고 싶을 때가 많았습니다.",
-   "langs": [
-    "ja",
-    "ko"
-   ],
-   "group": "互动",
-   "skin": "",
-   "skinName": "",
-   "alias": ""
-  },
-  {
-   "key": "Renewa_Touch2_2",
-   "char": "Renewa",
-   "name": "抚摸3",
-   "text": "最近托教主的福，过得挺安心呢。",
-   "textJa": "",
-   "textKo": "최근엔 교주님 덕에 마음 편히 지내고 있어요.",
-   "langs": [
-    "ja",
-    "ko"
-   ],
-   "group": "互动",
-   "skin": "",
-   "skinName": "",
-   "alias": ""
-  },
-  {
    "key": "RenewaAwaken_Affinity1_1",
    "char": "RenewaAwaken",
    "name": "好感度1_1",
@@ -316559,6 +318500,21 @@
    "alias": ""
   },
   {
+   "key": "RenewaAwaken_Board_Skin3",
+   "char": "RenewaAwaken",
+   "name": "涂色板（永恒的水晶之花）",
+   "text": "时间还很多，我们从容前行吧。",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "养成",
+   "skin": "_Skin3",
+   "skinName": "永恒的水晶之花",
+   "alias": ""
+  },
+  {
    "key": "RenewaAwaken_CallHero1",
    "char": "RenewaAwaken",
    "name": "呼唤使徒1",
@@ -316847,6 +318803,21 @@
    "alias": "RenewaAwaken_DutchRubEnd2_Skin2"
   },
   {
+   "key": "RenewaAwaken_DutchRubEnd1_Skin3",
+   "char": "RenewaAwaken",
+   "name": "爆栗1（永恒的水晶之花）",
+   "text": "哎呀，想亲身体会一下永恒的重量吗？",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "互动",
+   "skin": "_Skin3",
+   "skinName": "永恒的水晶之花",
+   "alias": "RenewaAwaken_DutchRubEnd2_Skin3"
+  },
+  {
    "key": "RenewaAwaken_DutchRubEnd2",
    "char": "RenewaAwaken",
    "name": "爆栗",
@@ -316895,6 +318866,21 @@
    "alias": ""
   },
   {
+   "key": "RenewaAwaken_DutchRubEnd2_Skin3",
+   "char": "RenewaAwaken",
+   "name": "爆栗（永恒的水晶之花）",
+   "text": "哎呀，想亲身体会一下永恒的重量吗？",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "互动",
+   "skin": "_Skin3",
+   "skinName": "永恒的水晶之花",
+   "alias": ""
+  },
+  {
    "key": "RenewaAwaken_DutchRubEnd3_Skin1",
    "char": "RenewaAwaken",
    "name": "爆栗3（女神降临）",
@@ -316925,6 +318911,21 @@
    "skin": "_Skin2",
    "skinName": "悠闲时光",
    "alias": "RenewaAwaken_DutchRubEnd2_Skin2"
+  },
+  {
+   "key": "RenewaAwaken_DutchRubEnd3_Skin3",
+   "char": "RenewaAwaken",
+   "name": "爆栗3（永恒的水晶之花）",
+   "text": "哎呀，想亲身体会一下永恒的重量吗？",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "互动",
+   "skin": "_Skin3",
+   "skinName": "永恒的水晶之花",
+   "alias": "RenewaAwaken_DutchRubEnd2_Skin3"
   },
   {
    "key": "RenewaAwaken_Eat1",
@@ -316988,6 +318989,21 @@
    "group": "养成",
    "skin": "_Skin2",
    "skinName": "悠闲时光",
+   "alias": ""
+  },
+  {
+   "key": "RenewaAwaken_Equipment_Skin3",
+   "char": "RenewaAwaken",
+   "name": "装备（永恒的水晶之花）",
+   "text": "度过永恒岁月，这样的衣服还是第一次见。",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "养成",
+   "skin": "_Skin3",
+   "skinName": "永恒的水晶之花",
    "alias": ""
   },
   {
@@ -317135,6 +319151,21 @@
    "alias": ""
   },
   {
+   "key": "RenewaAwaken_Growth1_Skin3",
+   "char": "RenewaAwaken",
+   "name": "成长（永恒的水晶之花）",
+   "text": "变得更强的我，会守护你的。",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "养成",
+   "skin": "_Skin3",
+   "skinName": "永恒的水晶之花",
+   "alias": ""
+  },
+  {
    "key": "RenewaAwaken_Growth2",
    "char": "RenewaAwaken",
    "name": "成长2",
@@ -317180,6 +319211,21 @@
    "group": "养成",
    "skin": "_Skin2",
    "skinName": "悠闲时光",
+   "alias": ""
+  },
+  {
+   "key": "RenewaAwaken_Growth2_Skin3",
+   "char": "RenewaAwaken",
+   "name": "成长2（永恒的水晶之花）",
+   "text": "我的身体里，萌生了变化。",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "养成",
+   "skin": "_Skin3",
+   "skinName": "永恒的水晶之花",
    "alias": ""
   },
   {
@@ -317231,6 +319277,21 @@
    "alias": ""
   },
   {
+   "key": "RenewaAwaken_HeroSkill_Skin3",
+   "char": "RenewaAwaken",
+   "name": "高年级技能（永恒的水晶之花）",
+   "text": "能共度欢乐时光，我很幸福。",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "战斗",
+   "skin": "_Skin3",
+   "skinName": "永恒的水晶之花",
+   "alias": ""
+  },
+  {
    "key": "RenewaAwaken_HeroUpgrade",
    "char": "RenewaAwaken",
    "name": "升星",
@@ -317276,6 +319337,21 @@
    "group": "养成",
    "skin": "_Skin2",
    "skinName": "悠闲时光",
+   "alias": ""
+  },
+  {
+   "key": "RenewaAwaken_HeroUpgrade_Skin3",
+   "char": "RenewaAwaken",
+   "name": "升星（永恒的水晶之花）",
+   "text": "今后也要永远在一起哦，我们。",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "养成",
+   "skin": "_Skin3",
+   "skinName": "永恒的水晶之花",
    "alias": ""
   },
   {
@@ -317532,6 +319608,21 @@
    "group": "养成",
    "skin": "_Skin2",
    "skinName": "悠闲时光",
+   "alias": ""
+  },
+  {
+   "key": "RenewaAwaken_LevelUp_Skin3",
+   "char": "RenewaAwaken",
+   "name": "升级（永恒的水晶之花）",
+   "text": "在永恒之中，我又成长了一分。",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "养成",
+   "skin": "_Skin3",
+   "skinName": "永恒的水晶之花",
    "alias": ""
   },
   {
@@ -318385,6 +320476,21 @@
    "alias": ""
   },
   {
+   "key": "RenewaAwaken_Touch1_1_Skin3",
+   "char": "RenewaAwaken",
+   "name": "薅脸2（永恒的水晶之花）",
+   "text": "呜啊……这、这是刹那之痛……",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "互动",
+   "skin": "_Skin3",
+   "skinName": "永恒的水晶之花",
+   "alias": ""
+  },
+  {
    "key": "RenewaAwaken_Touch1_2",
    "char": "RenewaAwaken",
    "name": "薅脸3",
@@ -318433,6 +320539,21 @@
    "alias": ""
   },
   {
+   "key": "RenewaAwaken_Touch1_2_Skin3",
+   "char": "RenewaAwaken",
+   "name": "薅脸3（永恒的水晶之花）",
+   "text": "您再这样下去，我可要躲进灵魂深处了哦。",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "互动",
+   "skin": "_Skin3",
+   "skinName": "永恒的水晶之花",
+   "alias": ""
+  },
+  {
    "key": "RenewaAwaken_Touch1_Skin1",
    "char": "RenewaAwaken",
    "name": "薅脸1（女神降临）",
@@ -318462,6 +320583,21 @@
    "group": "互动",
    "skin": "_Skin2",
    "skinName": "悠闲时光",
+   "alias": ""
+  },
+  {
+   "key": "RenewaAwaken_Touch1_Skin3",
+   "char": "RenewaAwaken",
+   "name": "薅脸1（永恒的水晶之花）",
+   "text": "好痛，请不要连蛇都一起拽！",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "互动",
+   "skin": "_Skin3",
+   "skinName": "永恒的水晶之花",
    "alias": ""
   },
   {
@@ -318529,6 +320665,21 @@
    "alias": ""
   },
   {
+   "key": "RenewaAwaken_Touch2_1_Skin3",
+   "char": "RenewaAwaken",
+   "name": "抚摸2（永恒的水晶之花）",
+   "text": "这样的时光若能永远持续，该有多好。",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "互动",
+   "skin": "_Skin3",
+   "skinName": "永恒的水晶之花",
+   "alias": ""
+  },
+  {
    "key": "RenewaAwaken_Touch2_2",
    "char": "RenewaAwaken",
    "name": "抚摸3",
@@ -318577,6 +320728,21 @@
    "alias": ""
   },
   {
+   "key": "RenewaAwaken_Touch2_2_Skin3",
+   "char": "RenewaAwaken",
+   "name": "抚摸3（永恒的水晶之花）",
+   "text": "这刹那的时光，对我是永恒的幸福。",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "互动",
+   "skin": "_Skin3",
+   "skinName": "永恒的水晶之花",
+   "alias": ""
+  },
+  {
    "key": "RenewaAwaken_Touch2_Skin1",
    "char": "RenewaAwaken",
    "name": "抚摸（女神降临）",
@@ -318606,6 +320772,21 @@
    "group": "互动",
    "skin": "_Skin2",
    "skinName": "悠闲时光",
+   "alias": ""
+  },
+  {
+   "key": "RenewaAwaken_Touch2_Skin3",
+   "char": "RenewaAwaken",
+   "name": "抚摸（永恒的水晶之花）",
+   "text": "对这份温柔负责的觉悟，您是有的吧？",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "互动",
+   "skin": "_Skin3",
+   "skinName": "永恒的水晶之花",
    "alias": ""
   },
   {

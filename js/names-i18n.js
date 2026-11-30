@@ -193,6 +193,11 @@ window.NAMES_I18N = {
    "ja": "ディアナ",
    "ko": "디아나"
   },
+  "Dudu": {
+   "en": "Dudu",
+   "ja": null,
+   "ko": null
+  },
   "Ed": {
    "en": "Ed",
    "ja": "イード",
@@ -287,6 +292,11 @@ window.NAMES_I18N = {
    "en": "inkle",
    "ja": null,
    "ko": "잉클"
+  },
+  "Iris": {
+   "en": "Iris",
+   "ja": "イリス",
+   "ko": "아이리스"
   },
   "Jade": {
    "en": "Jade",

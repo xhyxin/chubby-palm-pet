@@ -302,18 +302,24 @@ html, body {
 .panel-skin {
   display: flex; flex-direction: column;
   width: clamp(300px, 42vw, 460px); max-width: 94vw;
-  padding: 16px 16px 14px; overflow: hidden;
+  padding: 16px 16px 14px;
+  /* ★ 第一百一十九轮修 bug：原来 overflow: hidden —— 手机上面板可用带小
+     （placePanel 只给 band 高度），而 char-list(38%) + skin-list(52%) 的 flex
+     把没有 min-height 的 #parts-box 压出面板底部被截掉，
+     底部"全部穿上 / 全部脱下"两颗按钮在手机上**完全看不见**。
+     改成竖向可滚兜底：内容放得下时不出现滚动条，放不下时整体可滚，按钮永远可达。 */
+  overflow-x: hidden; overflow-y: auto;
 }
 .panel-skin .panel-title { flex: 0 0 auto; }
 .panel-skin .group-title { flex: 0 0 auto; }
 .panel-skin .char-search { flex: 0 0 auto; }
 .panel-skin .char-list {
-  flex: 1 1 38%; min-height: 92px; max-height: none;
+  flex: 1 1 34%; min-height: 76px; max-height: none;
   overflow-y: auto; overflow-x: hidden;
   -webkit-overflow-scrolling: touch; touch-action: pan-y; overscroll-behavior: contain;
 }
 .panel-skin .skin-list {
-  flex: 1 1 52%; min-height: 92px; align-content: start;
+  flex: 1 1 44%; min-height: 76px; align-content: start;
   overflow-y: auto; overflow-x: hidden;
   -webkit-overflow-scrolling: touch; touch-action: pan-y; overscroll-behavior: contain;
 }
@@ -326,6 +332,36 @@ html, body {
 }
 .skin-item:hover { border-color: var(--pink); }
 .skin-item.on { border-color: var(--pink); background: #fff0f4; font-weight: 700; }
+
+/* ★ 第一百一十八轮：部位配件开关（水晶之花专属，外观面板下方一节）。
+   与 .skin-item 同一视觉语言；开关用小圆点表示穿/脱，避免加文字让面板变挤。 */
+/* ★ 第一百一十九轮修 bug：补 flex: 0 0 auto —— 没有 flex 设置的子项默认 flex-shrink:1，
+   在 .panel-skin 的 flex 布局里会被角色/外观两个列表挤压压缩，
+   手机上整个配件区（含全穿/全脱按钮）可能被压到只剩一点甚至看不见。 */
+#parts-box { flex: 0 0 auto; margin-top: 10px; }
+#parts-box .group-title { margin: 2px 0 6px; }
+.parts-rows { display: grid; grid-template-columns: repeat(2, 1fr); gap: 6px; }
+.part-item {
+  display: flex; align-items: center; justify-content: space-between; gap: 6px;
+  padding: 9px 10px; cursor: pointer; font-size: 12px; line-height: 1.3;
+  border: 2px solid var(--line); border-radius: 12px; background: #fffdfa;
+  transition: all .15s; word-break: break-word;
+}
+.part-item:hover { border-color: var(--pink); }
+.part-item .part-name { flex: 1 1 auto; }
+.part-item .part-dot {
+  flex: 0 0 auto; width: 12px; height: 12px; border-radius: 50%;
+  background: #d9d2cc; border: 2px solid #fff; box-shadow: 0 0 0 1px var(--line);
+}
+.part-item.on .part-dot { background: var(--pink); box-shadow: 0 0 0 1px var(--pink); }
+.part-item.on { border-color: var(--pink); background: #fff0f4; font-weight: 700; }
+.parts-btns { display: flex; gap: 8px; margin-top: 8px; }
+.part-btn {
+  flex: 1 1 auto; padding: 8px 6px; font-size: 12px; cursor: pointer;
+  border: 2px solid var(--pink); border-radius: 12px; background: #fff; color: var(--ink);
+  transition: all .15s; font-weight: 700;
+}
+.part-btn:hover { background: #fff0f4; }
 .skin-item small { display: block; font-size: 10px; color: var(--ink-soft); margin-top: 3px; font-weight: 400; }
 
 /* 角色选择（多角色版）：比"外观"那排更醒目一点 */

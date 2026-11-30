@@ -1120,6 +1120,11 @@ window.SKINS_I18N = {
    "en": "Leisurely Time",
    "ja": "ゆったりとした時間",
    "ko": "여유로운 시간"
+  },
+  "Skin3": {
+   "en": "Crystal Flower of Eternity",
+   "ja": "永遠を宿す水晶の花",
+   "ko": "영겁을 머금은 수정꽃"
   }
  },
  "Ricota": {
@@ -1640,6 +1645,13 @@ window.SKINS_I18N = {
    "en": "Shrimp Tempura Youngchun",
    "ja": "エビフライブルミ",
    "ko": "새우튀김 영춘"
+  }
+ },
+ "Iris": {
+  "Skin1": {
+   "en": "Magic in Everyday Life",
+   "ja": "日常に現れる魔法",
+   "ko": "일상 속 드러나는 마법"
   }
  }
 };

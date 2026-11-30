@@ -605,6 +605,7 @@
     animTabBuilt = false;
     try {
       await Pet.loadModel(CONFIG.models[skinIndex]);
+      buildParts();   /* ★ 第一百一十九轮：模型落定后重渲配件开关（时序，同 switchSkin） */
       buildAnimPanel();
       showBubble(I18N.t('bubble.turn'));
       const r = Voice.play(CONFIG.greetVoice, (CONFIG.models[skinIndex] || {}).voiceSkin);
@@ -622,6 +623,7 @@
         skinIndex = clampSkin(savedSkinFor(CONFIG.id));
         buildCharList(); buildSkins();
         await Pet.loadModel(CONFIG.models[skinIndex]);
+        buildParts();   /* ★ 第一百一十九轮：同上，失败回退也要在模型落定后重渲 */
         buildAnimPanel();
         showBubble(I18N.t('bubble.charFailBack'));
       } catch (e2) {
@@ -653,6 +655,62 @@
     box.appendChild(frag);
     /* ★ 第一百一十五轮：外观列表切换时也会重建，滚动位置同样放回去。 */
     restoreListScroll(box, 'skin-list', '');
+    buildParts();   /* ★ 第一百一十八轮：当前外观带部位配件（水晶之花）时渲染开关 */
+  }
+
+  /* ★ 第一百一十八轮：部位配件开关（水晶之花 RenewaAwakenSkin3 专属）。
+     · 只在**当前外观**有 parts 时显示（面板结构：外观列表下面一节）。
+     · 点行 = 单个部件穿/脱（Pet.setPart 即时生效，不重载模型）；
+       底部两颗按钮 = 全穿 / 全脱（Pet.setAllParts）。
+     · 部件名按界面语言取 i18n（part.<id>），没有译文回退生成器给的中文名。 */
+  function buildParts() {
+    const box = $('parts-box');
+    if (!box) return;
+    box.innerHTML = '';
+    const m = CONFIG.models[skinIndex];
+    if (!m || !m.parts || !m.parts.length) { box.classList.add('hidden'); return; }
+    box.classList.remove('hidden');
+    const st = Pet.getPartsState() || {};
+    const title = document.createElement('div');
+    title.className = 'group-title';
+    title.textContent = I18N.t('parts.title');
+    box.appendChild(title);
+    const rows = document.createElement('div');
+    rows.className = 'parts-rows';
+    m.parts.forEach((pt) => {
+      const on = !!st[pt.id];
+      const el = document.createElement('div');
+      el.className = 'part-item' + (on ? ' on' : '');
+      const name = document.createElement('span');
+      name.className = 'part-name';
+      const t = I18N.t('part.' + pt.id);
+      name.textContent = (!t || t === 'part.' + pt.id) ? pt.name : t;
+      const dot = document.createElement('span');
+      dot.className = 'part-dot';
+      el.appendChild(name);
+      el.appendChild(dot);
+      el.addEventListener('click', () => {
+        /* ★ 第一百一十九轮修 bug：原来 `!on` 里的 on 是**渲染时闭包捕获**的值，
+           点击后不更新 → 第二次点击永远传同一个布尔 → "穿上后怎么点都脱不下 /
+           脱下后怎么点都穿不上"（用户实测复现：init=true | click1=true | click2=true）。
+           改为每次点击**实时读当前状态**取反。 */
+        const cur = Pet.getPartsState() || {};
+        const now = Pet.setPart(pt.id, !cur[pt.id]);
+        el.classList.toggle('on', !!(now && now[pt.id]));
+      });
+      rows.appendChild(el);
+    });
+    box.appendChild(rows);
+    const btns = document.createElement('div');
+    btns.className = 'parts-btns';
+    [['parts.allOn', true], ['parts.allOff', false]].forEach((kv) => {
+      const b = document.createElement('button');
+      b.className = 'part-btn';
+      b.textContent = I18N.t(kv[0]);
+      b.addEventListener('click', () => { Pet.setAllParts(kv[1]); buildParts(); });
+      btns.appendChild(b);
+    });
+    box.appendChild(btns);
   }
 
   /** 皮肤名按界面语言显示：官方有译文就用译文，没有就保持中文名 */
@@ -686,6 +744,12 @@
     $('loader-tip').textContent = I18N.t('loader.skin');
     try {
       await Pet.loadModel(CONFIG.models[i]);
+      /* ★ 第一百一十九轮修 bug：上面 buildSkins() 是在 loadModel **之前**跑的，
+         那时 Pet.getPartsState() 还是上一个模型的状态（或 null）——
+         切到水晶之花后面板里配件开关显示的是错状态（UI off / 模型实际全穿），
+         用户点"穿上"等于没变化 → "装上不装上没有区别"。
+         模型落定后重渲一次，让开关和真实状态对齐。 */
+      buildParts();
       buildAnimPanel();
       showBubble(I18N.t('bubble.skin'));
       const r = Voice.play(CONFIG.greetVoice, CONFIG.models[i].voiceSkin);

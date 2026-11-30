@@ -22262,6 +22262,396 @@ const CHAR_GENERATED = [
    }
   },
   {
+   "id": "Iris",
+   "name": "伊丽丝",
+   "en": "Iris",
+   "desc": "使徒 · 2 套外观",
+   "tag": "⭐",
+   "art": {
+    "avatar": "assets/art/Iris/phone-avatar.png",
+    "present": "assets/art/Iris/present.png",
+    "album": "assets/art/Iris/album-strict.webp"
+   },
+   "skinCandidates": [
+    "Normal",
+    "default"
+   ],
+   "models": [
+    {
+     "id": "Iris",
+     "dir": "assets/spine/Iris",
+     "name": "默认",
+     "desc": "基础外观（56 动作）",
+     "voiceSkin": ""
+    },
+    {
+     "id": "IrisSkin1",
+     "dir": "assets/spine/IrisSkin1",
+     "name": "日常显露的魔法",
+     "desc": "第 1 套外观（55 动作）",
+     "voiceSkin": "_Skin1"
+    }
+   ],
+   "bones": {
+    "head": [
+     "Head",
+     "Head_acc_move"
+    ],
+    "headTop": [
+     "Head"
+    ],
+    "face": [
+     "Face"
+    ],
+    "mouth": [],
+    "cheekL": [
+     "Ball_L_CT"
+    ],
+    "cheekR": [
+     "Ball_R_CT"
+    ],
+    "belly": [
+     "Body_1",
+     "Pelvis"
+    ],
+    "neck": [],
+    "tail": [],
+    "earL": [],
+    "earR": [],
+    "ballMove": [
+     "Character_Ball_Move",
+     "Ball_R_CT"
+    ],
+    "ballMoveP": [
+     "Face",
+     "Ball_R_CT"
+    ],
+    "pat": [
+     "Character_Pat",
+     "Head",
+     "Head_acc_move"
+    ],
+    "tickle": [
+     "Character_Tickle",
+     "Body_1",
+     "Pelvis"
+    ]
+   },
+   "pinch": {
+    "ok": true,
+    "reason": ""
+   },
+   "anim": {
+    "idle": [
+     "Idle_1"
+    ],
+    "patIdle": [
+     "Pat_Idle"
+    ],
+    "patEnd": [
+     "Pat_End",
+     "Idle_1"
+    ],
+    "tickleIdle": [
+     "Tickle_Idle_1"
+    ],
+    "tickleIdle2": [
+     "Tickle_Idle_2"
+    ],
+    "tickleEnd": [
+     "Tickle_End",
+     "Idle_1"
+    ],
+    "touchIdle": [
+     "Touch_Idle"
+    ],
+    "touchEnd": [
+     "Touch_End",
+     "Idle_1"
+    ],
+    "smash": [
+     "Smash_End_1"
+    ],
+    "smash2": [
+     "Smash_End_2"
+    ],
+    "eat": [
+     "Eat_1",
+     "Eat_2"
+    ],
+    "happy": [
+     "Happy_1",
+     "Happy_2",
+     "Happy_3",
+     "Happy_4",
+     "Happy_5"
+    ],
+    "proud": [
+     "Happy_1"
+    ],
+    "angry": [
+     "Angry_1",
+     "Angry_2",
+     "Angry_3"
+    ],
+    "sad": [
+     "Sad_1",
+     "Sad_2",
+     "Sad_3",
+     "Sad_4"
+    ],
+    "surprise": [
+     "Happy_1"
+    ],
+    "dizzy": [
+     "Happy_1"
+    ],
+    "panic": [
+     "Panic_1",
+     "Panic_2"
+    ],
+    "taunt": [
+     "Happy_1"
+    ],
+    "smell": [
+     "Happy_1"
+    ],
+    "serious": [
+     "Serious_1",
+     "Serious_2"
+    ],
+    "close": [
+     "Close_1"
+    ]
+   },
+   "actions": {
+    "pinch": {
+     "label": "捏脸",
+     "icon": "🤏",
+     "zone": "cheek",
+     "gesture": "drag",
+     "deform": "cheek",
+     "loop": "touchIdle",
+     "end": "touchEnd",
+     "sfxStart": {
+      "name": "SFX_Common_PullCheek",
+      "volume": 0.65
+     },
+     "sfxEnd": {
+      "name": "SFX_Common_PullCheekEnd",
+      "volume": 0.65
+     },
+     "voice": [
+      "Iris_Touch1",
+      "Iris_Touch1_1",
+      "Iris_Touch1_2"
+     ]
+    },
+    "pat": {
+     "label": "摸头",
+     "icon": "🖐",
+     "zone": "head",
+     "gesture": "drag",
+     "loop": "patIdle",
+     "end": "patEnd",
+     "sfx": {
+      "name": "SFX_Pat",
+      "volume": 0.28
+     },
+     "sfxIntervalMs": 520,
+     "fx": {
+      "kind": "heart",
+      "duration": 1600
+     },
+     "fxIntervalMs": 900,
+     "voice": [
+      "Iris_Touch2",
+      "Iris_Touch2_1",
+      "Iris_Touch2_2"
+     ]
+    },
+    "bonk": {
+     "label": "敲头",
+     "icon": "🔨",
+     "zone": "head",
+     "gesture": "tap",
+     "once": "smash",
+     "second": "smash2",
+     "sfx": [
+      {
+       "name": "SFX_DutchRub_Default",
+       "volume": 0.62
+      },
+      {
+       "name": "SFX_DutchRub_Max",
+       "volume": 0.68
+      }
+     ],
+     "fx": {
+      "kind": "dutchRub",
+      "duration": 1180
+     },
+     "voice": [
+      "Iris_DutchRubEnd1"
+     ],
+     "voiceEnd": [
+      "Iris_DutchRubEnd2"
+     ]
+    },
+    "belly": {
+     "label": "摸肚子",
+     "icon": "🫳",
+     "zone": "belly",
+     "gesture": "drag",
+     "loop": "tickleIdle",
+     "loop2": "tickleIdle2",
+     "end": "tickleEnd",
+     "sfx": {
+      "name": "SFX_Tickle",
+      "volume": 0.38
+     },
+     "voice": [
+      "Iris_TickleStart1"
+     ],
+     "voiceMid": [
+      "Iris_TickleDuring1"
+     ],
+     "voiceEnd": []
+    },
+    "feed": {
+     "label": "喂食",
+     "icon": "🍖",
+     "zone": "mouth",
+     "gesture": "drop",
+     "once": "eat",
+     "voice": [
+      "Iris_Eat1"
+     ]
+    }
+   },
+   "voiceDurations": {},
+   "voiceLang": "ko",
+   "voiceLangs": [
+    "ko"
+   ],
+   "pokeVoice": [
+    "Iris_Surprise1",
+    "Iris_Hmm1",
+    "Iris_Yes1"
+   ],
+   "upsetVoice": [
+    "Iris_Anger1",
+    "Iris_No1",
+    "Iris_Anger2"
+   ],
+   "hungryVoice": [
+    "Iris_CallPlayer1",
+    "Iris_Sorrow1",
+    "Iris_Hmm2"
+   ],
+   "greetVoice": [
+    "Iris_Greeting",
+    "Iris_Lobby",
+    "Iris_Spawn1",
+    "Iris_Joy1"
+   ],
+   "moodActs": [
+    "happy",
+    "proud",
+    "taunt",
+    "smell",
+    "serious",
+    "dizzy"
+   ],
+   "animPanel": [
+    {
+     "group": "互动",
+     "items": [
+      "Eat_1",
+      "Eat_2",
+      "Pat_End",
+      "Pat_Idle",
+      "Smash_End_1",
+      "Smash_End_2",
+      "Tickle_End",
+      "Tickle_Idle_1",
+      "Tickle_Idle_2",
+      "Touch_End",
+      "Touch_Idle"
+     ]
+    },
+    {
+     "group": "情绪",
+     "items": [
+      "Angry_1",
+      "Angry_2",
+      "Angry_3",
+      "Angry_4",
+      "Angry_5",
+      "Angry_6",
+      "Angry_7",
+      "Close_1",
+      "Close_2",
+      "Happy_1",
+      "Happy_2",
+      "Happy_3",
+      "Happy_4",
+      "Happy_5",
+      "Happy_6",
+      "Panic_1",
+      "Panic_2",
+      "Sad_1",
+      "Sad_2",
+      "Sad_3",
+      "Sad_4",
+      "Sad_5",
+      "Serious_1",
+      "Serious_2",
+      "Serious_3"
+     ]
+    },
+    {
+     "group": "待机",
+     "items": [
+      "Idle_1",
+      "Idle_2",
+      "Idle_3"
+     ]
+    },
+    {
+     "group": "其他形态",
+     "items": [
+      "Blank_1",
+      "Blank_2",
+      "Cast_1",
+      "Cast_2",
+      "Cast_3",
+      "Dance_1",
+      "Picture_1",
+      "Picture_2",
+      "Picture_3",
+      "Picture_4",
+      "Picture_5",
+      "Shake_1",
+      "Shy_1",
+      "Shy_2",
+      "Track_1",
+      "Wind_1",
+      "Wind_2"
+     ]
+    }
+   ],
+   "animLabel": {},
+   "voiceForAnim": {},
+   "voiceForAnimSeries": {
+    "Happy_": "Iris_Joy",
+    "Proud_": "Iris_Pleasure",
+    "Angry_": "Iris_Anger",
+    "Sad_": "Iris_Sorrow",
+    "Surprise_": "Iris_Surprise"
+   }
+  },
+  {
    "id": "Jade",
    "name": "婕德",
    "en": "Jade",
@@ -39970,373 +40360,10 @@ const CHAR_GENERATED = [
    }
   },
   {
-   "id": "Renewa",
-   "name": "莉纽阿",
-   "en": "Renewa",
-   "desc": "精灵 · 1 套外观",
-   "tag": "🧝",
-   "art": {
-    "avatar": "assets/art/RenewaAwaken/phone-avatar.png",
-    "present": "assets/art/RenewaAwaken/present.png",
-    "album": "assets/art/RenewaAwaken/album-strict.webp"
-   },
-   "skinCandidates": [
-    "Normal",
-    "default"
-   ],
-   "models": [
-    {
-     "id": "Renewa",
-     "dir": "assets/spine/Renewa",
-     "name": "默认",
-     "desc": "基础外观（56 动作）",
-     "voiceSkin": ""
-    }
-   ],
-   "bones": {
-    "head": [
-     "Head",
-     "Head_RCT"
-    ],
-    "headTop": [
-     "Hair_Front",
-     "Head"
-    ],
-    "face": [
-     "Face",
-     "Arm_R_IK_to_Face"
-    ],
-    "mouth": [
-     "Mouth_Root",
-     "Mouth"
-    ],
-    "cheekL": [
-     "Ball_L_Root"
-    ],
-    "cheekR": [
-     "Ball_Root"
-    ],
-    "belly": [
-     "Body_1"
-    ],
-    "neck": [],
-    "tail": [],
-    "earL": [],
-    "earR": [],
-    "ballMove": [
-     "Character_Ball_Move",
-     "Ball_Root"
-    ],
-    "ballMoveP": [
-     "Ball_R_Root",
-     "Ball_Root"
-    ],
-    "pat": [
-     "Character_Pat",
-     "Head",
-     "Head_RCT"
-    ],
-    "tickle": [
-     "Character_Tickle",
-     "Body_1"
-    ]
-   },
-   "pinch": {
-    "ok": true,
-    "reason": ""
-   },
-   "anim": {
-    "idle": [
-     "Idle_1"
-    ],
-    "patIdle": [
-     "Pat_Idle"
-    ],
-    "patEnd": [
-     "Pat_End",
-     "Idle_1"
-    ],
-    "tickleIdle": [
-     "Tickle_Idle_1"
-    ],
-    "tickleIdle2": [
-     "Tickle_Idle_2"
-    ],
-    "tickleEnd": [
-     "Tickle_End",
-     "Idle_1"
-    ],
-    "touchIdle": [
-     "Touch_Idle"
-    ],
-    "touchEnd": [
-     "Touch_End",
-     "Idle_1"
-    ],
-    "smash": [
-     "Smash_End_1",
-     "Surprise_1"
-    ],
-    "smash2": [
-     "Smash_End_2"
-    ],
-    "eat": [
-     "Eat_1",
-     "Eat_2"
-    ],
-    "happy": [
-     "Happy_1",
-     "Happy_2",
-     "Happy_3",
-     "Happy_4",
-     "Happy_5"
-    ],
-    "proud": [
-     "Happy_1"
-    ],
-    "angry": [
-     "Angry_1",
-     "Angry_2",
-     "Angry_3"
-    ],
-    "sad": [
-     "Sad_1",
-     "Sad_2",
-     "Sad_3",
-     "Sad_4"
-    ],
-    "surprise": [
-     "Surprise_1"
-    ],
-    "dizzy": [
-     "Happy_1"
-    ],
-    "panic": [
-     "Panic_1",
-     "Panic_2",
-     "Panic_3"
-    ],
-    "taunt": [
-     "Happy_1"
-    ],
-    "smell": [
-     "Happy_1"
-    ],
-    "serious": [
-     "Happy_1"
-    ],
-    "close": [
-     "Close_1"
-    ]
-   },
-   "actions": {
-    "pinch": {
-     "label": "捏脸",
-     "icon": "🤏",
-     "zone": "cheek",
-     "gesture": "drag",
-     "deform": "cheek",
-     "loop": "touchIdle",
-     "end": "touchEnd",
-     "sfxStart": {
-      "name": "SFX_Common_PullCheek",
-      "volume": 0.65
-     },
-     "sfxEnd": {
-      "name": "SFX_Common_PullCheekEnd",
-      "volume": 0.65
-     },
-     "voice": [
-      "Renewa_Touch1",
-      "Renewa_Touch1_1",
-      "Renewa_Touch1_2"
-     ]
-    },
-    "pat": {
-     "label": "摸头",
-     "icon": "🖐",
-     "zone": "head",
-     "gesture": "drag",
-     "loop": "patIdle",
-     "end": "patEnd",
-     "sfx": {
-      "name": "SFX_Pat",
-      "volume": 0.28
-     },
-     "sfxIntervalMs": 520,
-     "fx": {
-      "kind": "heart",
-      "duration": 1600
-     },
-     "fxIntervalMs": 900,
-     "voice": [
-      "Renewa_Touch2",
-      "Renewa_Touch2_1",
-      "Renewa_Touch2_2"
-     ]
-    },
-    "bonk": {
-     "label": "敲头",
-     "icon": "🔨",
-     "zone": "head",
-     "gesture": "tap",
-     "once": "smash",
-     "second": "smash2",
-     "sfx": [
-      {
-       "name": "SFX_DutchRub_Default",
-       "volume": 0.62
-      },
-      {
-       "name": "SFX_DutchRub_Max",
-       "volume": 0.68
-      }
-     ],
-     "fx": {
-      "kind": "dutchRub",
-      "duration": 1180
-     },
-     "voice": [
-      "Renewa_DutchRubEnd1"
-     ],
-     "voiceEnd": [
-      "Renewa_DutchRubEnd2"
-     ]
-    },
-    "belly": {
-     "label": "摸肚子",
-     "icon": "🫳",
-     "zone": "belly",
-     "gesture": "drag",
-     "loop": "tickleIdle",
-     "loop2": "tickleIdle2",
-     "end": "tickleEnd",
-     "sfx": {
-      "name": "SFX_Tickle",
-      "volume": 0.38
-     },
-     "voice": [
-      "Renewa_TickleStart1"
-     ],
-     "voiceMid": [
-      "Renewa_TickleDuring1"
-     ],
-     "voiceEnd": []
-    },
-    "feed": {
-     "label": "喂食",
-     "icon": "🍖",
-     "zone": "mouth",
-     "gesture": "drop",
-     "once": "eat",
-     "voice": []
-    }
-   },
-   "voiceDurations": {},
-   "voiceLang": "ko",
-   "voiceLangs": [
-    "ja",
-    "ko"
-   ],
-   "pokeVoice": [],
-   "upsetVoice": [],
-   "hungryVoice": [],
-   "greetVoice": [],
-   "moodActs": [
-    "happy",
-    "proud",
-    "taunt",
-    "smell",
-    "serious",
-    "dizzy"
-   ],
-   "animPanel": [
-    {
-     "group": "互动",
-     "items": [
-      "Eat_1",
-      "Eat_2",
-      "Pat_End",
-      "Pat_Idle",
-      "Smash_End_1",
-      "Smash_End_2",
-      "Tickle_End",
-      "Tickle_Idle_1",
-      "Tickle_Idle_2",
-      "Touch_End",
-      "Touch_Idle"
-     ]
-    },
-    {
-     "group": "情绪",
-     "items": [
-      "Angry_1",
-      "Angry_2",
-      "Angry_3",
-      "Angry_4",
-      "Angry_5",
-      "Angry_6",
-      "Close_1",
-      "Happy_1",
-      "Happy_2",
-      "Happy_3",
-      "Happy_4",
-      "Happy_5",
-      "Happy_6",
-      "Panic_1",
-      "Panic_2",
-      "Panic_3",
-      "Panic_4",
-      "Panic_5",
-      "Sad_1",
-      "Sad_2",
-      "Sad_3",
-      "Sad_4",
-      "Surprise_1",
-      "Surprise_2",
-      "Surprise_3"
-     ]
-    },
-    {
-     "group": "待机",
-     "items": [
-      "Idle_1",
-      "Idle_2",
-      "Idle_3"
-     ]
-    },
-    {
-     "group": "其他形态",
-     "items": [
-      "Blank_1",
-      "Blank_2",
-      "Dance_1",
-      "Groggy_1",
-      "Groggy_2",
-      "Hi_1",
-      "Shy_1",
-      "Shy_2",
-      "Sulky_1",
-      "Sulky_2",
-      "Talk_1",
-      "Talk_2",
-      "Talk_3",
-      "Talk_4",
-      "Tired_1",
-      "Tired_2",
-      "Tired_3"
-     ]
-    }
-   ],
-   "animLabel": {},
-   "voiceForAnim": {},
-   "voiceForAnimSeries": {}
-  },
-  {
    "id": "RenewaAwaken",
    "name": "莉纽阿",
    "en": "RenewaAwaken",
-   "desc": "精灵 · 3 套外观",
+   "desc": "精灵 · 4 套外观",
    "tag": "🧝",
    "art": {
     "avatar": "assets/art/RenewaAwaken/phone-avatar.png",
@@ -40368,6 +40395,43 @@ const CHAR_GENERATED = [
      "name": "悠闲时光",
      "desc": "为剧场休闲出行穿上最新日常装的莉纽阿。小…（54 动作）",
      "voiceSkin": "_Skin2"
+    },
+    {
+     "id": "RenewaAwakenSkin3",
+     "dir": "assets/spine/RenewaAwakenSkin3",
+     "name": "永恒的水晶之花",
+     "desc": "第 3 套外观（55 动作）",
+     "voiceSkin": "_Skin3",
+     "parts": [
+      {
+       "id": "0_Crown_Veil",
+       "name": "皇冠头纱"
+      },
+      {
+       "id": "1_Skirt_Frill",
+       "name": "裙摆荷叶边"
+      },
+      {
+       "id": "2_Skirt",
+       "name": "裙身"
+      },
+      {
+       "id": "3_Shoes",
+       "name": "鞋"
+      },
+      {
+       "id": "4_Stocking",
+       "name": "长袜"
+      },
+      {
+       "id": "5_Leg_Ac",
+       "name": "腿部饰品"
+      },
+      {
+       "id": "6_Arm_Ac",
+       "name": "手臂饰品"
+      }
+     ]
     }
    ],
    "bones": {
@@ -40716,7 +40780,8 @@ const CHAR_GENERATED = [
       "Talk_1",
       "Talk_2",
       "Tired_1",
-      "Tired_2"
+      "Tired_2",
+      "Track_1"
      ]
     }
    ],
