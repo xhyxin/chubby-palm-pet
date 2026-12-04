@@ -1,5 +1,5 @@
 /* ------------------------------------------------------------------
- * characters/generated.js —— 自动生成的新角色数据（145 个）
+ * characters/generated.js —— 自动生成的新角色数据（146 个）
  *
  * ★ 本文件由 03_工具\批量生成角色文件.js 生成，**不要手改**。
  *   数据全部来自官方资源：
@@ -22649,6 +22649,395 @@ const CHAR_GENERATED = [
     "Angry_": "Iris_Anger",
     "Sad_": "Iris_Sorrow",
     "Surprise_": "Iris_Surprise"
+   }
+  },
+  {
+   "id": "Murphy",
+   "name": "墨菲",
+   "en": "Murphy",
+   "desc": "使徒 · 2 套外观",
+   "tag": "⭐",
+   "art": {
+    "avatar": "assets/art/Murphy/phone-avatar.png",
+    "present": "assets/art/Murphy/present.png",
+    "album": "assets/art/Murphy/album-strict.webp"
+   },
+   "skinCandidates": [
+    "Normal",
+    "default"
+   ],
+   "models": [
+    {
+     "id": "Murphy",
+     "dir": "assets/spine/Murphy",
+     "name": "默认",
+     "desc": "基础外观（53 动作）",
+     "voiceSkin": ""
+    },
+    {
+     "id": "MurphySkin1",
+     "dir": "assets/spine/MurphySkin1",
+     "name": "安全第一训练",
+     "desc": "第 1 套外观（54 动作）",
+     "voiceSkin": "_Skin1"
+    }
+   ],
+   "bones": {
+    "head": [
+     "Head",
+     "Head_RCT"
+    ],
+    "headTop": [
+     "Hair_F_root",
+     "Head"
+    ],
+    "face": [
+     "Face"
+    ],
+    "mouth": [
+     "Mouth_root",
+     "Mouth"
+    ],
+    "cheekL": [],
+    "cheekR": [],
+    "belly": [
+     "Body",
+     "Pelvis"
+    ],
+    "neck": [
+     "Neck"
+    ],
+    "tail": [],
+    "earL": [],
+    "earR": [],
+    "ballMove": [
+     "Character_Ball_Move"
+    ],
+    "ballMoveP": [
+     "Face"
+    ],
+    "pat": [
+     "Character_Pat",
+     "Head",
+     "Head_RCT"
+    ],
+    "tickle": [
+     "Character_Tickle",
+     "Body",
+     "Pelvis"
+    ]
+   },
+   "pinch": {
+    "ok": true,
+    "reason": ""
+   },
+   "anim": {
+    "idle": [
+     "Idle_1"
+    ],
+    "patIdle": [
+     "Pat_Idle"
+    ],
+    "patEnd": [
+     "Pat_End",
+     "Idle_1"
+    ],
+    "tickleIdle": [
+     "Tickle_Idle_1"
+    ],
+    "tickleIdle2": [
+     "Tickle_Idle_2"
+    ],
+    "tickleEnd": [
+     "Tickle_End",
+     "Idle_1"
+    ],
+    "touchIdle": [
+     "Touch_Idle"
+    ],
+    "touchEnd": [
+     "Touch_End",
+     "Idle_1"
+    ],
+    "smash": [
+     "Smash_End_1",
+     "Surprise_1"
+    ],
+    "smash2": [
+     "Smash_End_2"
+    ],
+    "eat": [
+     "Eat_1",
+     "Eat_2"
+    ],
+    "happy": [
+     "Happy_1",
+     "Happy_2",
+     "Happy_3",
+     "Happy_4",
+     "Happy_5"
+    ],
+    "proud": [
+     "Happy_1"
+    ],
+    "angry": [
+     "Angry_1",
+     "Angry_2",
+     "Angry_3"
+    ],
+    "sad": [
+     "Sad_1",
+     "Sad_2",
+     "Sad_3",
+     "Sad_4"
+    ],
+    "surprise": [
+     "Surprise_1"
+    ],
+    "dizzy": [
+     "Happy_1"
+    ],
+    "panic": [
+     "Panic_1",
+     "Panic_2",
+     "Panic_3"
+    ],
+    "taunt": [
+     "Happy_1"
+    ],
+    "smell": [
+     "Happy_1"
+    ],
+    "serious": [
+     "Serious_1"
+    ],
+    "close": [
+     "Close_1"
+    ]
+   },
+   "actions": {
+    "pinch": {
+     "label": "捏脸",
+     "icon": "🤏",
+     "zone": "cheek",
+     "gesture": "drag",
+     "deform": "cheek",
+     "loop": "touchIdle",
+     "end": "touchEnd",
+     "sfxStart": {
+      "name": "SFX_Common_PullCheek",
+      "volume": 0.65
+     },
+     "sfxEnd": {
+      "name": "SFX_Common_PullCheekEnd",
+      "volume": 0.65
+     },
+     "voice": [
+      "Murphy_Touch1",
+      "Murphy_Touch1_1",
+      "Murphy_Touch1_2"
+     ]
+    },
+    "pat": {
+     "label": "摸头",
+     "icon": "🖐",
+     "zone": "head",
+     "gesture": "drag",
+     "loop": "patIdle",
+     "end": "patEnd",
+     "sfx": {
+      "name": "SFX_Pat",
+      "volume": 0.28
+     },
+     "sfxIntervalMs": 520,
+     "fx": {
+      "kind": "heart",
+      "duration": 1600
+     },
+     "fxIntervalMs": 900,
+     "voice": [
+      "Murphy_Touch2",
+      "Murphy_Touch2_1",
+      "Murphy_Touch2_2"
+     ]
+    },
+    "bonk": {
+     "label": "敲头",
+     "icon": "🔨",
+     "zone": "head",
+     "gesture": "tap",
+     "once": "smash",
+     "second": "smash2",
+     "sfx": [
+      {
+       "name": "SFX_DutchRub_Default",
+       "volume": 0.62
+      },
+      {
+       "name": "SFX_DutchRub_Max",
+       "volume": 0.68
+      }
+     ],
+     "fx": {
+      "kind": "dutchRub",
+      "duration": 1180
+     },
+     "voice": [
+      "Murphy_DutchRubEnd1"
+     ],
+     "voiceEnd": [
+      "Murphy_DutchRubEnd2"
+     ]
+    },
+    "belly": {
+     "label": "摸肚子",
+     "icon": "🫳",
+     "zone": "belly",
+     "gesture": "drag",
+     "loop": "tickleIdle",
+     "loop2": "tickleIdle2",
+     "end": "tickleEnd",
+     "sfx": {
+      "name": "SFX_Tickle",
+      "volume": 0.38
+     },
+     "voice": [
+      "Murphy_TickleStart1"
+     ],
+     "voiceMid": [
+      "Murphy_TickleDuring1"
+     ],
+     "voiceEnd": []
+    },
+    "feed": {
+     "label": "喂食",
+     "icon": "🍖",
+     "zone": "mouth",
+     "gesture": "drop",
+     "once": "eat",
+     "voice": [
+      "Murphy_Eat1"
+     ]
+    }
+   },
+   "voiceDurations": {},
+   "voiceLang": "ko",
+   "voiceLangs": [
+    "ko"
+   ],
+   "pokeVoice": [
+    "Murphy_Surprise1",
+    "Murphy_Hmm1",
+    "Murphy_Yes1"
+   ],
+   "upsetVoice": [
+    "Murphy_Anger1",
+    "Murphy_No1",
+    "Murphy_Anger2"
+   ],
+   "hungryVoice": [
+    "Murphy_CallPlayer1",
+    "Murphy_Sorrow1",
+    "Murphy_Hmm2"
+   ],
+   "greetVoice": [
+    "Murphy_Greeting",
+    "Murphy_Lobby",
+    "Murphy_Spawn1",
+    "Murphy_Joy1"
+   ],
+   "moodActs": [
+    "happy",
+    "proud",
+    "taunt",
+    "smell",
+    "serious",
+    "dizzy"
+   ],
+   "animPanel": [
+    {
+     "group": "互动",
+     "items": [
+      "Eat_1",
+      "Eat_2",
+      "Pat_End",
+      "Pat_Idle",
+      "Smash_End_1",
+      "Smash_End_2",
+      "Tickle_End",
+      "Tickle_Idle_1",
+      "Tickle_Idle_2",
+      "Touch_End",
+      "Touch_Idle"
+     ]
+    },
+    {
+     "group": "情绪",
+     "items": [
+      "Angry_1",
+      "Angry_2",
+      "Angry_3",
+      "Angry_4",
+      "Angry_5",
+      "Angry_6",
+      "Angry_7",
+      "Close_1",
+      "Close_2",
+      "Happy_1",
+      "Happy_2",
+      "Happy_3",
+      "Happy_4",
+      "Happy_5",
+      "Happy_6",
+      "Panic_1",
+      "Panic_2",
+      "Panic_3",
+      "Sad_1",
+      "Sad_2",
+      "Sad_3",
+      "Sad_4",
+      "Sad_5",
+      "Sad_6",
+      "Serious_1",
+      "Surprise_1",
+      "Surprise_2"
+     ]
+    },
+    {
+     "group": "待机",
+     "items": [
+      "Idle_1",
+      "Idle_2",
+      "Idle_3"
+     ]
+    },
+    {
+     "group": "其他形态",
+     "items": [
+      "Blank_1",
+      "Blank_2",
+      "Blank_3",
+      "Hero_1",
+      "Hero_2",
+      "Hero_3",
+      "Life_1",
+      "Life_2",
+      "Life_3",
+      "Shy_1",
+      "Shy_2",
+      "Tired_1",
+      "Track_1"
+     ]
+    }
+   ],
+   "animLabel": {},
+   "voiceForAnim": {},
+   "voiceForAnimSeries": {
+    "Happy_": "Murphy_Joy",
+    "Proud_": "Murphy_Pleasure",
+    "Angry_": "Murphy_Anger",
+    "Sad_": "Murphy_Sorrow",
+    "Surprise_": "Murphy_Surprise"
    }
   },
   {

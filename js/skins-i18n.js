@@ -1653,5 +1653,12 @@ window.SKINS_I18N = {
    "ja": "日常に現れる魔法",
    "ko": "일상 속 드러나는 마법"
   }
+ },
+ "Murphy": {
+  "Skin1": {
+   "en": "Safety First Training",
+   "ja": "安全第一トレーニング",
+   "ko": "안전제일 트레이닝"
+  }
  }
 };

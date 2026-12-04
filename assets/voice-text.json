@@ -211,6 +211,9 @@
   "Iris": [
    "ko"
   ],
+  "Murphy": [
+   "ko"
+  ],
   "Jade": [
    "ja",
    "ko"
@@ -9895,6 +9898,135 @@
    "Iris_Yes1": "是？",
    "Iris_Yes2": "甚好。",
    "Iris_Yes3": "正是如此。",
+   "Murphy_Affinity1_1": "我是贝利蒂安的防护官墨菲。教团的消防检查也请尽管交给我。",
+   "Murphy_Affinity1_2": "进来的时候，看到安全出口了吗？",
+   "Murphy_Affinity1_3": "教团的消防检查，也请交给我吧。",
+   "Murphy_Affinity2": "今天也平安无事。这样是最好的！",
+   "Murphy_Affinity3": "妖精王国……照记录来看，差不多又到该着火的时候了……",
+   "Murphy_Affinity4": "要是还有人说什么「只是训练而已」，我可就让他尝尝消防斧的滋味了。",
+   "Murphy_Affinity5": "真要吃的话，比起加热过的食物，凉着生吃反而更让人放心呢。",
+   "Murphy_Affinity6": "应急口粮、防毒面具、灭火器……啊，您问我包里装了什么？夏夏小姐约我去野餐来着。",
+   "Murphy_Affinity7": "既然教主大人愿意相信我这个防护官，我也会更相信自己的判断！",
+   "Murphy_Anger1": "嗯？",
+   "Murphy_Anger2": "滴嘿嘿嘿嘿……",
+   "Murphy_Anger3": "啊。",
+   "Murphy_Anger4": "你到底想干什么？",
+   "Murphy_Anger5": "不是，来真的？",
+   "Murphy_AsideGet": "就算是绝路，也必须留出一条逃生通道。",
+   "Murphy_AsideUpgrade": "直到有一天，所有人都能一个不落地安全撤离。",
+   "Murphy_BasicAttack1": "扑灭它！",
+   "Murphy_BasicAttack2": "哈！",
+   "Murphy_Birthday": "生日快乐，教主大人！希望今天、明年，都能这样平平安安地一起庆祝！",
+   "Murphy_Board": "这次的检查区域是这里啊。",
+   "Murphy_Board_Skin1": "下一台健身器材……啊，在那边啊。",
+   "Murphy_CallHero1": "辅佐官大人？",
+   "Murphy_CallHero2": "女王大人！",
+   "Murphy_CallHero3": "书记官大人！",
+   "Murphy_CallPlayer1": "教主大人！",
+   "Murphy_CallPlayer2": "教主大人？",
+   "Murphy_CallPlayer3": "教主大人！",
+   "Murphy_CallPlayer4": "教主大人。",
+   "Murphy_CallPlayer5": "教主大人！",
+   "Murphy_DeckSetting1": "我的位置在这里。明白了。",
+   "Murphy_DeckSetting2": "紧急情况下，请听从我的指挥。",
+   "Murphy_Defeat1": "是我漏掉了什么吗……",
+   "Murphy_Defeat2": "下次一定由我来守住！",
+   "Murphy_Die1": "大家快躲开！",
+   "Murphy_Die2": "我也想好好表现来着……",
+   "Murphy_DutchRubEnd1": "哎哟！",
+   "Murphy_DutchRubEnd2": "我做错什么了吗，您要敲我？",
+   "Murphy_DutchRubEnd2_Skin1": "忍痛可不在我的训练项目里啊。",
+   "Murphy_Eat1": "哈啊……唔……嗯……唔……",
+   "Murphy_Equipment": "连接处也很结实，很好。",
+   "Murphy_Equipment_Skin1": "哦，是新的健身器材吗？",
+   "Murphy_Gacha1": "墨菲。",
+   "Murphy_Gacha2": "危险的事，由我先去确认。",
+   "Murphy_Gacha3": "安全出口的位置，您确认好了吗？",
+   "Murphy_Gacha4": "我会……",
+   "Murphy_Greeting": "您好！",
+   "Murphy_Growth": "我是贝利蒂安的防护官，墨菲。",
+   "Murphy_Growth1": "现在可以稍微放心一点了。",
+   "Murphy_Growth1_Skin1": "体能锻炼也是防护官的工作。",
+   "Murphy_Growth2": "付出多少努力，就有多少进步。",
+   "Murphy_Growth2_Skin1": "热身运动，是预防受伤所必须的。",
+   "Murphy_HeroSkill": "练到手熟的努力没有白费。",
+   "Murphy_HeroSkill_Skin1": "换个姿势，就轻松多了。",
+   "Murphy_HeroUpgrade": "您托付多少，我就做好多少！",
+   "Murphy_HeroUpgrade_Skin1": "您还可以再相信我一点。",
+   "Murphy_Hit1": "呃！",
+   "Murphy_Hit2": "嗷！",
+   "Murphy_Hit3": "呜啊啊啊啊！",
+   "Murphy_Hit4": "是！",
+   "Murphy_Hit5": "这防护服……",
+   "Murphy_Hmm1": "嗯。",
+   "Murphy_Hmm2": "嗯？",
+   "Murphy_Hmm3": "有点奇怪。",
+   "Murphy_Joy1": "嘿嘿。",
+   "Murphy_Joy2": "是真的吗？",
+   "Murphy_Joy3": "太好了！",
+   "Murphy_Joy4": "嘻嘻。",
+   "Murphy_Joy5": "哦哦哦哦！",
+   "Murphy_LevelUp": "太好了！以后就能救下更多的人了！",
+   "Murphy_LevelUp_Skin1": "坚持训练，感觉身体越来越轻盈了。",
+   "Murphy_Line1": "这完全是我的本职工作。",
+   "Murphy_Line2": "我只是喜欢自己的工作才去做的。",
+   "Murphy_Line3": "平安无事，才是最好的。",
+   "Murphy_Lobby": "呼，今天也平安无事。",
+   "Murphy_No1": "不是的！",
+   "Murphy_No2": "呃，不是啦。",
+   "Murphy_No3": "不行！",
+   "Murphy_Pleasure1": "嘻嘻嘻嘻嘻！",
+   "Murphy_Pleasure2": "哦！",
+   "Murphy_Pleasure3": "好！",
+   "Murphy_Pleasure4": "加油！",
+   "Murphy_Pleasure5": "哈哈哈哈哈！",
+   "Murphy_PowerAttack1": "警告！",
+   "Murphy_PowerAttack2": "喝啊啊啊啊！",
+   "Murphy_SPSkill1": "从这里开始收拾干净！",
+   "Murphy_SPSkill2": "吸！呜啊！",
+   "Murphy_SPSkill3": "区域整顿！",
+   "Murphy_Shout1": "嘿！",
+   "Murphy_Shout2": "啪！",
+   "Murphy_Shout3": "喝！",
+   "Murphy_Shout4": "哦哦哦哦！",
+   "Murphy_Shout5": "那边那个，让开！",
+   "Murphy_Sorrow1": "啊……是……",
+   "Murphy_Sorrow2": "呜呜呜呜……",
+   "Murphy_Sorrow3": "太过分了……",
+   "Murphy_Sorrow4": "呜……",
+   "Murphy_Sorrow5": "呜哇啊啊……",
+   "Murphy_Sorry1": "非常抱歉！",
+   "Murphy_Sorry2": "非、非常抱歉。",
+   "Murphy_Spawn1": "防护官墨菲，到达现场！",
+   "Murphy_Spawn2": "这次可不是训练！",
+   "Murphy_Stage": "进入现场！",
+   "Murphy_Surprise1": "诶？",
+   "Murphy_Surprise2": "呜哇啊啊啊！",
+   "Murphy_TelephoneCall": "教主大人，我是墨菲。方便占用您一点时间吗？\n今天的训练顺利结束了。讲解都按准备的那样进行了，也没有漏掉内容。\n不过在回来的路上，我总忍不住想：是不是讲得太长了？是不是嗓门太大了？\n啊，抱歉，打电话并不是为了问这些……只是想听听教主大人的声音。\n就算我支支吾吾，您也会耐心等我；就算我说不清楚，您也会听我讲完。\n所以每次和教主大人聊完，我总觉得下一次能做得更好一点。\n诶？您说我已经做得很好了？\n那可不行。在电话里哭出来的话，您还以为出了什么大事呢。\n没事，我没有哭。\n教主大人，下次能来看我的训练吗？\n如果您能来，结束后我想和您一起休息。\n到那时，请讲一些教主大人的故事给我听。我会好好听的。",
+   "Murphy_TickleDuring1": "哈哈哈哈哈哈！",
+   "Murphy_TickleStart1": "噗、噗噗噗！",
+   "Murphy_Touch1": "突然拉我做什么？",
+   "Murphy_Touch1_1": "我说了很痛的！",
+   "Murphy_Touch1_1_Skin1": "脸颊的拉伸，我已经做得很充分了。",
+   "Murphy_Touch1_2": "我做错什么了吗？",
+   "Murphy_Touch1_2_Skin1": "脸颊都咬疼了，还拉我……",
+   "Murphy_Touch1_Skin1": "训练途中，请不要打扰我。",
+   "Murphy_Touch2": "啊啊，是在夸奖我吗？",
+   "Murphy_Touch2_1": "嗯，休息一小会儿也可以吧。",
+   "Murphy_Touch2_1_Skin1": "偶尔像这样歇一歇，也是必要的。",
+   "Murphy_Touch2_2": "可以再让我拜托您一下吗？",
+   "Murphy_Touch2_2_Skin1": "休息也是训练的一环嘛。",
+   "Murphy_Touch2_Skin1": "我汗还没擦呢。",
+   "Murphy_Trickcal1": "Trickcal Revive！",
+   "Murphy_Trickcal2": "Trickcal！",
+   "Murphy_Ultimate1": "确认危险点！",
+   "Murphy_Ultimate2": "呜啊啊啊啊！",
+   "Murphy_Ultimate3": "紧急出动！",
+   "Murphy_Victory1": "大家都平安无事。",
+   "Murphy_Victory2": "平时的训练总算没有白费。",
+   "Murphy_Yes1": "是！",
+   "Murphy_Yes2": "没错。",
+   "Murphy_Yes3": "好！",
    "Jade_Affinity1_1": "我个子虽小，但还没小到能被你轻视。",
    "Jade_Affinity1_2": "完美~说的不就是我吗…？",
    "Jade_Affinity1_3": "想变聪明？别教别人。知识只属于你，才会变聪明。",
@@ -24987,6 +25119,8 @@
    "Inkle_DutchRubEnd3_Skin2": "这也太不公平了吧！",
    "Iris_DutchRubEnd1_Skin1": "呜呜……没戴假发，感觉更疼了……",
    "Iris_DutchRubEnd3_Skin1": "呜呜……没戴假发，感觉更疼了……",
+   "Murphy_DutchRubEnd1_Skin1": "忍痛可不在我的训练项目里啊。",
+   "Murphy_DutchRubEnd3_Skin1": "忍痛可不在我的训练项目里啊。",
    "Jade_Affinity7_2": "在金色太阳下，在古铜色闪亮的山脊上，被视线吸引，我的心也会被夺走吗，真怕。",
    "Jade_AsideGet1": "这…这是…完美？！终于得到了！",
    "Jade_AsideGet2": "这…这是…完美？！终于得到了！",
@@ -202341,6 +202475,1971 @@
    "char": "Iris",
    "name": "肯定3",
    "text": "正是如此。",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "情绪",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Murphy_Affinity1_1",
+   "char": "Murphy",
+   "name": "好感度1_1",
+   "text": "我是贝利蒂安的防护官墨菲。教团的消防检查也请尽管交给我。",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "互动",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Murphy_Affinity1_2",
+   "char": "Murphy",
+   "name": "好感度1_2",
+   "text": "进来的时候，看到安全出口了吗？",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "互动",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Murphy_Affinity1_3",
+   "char": "Murphy",
+   "name": "好感度1_3",
+   "text": "教团的消防检查，也请交给我吧。",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "互动",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Murphy_Affinity2",
+   "char": "Murphy",
+   "name": "好感度2",
+   "text": "今天也平安无事。这样是最好的！",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "互动",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Murphy_Affinity3",
+   "char": "Murphy",
+   "name": "好感度3",
+   "text": "妖精王国……照记录来看，差不多又到该着火的时候了……",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "互动",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Murphy_Affinity4",
+   "char": "Murphy",
+   "name": "好感度4",
+   "text": "要是还有人说什么「只是训练而已」，我可就让他尝尝消防斧的滋味了。",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "互动",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Murphy_Affinity5",
+   "char": "Murphy",
+   "name": "好感度5",
+   "text": "真要吃的话，比起加热过的食物，凉着生吃反而更让人放心呢。",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "互动",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Murphy_Affinity6",
+   "char": "Murphy",
+   "name": "好感度6",
+   "text": "应急口粮、防毒面具、灭火器……啊，您问我包里装了什么？夏夏小姐约我去野餐来着。",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "互动",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Murphy_Affinity7",
+   "char": "Murphy",
+   "name": "好感度7",
+   "text": "既然教主大人愿意相信我这个防护官，我也会更相信自己的判断！",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "互动",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Murphy_Anger1",
+   "char": "Murphy",
+   "name": "生气1",
+   "text": "嗯？",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "情绪",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Murphy_Anger2",
+   "char": "Murphy",
+   "name": "生气2",
+   "text": "滴嘿嘿嘿嘿……",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "情绪",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Murphy_Anger3",
+   "char": "Murphy",
+   "name": "生气3",
+   "text": "啊。",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "情绪",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Murphy_Anger4",
+   "char": "Murphy",
+   "name": "生气4",
+   "text": "你到底想干什么？",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "情绪",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Murphy_Anger5",
+   "char": "Murphy",
+   "name": "生气5",
+   "text": "不是，来真的？",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "情绪",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Murphy_AsideGet",
+   "char": "Murphy",
+   "name": "解锁坨格",
+   "text": "就算是绝路，也必须留出一条逃生通道。",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "剧情",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Murphy_AsideUpgrade",
+   "char": "Murphy",
+   "name": "坨格升级",
+   "text": "直到有一天，所有人都能一个不落地安全撤离。",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "剧情",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Murphy_BasicAttack1",
+   "char": "Murphy",
+   "name": "普通攻击1",
+   "text": "扑灭它！",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "战斗",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Murphy_BasicAttack2",
+   "char": "Murphy",
+   "name": "普通攻击2",
+   "text": "哈！",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "战斗",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Murphy_Birthday",
+   "char": "Murphy",
+   "name": "生日",
+   "text": "生日快乐，教主大人！希望今天、明年，都能这样平平安安地一起庆祝！",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "剧情",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Murphy_Board",
+   "char": "Murphy",
+   "name": "涂色板",
+   "text": "这次的检查区域是这里啊。",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "养成",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Murphy_Board_Skin1",
+   "char": "Murphy",
+   "name": "涂色板（安全第一训练）",
+   "text": "下一台健身器材……啊，在那边啊。",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "养成",
+   "skin": "_Skin1",
+   "skinName": "安全第一训练",
+   "alias": ""
+  },
+  {
+   "key": "Murphy_CallHero1",
+   "char": "Murphy",
+   "name": "呼唤使徒1",
+   "text": "辅佐官大人？",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "剧情",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Murphy_CallHero2",
+   "char": "Murphy",
+   "name": "呼唤使徒2",
+   "text": "女王大人！",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "剧情",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Murphy_CallHero3",
+   "char": "Murphy",
+   "name": "呼唤使徒3",
+   "text": "书记官大人！",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "剧情",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Murphy_CallPlayer1",
+   "char": "Murphy",
+   "name": "呼唤教主1",
+   "text": "教主大人！",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "剧情",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Murphy_CallPlayer2",
+   "char": "Murphy",
+   "name": "呼唤教主2",
+   "text": "教主大人？",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "剧情",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Murphy_CallPlayer3",
+   "char": "Murphy",
+   "name": "呼唤教主3",
+   "text": "教主大人！",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "剧情",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Murphy_CallPlayer4",
+   "char": "Murphy",
+   "name": "呼唤教主4",
+   "text": "教主大人。",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "剧情",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Murphy_CallPlayer5",
+   "char": "Murphy",
+   "name": "呼唤教主5",
+   "text": "教主大人！",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "剧情",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Murphy_DeckSetting1",
+   "char": "Murphy",
+   "name": "入队1",
+   "text": "我的位置在这里。明白了。",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "养成",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Murphy_DeckSetting2",
+   "char": "Murphy",
+   "name": "入队2",
+   "text": "紧急情况下，请听从我的指挥。",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "养成",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Murphy_Defeat1",
+   "char": "Murphy",
+   "name": "战败1",
+   "text": "是我漏掉了什么吗……",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "战斗",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Murphy_Defeat2",
+   "char": "Murphy",
+   "name": "战败2",
+   "text": "下次一定由我来守住！",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "战斗",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Murphy_Die1",
+   "char": "Murphy",
+   "name": "被击倒1",
+   "text": "大家快躲开！",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "战斗",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Murphy_Die2",
+   "char": "Murphy",
+   "name": "被击倒2",
+   "text": "我也想好好表现来着……",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "战斗",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Murphy_DutchRubEnd1",
+   "char": "Murphy",
+   "name": "爆栗1",
+   "text": "哎哟！",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "互动",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Murphy_DutchRubEnd1_Skin1",
+   "char": "Murphy",
+   "name": "爆栗1（安全第一训练）",
+   "text": "忍痛可不在我的训练项目里啊。",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "互动",
+   "skin": "_Skin1",
+   "skinName": "安全第一训练",
+   "alias": "Murphy_DutchRubEnd2_Skin1"
+  },
+  {
+   "key": "Murphy_DutchRubEnd2",
+   "char": "Murphy",
+   "name": "爆栗",
+   "text": "我做错什么了吗，您要敲我？",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "互动",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Murphy_DutchRubEnd2_Skin1",
+   "char": "Murphy",
+   "name": "爆栗（安全第一训练）",
+   "text": "忍痛可不在我的训练项目里啊。",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "互动",
+   "skin": "_Skin1",
+   "skinName": "安全第一训练",
+   "alias": ""
+  },
+  {
+   "key": "Murphy_DutchRubEnd3_Skin1",
+   "char": "Murphy",
+   "name": "爆栗3（安全第一训练）",
+   "text": "忍痛可不在我的训练项目里啊。",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "互动",
+   "skin": "_Skin1",
+   "skinName": "安全第一训练",
+   "alias": "Murphy_DutchRubEnd2_Skin1"
+  },
+  {
+   "key": "Murphy_Eat1",
+   "char": "Murphy",
+   "name": "进食1",
+   "text": "哈啊……唔……嗯……唔……",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "互动",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Murphy_Equipment",
+   "char": "Murphy",
+   "name": "装备",
+   "text": "连接处也很结实，很好。",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "养成",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Murphy_Equipment_Skin1",
+   "char": "Murphy",
+   "name": "装备（安全第一训练）",
+   "text": "哦，是新的健身器材吗？",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "养成",
+   "skin": "_Skin1",
+   "skinName": "安全第一训练",
+   "alias": ""
+  },
+  {
+   "key": "Murphy_Gacha1",
+   "char": "Murphy",
+   "name": "抽卡1",
+   "text": "墨菲。",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "养成",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Murphy_Gacha2",
+   "char": "Murphy",
+   "name": "抽卡2",
+   "text": "危险的事，由我先去确认。",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "养成",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Murphy_Gacha3",
+   "char": "Murphy",
+   "name": "抽卡3",
+   "text": "安全出口的位置，您确认好了吗？",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "养成",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Murphy_Gacha4",
+   "char": "Murphy",
+   "name": "抽卡4",
+   "text": "我会……",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "养成",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Murphy_Greeting",
+   "char": "Murphy",
+   "name": "问候",
+   "text": "您好！",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "剧情",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Murphy_Growth",
+   "char": "Murphy",
+   "name": "成长",
+   "text": "我是贝利蒂安的防护官，墨菲。",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "养成",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Murphy_Growth1",
+   "char": "Murphy",
+   "name": "成长",
+   "text": "现在可以稍微放心一点了。",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "养成",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Murphy_Growth1_Skin1",
+   "char": "Murphy",
+   "name": "成长（安全第一训练）",
+   "text": "体能锻炼也是防护官的工作。",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "养成",
+   "skin": "_Skin1",
+   "skinName": "安全第一训练",
+   "alias": ""
+  },
+  {
+   "key": "Murphy_Growth2",
+   "char": "Murphy",
+   "name": "成长2",
+   "text": "付出多少努力，就有多少进步。",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "养成",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Murphy_Growth2_Skin1",
+   "char": "Murphy",
+   "name": "成长2（安全第一训练）",
+   "text": "热身运动，是预防受伤所必须的。",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "养成",
+   "skin": "_Skin1",
+   "skinName": "安全第一训练",
+   "alias": ""
+  },
+  {
+   "key": "Murphy_HeroSkill",
+   "char": "Murphy",
+   "name": "高年级技能",
+   "text": "练到手熟的努力没有白费。",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "战斗",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Murphy_HeroSkill_Skin1",
+   "char": "Murphy",
+   "name": "高年级技能（安全第一训练）",
+   "text": "换个姿势，就轻松多了。",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "战斗",
+   "skin": "_Skin1",
+   "skinName": "安全第一训练",
+   "alias": ""
+  },
+  {
+   "key": "Murphy_HeroUpgrade",
+   "char": "Murphy",
+   "name": "升星",
+   "text": "您托付多少，我就做好多少！",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "养成",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Murphy_HeroUpgrade_Skin1",
+   "char": "Murphy",
+   "name": "升星（安全第一训练）",
+   "text": "您还可以再相信我一点。",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "养成",
+   "skin": "_Skin1",
+   "skinName": "安全第一训练",
+   "alias": ""
+  },
+  {
+   "key": "Murphy_Hit1",
+   "char": "Murphy",
+   "name": "受击1",
+   "text": "呃！",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "战斗",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Murphy_Hit2",
+   "char": "Murphy",
+   "name": "受击2",
+   "text": "嗷！",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "战斗",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Murphy_Hit3",
+   "char": "Murphy",
+   "name": "受击3",
+   "text": "呜啊啊啊啊！",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "战斗",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Murphy_Hit4",
+   "char": "Murphy",
+   "name": "受击4",
+   "text": "是！",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "战斗",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Murphy_Hit5",
+   "char": "Murphy",
+   "name": "受击5",
+   "text": "这防护服……",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "战斗",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Murphy_Hmm1",
+   "char": "Murphy",
+   "name": "思考1",
+   "text": "嗯。",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "情绪",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Murphy_Hmm2",
+   "char": "Murphy",
+   "name": "思考2",
+   "text": "嗯？",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "情绪",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Murphy_Hmm3",
+   "char": "Murphy",
+   "name": "思考3",
+   "text": "有点奇怪。",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "情绪",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Murphy_Joy1",
+   "char": "Murphy",
+   "name": "高兴1",
+   "text": "嘿嘿。",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "情绪",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Murphy_Joy2",
+   "char": "Murphy",
+   "name": "高兴2",
+   "text": "是真的吗？",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "情绪",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Murphy_Joy3",
+   "char": "Murphy",
+   "name": "高兴3",
+   "text": "太好了！",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "情绪",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Murphy_Joy4",
+   "char": "Murphy",
+   "name": "高兴4",
+   "text": "嘻嘻。",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "情绪",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Murphy_Joy5",
+   "char": "Murphy",
+   "name": "高兴5",
+   "text": "哦哦哦哦！",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "情绪",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Murphy_LevelUp",
+   "char": "Murphy",
+   "name": "升级",
+   "text": "太好了！以后就能救下更多的人了！",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "养成",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Murphy_LevelUp_Skin1",
+   "char": "Murphy",
+   "name": "升级（安全第一训练）",
+   "text": "坚持训练，感觉身体越来越轻盈了。",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "养成",
+   "skin": "_Skin1",
+   "skinName": "安全第一训练",
+   "alias": ""
+  },
+  {
+   "key": "Murphy_Line1",
+   "char": "Murphy",
+   "name": "台词1",
+   "text": "这完全是我的本职工作。",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "剧情",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Murphy_Line2",
+   "char": "Murphy",
+   "name": "台词2",
+   "text": "我只是喜欢自己的工作才去做的。",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "剧情",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Murphy_Line3",
+   "char": "Murphy",
+   "name": "台词3",
+   "text": "平安无事，才是最好的。",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "剧情",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Murphy_Lobby",
+   "char": "Murphy",
+   "name": "大厅",
+   "text": "呼，今天也平安无事。",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "剧情",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Murphy_No1",
+   "char": "Murphy",
+   "name": "否定1",
+   "text": "不是的！",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "情绪",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Murphy_No2",
+   "char": "Murphy",
+   "name": "否定2",
+   "text": "呃，不是啦。",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "情绪",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Murphy_No3",
+   "char": "Murphy",
+   "name": "否定3",
+   "text": "不行！",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "情绪",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Murphy_Pleasure1",
+   "char": "Murphy",
+   "name": "愉悦1",
+   "text": "嘻嘻嘻嘻嘻！",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "情绪",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Murphy_Pleasure2",
+   "char": "Murphy",
+   "name": "愉悦2",
+   "text": "哦！",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "情绪",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Murphy_Pleasure3",
+   "char": "Murphy",
+   "name": "愉悦3",
+   "text": "好！",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "情绪",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Murphy_Pleasure4",
+   "char": "Murphy",
+   "name": "愉悦4",
+   "text": "加油！",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "情绪",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Murphy_Pleasure5",
+   "char": "Murphy",
+   "name": "愉悦5",
+   "text": "哈哈哈哈哈！",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "情绪",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Murphy_PowerAttack1",
+   "char": "Murphy",
+   "name": "强力攻击1",
+   "text": "警告！",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "战斗",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Murphy_PowerAttack2",
+   "char": "Murphy",
+   "name": "强力攻击2",
+   "text": "喝啊啊啊啊！",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "战斗",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Murphy_SPSkill1",
+   "char": "Murphy",
+   "name": "低年级技能1",
+   "text": "从这里开始收拾干净！",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "战斗",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Murphy_SPSkill2",
+   "char": "Murphy",
+   "name": "低年级技能2",
+   "text": "吸！呜啊！",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "战斗",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Murphy_SPSkill3",
+   "char": "Murphy",
+   "name": "低年级技能3",
+   "text": "区域整顿！",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "战斗",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Murphy_Shout1",
+   "char": "Murphy",
+   "name": "喊叫1",
+   "text": "嘿！",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "战斗",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Murphy_Shout2",
+   "char": "Murphy",
+   "name": "喊叫2",
+   "text": "啪！",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "战斗",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Murphy_Shout3",
+   "char": "Murphy",
+   "name": "喊叫3",
+   "text": "喝！",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "战斗",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Murphy_Shout4",
+   "char": "Murphy",
+   "name": "喊叫4",
+   "text": "哦哦哦哦！",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "战斗",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Murphy_Shout5",
+   "char": "Murphy",
+   "name": "喊叫5",
+   "text": "那边那个，让开！",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "战斗",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Murphy_Sorrow1",
+   "char": "Murphy",
+   "name": "伤心1",
+   "text": "啊……是……",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "情绪",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Murphy_Sorrow2",
+   "char": "Murphy",
+   "name": "伤心2",
+   "text": "呜呜呜呜……",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "情绪",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Murphy_Sorrow3",
+   "char": "Murphy",
+   "name": "伤心3",
+   "text": "太过分了……",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "情绪",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Murphy_Sorrow4",
+   "char": "Murphy",
+   "name": "伤心4",
+   "text": "呜……",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "情绪",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Murphy_Sorrow5",
+   "char": "Murphy",
+   "name": "伤心5",
+   "text": "呜哇啊啊……",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "情绪",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Murphy_Sorry1",
+   "char": "Murphy",
+   "name": "道歉1",
+   "text": "非常抱歉！",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "剧情",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Murphy_Sorry2",
+   "char": "Murphy",
+   "name": "道歉2",
+   "text": "非、非常抱歉。",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "剧情",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Murphy_Spawn1",
+   "char": "Murphy",
+   "name": "登场1",
+   "text": "防护官墨菲，到达现场！",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "养成",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Murphy_Spawn2",
+   "char": "Murphy",
+   "name": "登场2",
+   "text": "这次可不是训练！",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "养成",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Murphy_Stage",
+   "char": "Murphy",
+   "name": "入场",
+   "text": "进入现场！",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "养成",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Murphy_Surprise1",
+   "char": "Murphy",
+   "name": "惊讶1",
+   "text": "诶？",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "情绪",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Murphy_Surprise2",
+   "char": "Murphy",
+   "name": "惊讶2",
+   "text": "呜哇啊啊啊！",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "情绪",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Murphy_TelephoneCall",
+   "char": "Murphy",
+   "name": "打电话",
+   "text": "教主大人，我是墨菲。方便占用您一点时间吗？\n今天的训练顺利结束了。讲解都按准备的那样进行了，也没有漏掉内容。\n不过在回来的路上，我总忍不住想：是不是讲得太长了？是不是嗓门太大了？\n啊，抱歉，打电话并不是为了问这些……只是想听听教主大人的声音。\n就算我支支吾吾，您也会耐心等我；就算我说不清楚，您也会听我讲完。\n所以每次和教主大人聊完，我总觉得下一次能做得更好一点。\n诶？您说我已经做得很好了？\n那可不行。在电话里哭出来的话，您还以为出了什么大事呢。\n没事，我没有哭。\n教主大人，下次能来看我的训练吗？\n如果您能来，结束后我想和您一起休息。\n到那时，请讲一些教主大人的故事给我听。我会好好听的。",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "剧情",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Murphy_TickleDuring1",
+   "char": "Murphy",
+   "name": "挠痒中1",
+   "text": "哈哈哈哈哈哈！",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "互动",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Murphy_TickleStart1",
+   "char": "Murphy",
+   "name": "挠痒开始1",
+   "text": "噗、噗噗噗！",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "互动",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Murphy_Touch1",
+   "char": "Murphy",
+   "name": "薅脸1",
+   "text": "突然拉我做什么？",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "互动",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Murphy_Touch1_1",
+   "char": "Murphy",
+   "name": "薅脸2",
+   "text": "我说了很痛的！",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "互动",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Murphy_Touch1_1_Skin1",
+   "char": "Murphy",
+   "name": "薅脸2（安全第一训练）",
+   "text": "脸颊的拉伸，我已经做得很充分了。",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "互动",
+   "skin": "_Skin1",
+   "skinName": "安全第一训练",
+   "alias": ""
+  },
+  {
+   "key": "Murphy_Touch1_2",
+   "char": "Murphy",
+   "name": "薅脸3",
+   "text": "我做错什么了吗？",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "互动",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Murphy_Touch1_2_Skin1",
+   "char": "Murphy",
+   "name": "薅脸3（安全第一训练）",
+   "text": "脸颊都咬疼了，还拉我……",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "互动",
+   "skin": "_Skin1",
+   "skinName": "安全第一训练",
+   "alias": ""
+  },
+  {
+   "key": "Murphy_Touch1_Skin1",
+   "char": "Murphy",
+   "name": "薅脸1（安全第一训练）",
+   "text": "训练途中，请不要打扰我。",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "互动",
+   "skin": "_Skin1",
+   "skinName": "安全第一训练",
+   "alias": ""
+  },
+  {
+   "key": "Murphy_Touch2",
+   "char": "Murphy",
+   "name": "抚摸",
+   "text": "啊啊，是在夸奖我吗？",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "互动",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Murphy_Touch2_1",
+   "char": "Murphy",
+   "name": "抚摸2",
+   "text": "嗯，休息一小会儿也可以吧。",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "互动",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Murphy_Touch2_1_Skin1",
+   "char": "Murphy",
+   "name": "抚摸2（安全第一训练）",
+   "text": "偶尔像这样歇一歇，也是必要的。",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "互动",
+   "skin": "_Skin1",
+   "skinName": "安全第一训练",
+   "alias": ""
+  },
+  {
+   "key": "Murphy_Touch2_2",
+   "char": "Murphy",
+   "name": "抚摸3",
+   "text": "可以再让我拜托您一下吗？",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "互动",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Murphy_Touch2_2_Skin1",
+   "char": "Murphy",
+   "name": "抚摸3（安全第一训练）",
+   "text": "休息也是训练的一环嘛。",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "互动",
+   "skin": "_Skin1",
+   "skinName": "安全第一训练",
+   "alias": ""
+  },
+  {
+   "key": "Murphy_Touch2_Skin1",
+   "char": "Murphy",
+   "name": "抚摸（安全第一训练）",
+   "text": "我汗还没擦呢。",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "互动",
+   "skin": "_Skin1",
+   "skinName": "安全第一训练",
+   "alias": ""
+  },
+  {
+   "key": "Murphy_Trickcal1",
+   "char": "Murphy",
+   "name": "游戏名1",
+   "text": "Trickcal Revive！",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "养成",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Murphy_Trickcal2",
+   "char": "Murphy",
+   "name": "游戏名2",
+   "text": "Trickcal！",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "养成",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Murphy_Ultimate1",
+   "char": "Murphy",
+   "name": "高年级技能1",
+   "text": "确认危险点！",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "战斗",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Murphy_Ultimate2",
+   "char": "Murphy",
+   "name": "高年级技能2",
+   "text": "呜啊啊啊啊！",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "战斗",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Murphy_Ultimate3",
+   "char": "Murphy",
+   "name": "高年级技能3",
+   "text": "紧急出动！",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "战斗",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Murphy_Victory1",
+   "char": "Murphy",
+   "name": "胜利1",
+   "text": "大家都平安无事。",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "战斗",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Murphy_Victory2",
+   "char": "Murphy",
+   "name": "胜利2",
+   "text": "平时的训练总算没有白费。",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "战斗",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Murphy_Yes1",
+   "char": "Murphy",
+   "name": "肯定1",
+   "text": "是！",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "情绪",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Murphy_Yes2",
+   "char": "Murphy",
+   "name": "肯定2",
+   "text": "没错。",
+   "textJa": "",
+   "textKo": "",
+   "langs": [
+    "ko"
+   ],
+   "group": "情绪",
+   "skin": "",
+   "skinName": "",
+   "alias": ""
+  },
+  {
+   "key": "Murphy_Yes3",
+   "char": "Murphy",
+   "name": "肯定3",
+   "text": "好！",
    "textJa": "",
    "textKo": "",
    "langs": [

@@ -298,6 +298,11 @@ window.NAMES_I18N = {
    "ja": "イリス",
    "ko": "아이리스"
   },
+  "Murphy": {
+   "en": "Murphy",
+   "ja": "マーフィー",
+   "ko": "머피"
+  },
   "Jade": {
    "en": "Jade",
    "ja": "ジェイド",
@@ -522,11 +527,6 @@ window.NAMES_I18N = {
    "en": "Ran",
    "ja": "ラン",
    "ko": "란"
-  },
-  "Renewa": {
-   "en": "Renewa",
-   "ja": "リニュア",
-   "ko": "리뉴아"
   },
   "RenewaAwaken": {
    "en": "Renewa",
