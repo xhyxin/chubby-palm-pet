@@ -2,8 +2,8 @@
    foods（91 种食物+图）沿用原图鉴工具；prefs（喜好）以 01_参考文档\角色喜好一览.txt 为准（第三十五轮重写） */
 const FOOD_DATA = {
  "_说明": "由 03_工具\\生成喜好数据_按一览.py 从 01_参考文档\\角色喜好一览.txt（用户手写权威表）生成，不要手改。prefs 里没列出的食物 = 一般般(plain)。",
- "version": "3.0",
- "updatedAt": "2026-11-30",
+ "version": "3.1",
+ "updatedAt": "2026-12-18",
  "prefIcon": {
   "love": "assets/food/pref/love.png",
   "like": "assets/food/pref/like.png",
@@ -1447,6 +1447,24 @@ const FOOD_DATA = {
    "love": [],
    "like": [],
    "hate": []
+  },
+  "CrepeTasteful": {
+   "love": [
+    "F49",
+    "F79"
+   ],
+   "like": [
+    "F10",
+    "F21",
+    "F85"
+   ],
+   "hate": [
+    "F40",
+    "F5",
+    "F61",
+    "F76",
+    "F8"
+   ]
   },
   "Cuee": {
    "love": [

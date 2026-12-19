@@ -1137,6 +1137,11 @@ window.SKINS_I18N = {
    "en": "In-Flight Meal Ready",
    "ja": "機内食準備完了",
    "ko": "기내식 준비 완료"
+  },
+  "Skin3": {
+   "en": "Gourmet Vanguard Officer",
+   "ja": "美食主義の先鋒将校",
+   "ko": "미식주의자 선봉 장교"
   }
  },
  "Rim": {
@@ -1659,6 +1664,13 @@ window.SKINS_I18N = {
    "en": "Safety First Training",
    "ja": "安全第一トレーニング",
    "ko": "안전제일 트레이닝"
+  }
+ },
+ "CrepeTasteful": {
+  "Skin1": {
+   "en": "Resolve of the Nameless Swordsman",
+   "ja": "名も無き侠客の決意",
+   "ko": "이름 없는 협객의 결의"
   }
  }
 };

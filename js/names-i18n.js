@@ -163,6 +163,11 @@ window.NAMES_I18N = {
    "ja": null,
    "ko": null
   },
+  "CrepeTasteful": {
+   "en": "Crepe (Tasteful)",
+   "ja": "クレープ（味しみ）",
+   "ko": "크레페(맛들림)"
+  },
   "Cuee": {
    "en": "Cuee",
    "ja": "キュウイ",
@@ -297,11 +302,6 @@ window.NAMES_I18N = {
    "en": "Iris",
    "ja": "イリス",
    "ko": "아이리스"
-  },
-  "Murphy": {
-   "en": "Murphy",
-   "ja": "マーフィー",
-   "ko": "머피"
   },
   "Jade": {
    "en": "Jade",
@@ -442,6 +442,11 @@ window.NAMES_I18N = {
    "en": "Momo",
    "ja": "モモ",
    "ko": "모모"
+  },
+  "Murphy": {
+   "en": "Murphy",
+   "ja": "マーフィー",
+   "ko": "머피"
   },
   "Mute": {
    "en": "Mute",
